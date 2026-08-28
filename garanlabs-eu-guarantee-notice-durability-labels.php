@@ -1,0 +1,56 @@
+<?php
+/**
+ * Plugin Name: EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce
+ * Description: Add the official EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label to WooCommerce — product pages, checkout, and order emails, in 24 EU languages.
+ * Version: 1.9.0
+ * Author: GARAN Labs
+ * License: GPLv2 or later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
+ * Requires Plugins: woocommerce
+ * Requires at least: 6.0
+ * Requires PHP: 7.4
+ * Text Domain: garanlabs-eu-guarantee-notice-durability-labels
+ */
+
+if (!defined('ABSPATH')) exit;
+
+define('EGGL_VERSION', '1.9.0');
+define('EGGL_FILE', __FILE__);
+define('EGGL_PATH', plugin_dir_path(__FILE__));
+define('EGGL_URL', plugin_dir_url(__FILE__));
+
+/**
+ * Cache-busting version for an enqueued asset: the file's own mtime, so
+ * editing assets/css/*.css or assets/js/*.js during development always
+ * invalidates any previously cached copy, without needing to remember to
+ * bump EGGL_VERSION by hand. Falls back to EGGL_VERSION if the file is
+ * missing for some reason.
+ */
+function eggl_asset_version($relative_path) {
+    $file = EGGL_PATH . ltrim($relative_path, '/');
+    return file_exists($file) ? (string) filemtime($file) : EGGL_VERSION;
+}
+
+require_once EGGL_PATH . 'includes/class-eggl-loader.php';
+require_once EGGL_PATH . 'includes/class-eggl-i18n.php';
+require_once EGGL_PATH . 'includes/class-eggl-activator.php';
+require_once EGGL_PATH . 'includes/class-eggl-core.php';
+require_once EGGL_PATH . 'admin/class-eggl-settings.php';
+require_once EGGL_PATH . 'admin/class-eggl-product-fields.php';
+require_once EGGL_PATH . 'admin/class-eggl-vendor-uploads.php';
+require_once EGGL_PATH . 'public/class-eggl-frontend.php';
+
+register_activation_hook(__FILE__, ['EGGL_Activator', 'activate']);
+
+add_action('plugins_loaded', function () {
+    if (!class_exists('WooCommerce')) {
+        add_action('admin_notices', function () {
+            echo '<div class="notice notice-error"><p>' .
+                 esc_html__('EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce requires WooCommerce.', 'garanlabs-eu-guarantee-notice-durability-labels') .
+                 '</p></div>';
+        });
+        return;
+    }
+    $plugin = new EGGL_Core();
+    $plugin->run();
+});

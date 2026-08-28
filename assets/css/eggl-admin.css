@@ -1,0 +1,99 @@
+/* EU Guarantee Notice & GARAN Labels — admin settings screen
+   Modern card layout: one floating card per settings group, clean rows,
+   a single teal accent (matching the plugin's storefront brand color). */
+
+.eggl-settings{
+  --eggl-ink:#0f172a;
+  --eggl-muted:#64748b;
+  --eggl-border:#e7eaee;
+  --eggl-field-border:#d7dce2;
+  --eggl-accent:#0f766e;
+  --eggl-accent-dark:#0b3b36;
+  --eggl-bg-soft:#f8fafc;
+  max-width:80%;
+  margin: 0 auto;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+}
+
+.eggl-page-header{margin:20px 0 20px}
+.eggl-page-header h1{font-size:21px;font-weight:700;color:var(--eggl-ink);margin:0 0 6px;padding:0;letter-spacing:-.01em}
+.eggl-settings .eggl-lede{color:var(--eggl-muted);font-size:13.5px;line-height:1.65;margin:0}
+
+/* Tabs — segmented pill control */
+.eggl-tabs{display:inline-flex;gap:2px;background:var(--eggl-bg-soft);border:1px solid var(--eggl-border);
+  border-radius:10px;padding:3px;margin-bottom:22px}
+.eggl-tabs__item{display:inline-block;padding:7px 18px;border-radius:8px;font-size:13px;font-weight:600;
+  color:var(--eggl-muted);text-decoration:none;transition:background .12s ease,color .12s ease}
+.eggl-tabs__item:hover{color:var(--eggl-ink)}
+.eggl-tabs__item.is-active{background:#fff;color:var(--eggl-accent-dark);box-shadow:0 1px 2px rgba(15,23,42,.08),0 0 0 1px rgba(15,23,42,.04)}
+.eggl-tabs__item:focus-visible{outline:2px solid var(--eggl-accent);outline-offset:2px}
+
+/* Cards — one per settings section, full width */
+.eggl-card{background:#fff;border-radius:14px;border:1px solid rgba(15,23,42,.07);
+  box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 28px -12px rgba(15,23,42,.12);
+  margin-bottom:18px;overflow:hidden}
+.eggl-card__head{padding:16px 22px 14px;border-bottom:1px solid var(--eggl-border)}
+.eggl-card__head h2{font-size:14.5px;font-weight:700;color:var(--eggl-ink);margin:0;padding:0}
+.eggl-card__head p{margin:5px 0 0;font-size:12.5px;color:var(--eggl-muted);line-height:1.55;}
+.eggl-card__body{padding:22px}
+
+/* Rows */
+.eggl-row{display:flex;align-items:flex-start;gap:20px;padding:14px 0;border-bottom:1px solid var(--eggl-border)}
+.eggl-row:last-child{border-bottom:0}
+.eggl-row__label{flex:0 0 200px}
+.eggl-row__label label{font-weight:600;font-size:13px;color:var(--eggl-ink)}
+.eggl-row__control{flex:1 1 auto;min-width:0}
+.eggl-row__control .description{margin:6px 0 0;font-size:12px;color:var(--eggl-muted);line-height:1.55;max-width:520px}
+
+@media (max-width: 680px){
+  .eggl-row{flex-direction:column;gap:8px}
+  .eggl-row__label{flex-basis:auto}
+}
+
+/* Selects — a fixed width (not just min-width) so every dropdown is the
+   same size regardless of how long its selected option's text is. */
+.eggl-row__control select{width:520px;max-width:100%;border:1px solid var(--eggl-field-border);
+  border-radius:8px;padding:7px 14px;font-size:13px;color:var(--eggl-ink);background-color:#fff}
+.eggl-row__control select:focus{border-color:var(--eggl-accent);box-shadow:0 0 0 3px rgba(15,118,110,.15);outline:none}
+
+/* Number-input field (e.g. GARAN badge width) */
+.eggl-dim-field{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:600;color:var(--eggl-ink)}
+.eggl-dim-field input[type="number"]{width:110px;border:1px solid var(--eggl-field-border);border-radius:8px;
+  padding:7px 10px;font-size:13px;font-weight:400;color:var(--eggl-ink)}
+.eggl-dim-field input[type="number"]:focus{border-color:var(--eggl-accent);box-shadow:0 0 0 3px rgba(15,118,110,.15);outline:none}
+
+/* Toggle switch — a native checkbox restyled, same markup/name/value as before */
+.eggl-toggle{display:flex;align-items:flex-start;gap:10px;cursor:pointer;max-width:560px}
+.eggl-toggle__input{position:absolute;opacity:0;width:1px;height:1px;margin:-1px;overflow:hidden}
+.eggl-toggle__track{flex:0 0 auto;width:38px;height:21px;background:#cbd2d9;border-radius:999px;position:relative;
+  transition:background .12s ease;margin-top:1px}
+.eggl-toggle__thumb{position:absolute;top:2px;left:2px;width:17px;height:17px;background:#fff;border-radius:50%;
+  box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .12s ease}
+.eggl-toggle__input:checked + .eggl-toggle__track{background:var(--eggl-accent)}
+.eggl-toggle__input:checked + .eggl-toggle__track .eggl-toggle__thumb{transform:translateX(17px)}
+.eggl-toggle__input:focus-visible + .eggl-toggle__track{outline:2px solid var(--eggl-accent);outline-offset:2px}
+.eggl-toggle__text{font-size:13px;color:var(--eggl-ink);line-height:1.5}
+
+/* Save button */
+.eggl-form .button-primary{background:var(--eggl-accent);border-color:var(--eggl-accent-dark);color:#fff;
+  border-radius:8px;font-weight:600;font-size:13px;padding:7px 20px;height:auto;box-shadow:none;text-shadow:none;
+  margin-top:6px}
+.eggl-form .button-primary:hover,.eggl-form .button-primary:focus{background:var(--eggl-accent-dark);border-color:var(--eggl-accent-dark)}
+
+.eggl-badge-ok{color:var(--eggl-accent);font-weight:600}
+
+.eggl-vendor-image-preview:empty{display:none}
+.eggl-vendor-image-preview{margin-bottom:8px}
+.eggl-vendor-image-remove{margin-left:8px;color:#b32d2e}
+/* select2 only copies the source <select>'s "width" style when resolving its own container's
+   size — the cap has to live here instead, or the search field stretches to fill the entire
+   row (this page has no other reason to bound .eggl-row__control's own width). */
+.eggl-vendor-uploads .select2-container{max-width:600px}
+/* Taller product-search field, to match this page's other 34px-tall inputs — select2's own
+   default (28px) reads small next to them. Selection box, its text line-height, and the
+   dropdown arrow all have to move together or the text/arrow drift off-center. */
+.eggl-vendor-uploads .select2-container--default .select2-selection--single{height:40px}
+.eggl-vendor-uploads .select2-container--default .select2-selection--single .select2-selection__rendered{line-height:38px;font-size:14px}
+.eggl-vendor-uploads .select2-container--default .select2-selection--single .select2-selection__arrow{height:38px}
+.eggl-vendor-uploads .tablenav{padding:14px 0 18px}
+.eggl-vendor-uploads .tablenav-pages{float:none;text-align:right}
