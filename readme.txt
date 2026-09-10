@@ -1,10 +1,10 @@
 === EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce ===
 Contributors: garanlabs
-Tags: legal guarantee, warranty, consumer rights, woocommerce, eu, garan, durability label, guarantee notice, ecommerce
+Tags: legal guarantee, consumer rights, garan, durability label, guarantee notice
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.9.0
+Stable tag: 1.9.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -112,6 +112,11 @@ Yes. If a manufacturer or vendor already supplies a ready-made GARAN label graph
 5. Upload a vendor label for a product
 
 == Changelog ==
+
+= 1.9.1 =
+* Tested for compatibility with WooCommerce 11.1.0
+* Tested for compatibility with WordPress 7.1
+* Minor Bug Fixes.
 
 = 1.9.0 =
 * Added a "Vendor GARAN Labels" admin page (under EU Guarantee & GARAN) to upload a manufacturer/vendor-supplied GARAN label image for a specific product — it then takes over from the generated label everywhere it would normally show: product page, checkout, cart, shortcode/block, and all three order-confirmation email formats. A vendor image qualifies the product on its own, without also requiring its Duration/confirmation fields to be filled in, and an optional "Duration (years)" field on the same page fills in the compact preview badge's number independently of that product-level workflow.
