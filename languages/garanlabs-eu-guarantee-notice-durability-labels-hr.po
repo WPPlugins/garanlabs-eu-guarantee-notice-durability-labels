@@ -1,0 +1,589 @@
+# Croatian translation of EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce.
+# Copyright (C) 2026 GARAN Labs
+# This file is distributed under the same license as the EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce package.
+msgid ""
+msgstr ""
+"Project-Id-Version: EU Legal-Guarantee Notice & GARAN Durability Label for "
+"WooCommerce 1.9.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-17 11:18+0530\n"
+"PO-Revision-Date: 2026-09-17 12:00+0000\n"
+"Last-Translator: GARAN Labs <support@garanlabs.eu>\n"
+"Language-Team: Hrvatski <LL@li.org>\n"
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: manual\n"
+
+#: garanlabs-eu-guarantee-notice-durability-labels.php:50
+msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce requires WooCommerce."
+msgstr "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce zahtijeva WooCommerce."
+
+#: includes/class-eggl-deactivation-feedback.php:25
+msgid "Quick Feedback — 30 Seconds!"
+msgstr "Brzi feedback — 30 sekundi!"
+
+#: includes/class-eggl-deactivation-feedback.php:27
+msgid "Close"
+msgstr "Zatvori"
+
+#: includes/class-eggl-deactivation-feedback.php:33
+msgid "Please let us know why you're deactivating — your feedback helps us improve the plugin."
+msgstr "Recite nam zašto deaktivirate dodatak — vaše povratne informacije nam pomažu da ga poboljšamo."
+
+#: includes/class-eggl-deactivation-feedback.php:36
+msgid "Please tell us why you are deactivating the plugin…"
+msgstr "Recite nam zašto deaktivirate dodatak…"
+
+#: includes/class-eggl-deactivation-feedback.php:43
+msgid "Skip & Deactivate"
+msgstr "Preskoči i deaktiviraj"
+
+#: includes/class-eggl-deactivation-feedback.php:46
+msgid "Submit & Deactivate"
+msgstr "Pošalji i deaktiviraj"
+
+#: includes/class-eggl-deactivation-feedback.php:95
+msgid "Sending…"
+msgstr "Slanje…"
+
+#: admin/class-eggl-settings.php:21 admin/class-eggl-settings.php:22
+msgid "EU Guarantee & GARAN"
+msgstr "EU jamstvo i GARAN"
+
+#: admin/class-eggl-settings.php:33
+msgid "Settings"
+msgstr "Postavke"
+
+#: admin/class-eggl-settings.php:128
+msgid "General"
+msgstr "Općenito"
+
+#: admin/class-eggl-settings.php:130
+msgid "Display language"
+msgstr "Jezik prikaza"
+
+#: admin/class-eggl-settings.php:133
+msgid "Legal Guarantee Notice (Annex I)"
+msgstr "Obavijest o zakonskom jamstvu (Prilog I.)"
+
+#: admin/class-eggl-settings.php:135 admin/class-eggl-settings.php:160
+msgid "Enable"
+msgstr "Omogući"
+
+#: admin/class-eggl-settings.php:137 admin/class-eggl-settings.php:162
+msgid "Display mode"
+msgstr "Način prikaza"
+
+#: admin/class-eggl-settings.php:139
+msgid "Row style"
+msgstr "Stil retka"
+
+#: admin/class-eggl-settings.php:141
+msgid "Custom trigger text"
+msgstr "Prilagođeni tekst pokretača"
+
+#: admin/class-eggl-settings.php:143
+msgid "Custom trigger size"
+msgstr "Prilagođena veličina pokretača"
+
+#: admin/class-eggl-settings.php:145 admin/class-eggl-settings.php:164
+msgid "Product page position"
+msgstr "Položaj na stranici proizvoda"
+
+#: admin/class-eggl-settings.php:147
+msgid "Header notice"
+msgstr "Obavijest u zaglavlju"
+
+#: admin/class-eggl-settings.php:149 admin/class-eggl-settings.php:168
+msgid "Checkout page"
+msgstr "Stranica blagajne"
+
+#: admin/class-eggl-settings.php:151 admin/class-eggl-settings.php:172
+msgid "Order confirmation email"
+msgstr "E-pošta potvrde narudžbe"
+
+#: admin/class-eggl-settings.php:153 admin/class-eggl-settings.php:174
+msgid "Email content"
+msgstr "Sadržaj e-pošte"
+
+#: admin/class-eggl-settings.php:155 admin/class-eggl-settings.php:176
+msgid "Manual placement"
+msgstr "Ručno postavljanje"
+
+#: admin/class-eggl-settings.php:158
+msgid "GARAN Durability Label (Annex II)"
+msgstr "GARAN oznaka trajnosti (Prilog II.)"
+
+#: admin/class-eggl-settings.php:166
+msgid "Badge width"
+msgstr "Širina značke"
+
+#: admin/class-eggl-settings.php:170
+msgid "Checkout badge size"
+msgstr "Veličina značke na blagajni"
+
+#: admin/class-eggl-settings.php:179 admin/views/eggl-settings-page.php:17
+msgid "Advanced"
+msgstr "Napredno"
+
+#: admin/class-eggl-settings.php:181
+msgid "Plugin credit"
+msgstr "Zasluge dodatka"
+
+#: admin/class-eggl-settings.php:183
+msgid "On plugin deletion"
+msgstr "Pri brisanju dodatka"
+
+#: admin/class-eggl-settings.php:188
+msgid "Settings that apply site-wide, to both the legal-guarantee notice and the GARAN label."
+msgstr "Postavke koje vrijede za cijelu stranicu, i za obavijest o zakonskom jamstvu i za GARAN oznaku."
+
+#: admin/class-eggl-settings.php:192
+msgid "Everything related to the harmonised EU legal-guarantee notice: where and how it appears."
+msgstr "Sve što se odnosi na usklađenu obavijest o zakonskom jamstvu EU-a: gdje i kako se prikazuje."
+
+#: admin/class-eggl-settings.php:196
+msgid "Everything related to the GARAN commercial durability label: where and how it appears. Set the manufacturer guarantee per product under Product data → EU Guarantee."
+msgstr "Sve što se odnosi na komercijalnu GARAN oznaku trajnosti: gdje i kako se prikazuje. Postavite jamstvo proizvođača po proizvodu u Podaci proizvoda → EU jamstvo."
+
+#: admin/class-eggl-settings.php:197
+msgid "Edit a WooCommerce product and open the \"EU Guarantee\" tab in the product data box. Fill Guarantee duration, brand and model there and the label appears on that product."
+msgstr "Uredite WooCommerce proizvod i otvorite karticu \"EU jamstvo\" u okviru s podacima proizvoda. Ondje unesite trajanje jamstva, marku i model, i oznaka će se pojaviti na tom proizvodu."
+
+#: admin/class-eggl-settings.php:201
+msgid "Housekeeping: plugin credit and what happens to your settings on removal."
+msgstr "Održavanje: zasluge dodatka i što se događa s vašim postavkama pri uklanjanju."
+
+#: admin/class-eggl-settings.php:273
+msgid "Language of the official legal-guarantee notice (Annex I)."
+msgstr "Jezik službene obavijesti o zakonskom jamstvu (Prilog I.)."
+
+#: admin/class-eggl-settings.php:279
+msgid "Before the product summary (above the title)"
+msgstr "Prije sažetka proizvoda (iznad naslova)"
+
+#: admin/class-eggl-settings.php:280
+msgid "Under the product image (inside the gallery)"
+msgstr "Ispod slike proizvoda (unutar galerije)"
+
+#: admin/class-eggl-settings.php:281
+msgid "After the product title"
+msgstr "Nakon naslova proizvoda"
+
+#: admin/class-eggl-settings.php:282
+msgid "After the price"
+msgstr "Nakon cijene"
+
+#: admin/class-eggl-settings.php:283
+msgid "After the short description (default)"
+msgstr "Nakon kratkog opisa (zadano)"
+
+#: admin/class-eggl-settings.php:284
+msgid "After Add to cart"
+msgstr "Nakon Dodaj u košaricu"
+
+#: admin/class-eggl-settings.php:285
+msgid "After the product summary (near the tabs)"
+msgstr "Nakon sažetka proizvoda (blizu kartica)"
+
+#: admin/class-eggl-settings.php:299
+msgid "Popup — compact summary that opens the full graphic in a dialog"
+msgstr "Skočni prozor — sažeti prikaz koji otvara cjelovitu grafiku u dijaloškom okviru"
+
+#: admin/class-eggl-settings.php:300
+msgid "Full — display the full graphic directly on the page"
+msgstr "Puni prikaz — prikazuje cjelovitu grafiku izravno na stranici"
+
+#: admin/class-eggl-settings.php:301
+msgid "Nested — compact trigger that expands the full graphic in place when clicked"
+msgstr "Ugniježđeno — kompaktni pokretač koji na klik proširuje cjelovitu grafiku na istom mjestu"
+
+#: admin/class-eggl-settings.php:311
+msgid "How the legal-guarantee notice displays on the product page."
+msgstr "Kako se obavijest o zakonskom jamstvu prikazuje na stranici proizvoda."
+
+#: admin/class-eggl-settings.php:320
+msgid "How the GARAN durability label displays on the product page."
+msgstr "Kako se GARAN oznaka trajnosti prikazuje na stranici proizvoda."
+
+#: admin/class-eggl-settings.php:326
+msgid "Minimal — light neutral row with a chevron (default)"
+msgstr "Minimalno — svijetli neutralni redak sa strelicom (zadano)"
+
+#: admin/class-eggl-settings.php:327
+msgid "Classic — teal-accented row with a \"View\" button"
+msgstr "Klasično — redak s tirkiznim naglaskom i gumbom \"Prikaži\""
+
+#: admin/class-eggl-settings.php:328
+msgid "Custom — your own text, click to open the notice"
+msgstr "Prilagođeno — vlastiti tekst, klik otvara obavijest"
+
+#: admin/class-eggl-settings.php:330
+msgid "Visual style of the compact notice trigger shown in \"popup\" and \"nested\" display mode, and on the checkout page."
+msgstr "Vizualni stil kompaktnog pokretača obavijesti prikazanog u \"skočnom\" i \"ugniježđenom\" načinu prikaza, te na stranici blagajne."
+
+#: admin/class-eggl-settings.php:335
+msgid "e.g. Click here to see your legal guarantee rights"
+msgstr "npr. Kliknite ovdje za svoja prava na zakonsko jamstvo"
+
+#: admin/class-eggl-settings.php:336
+msgid "Shown on the front end as a plain clickable text — click opens the same legal-guarantee notice. Only used when Row style is set to \"Custom\"; falls back to the notice title if left empty."
+msgstr "Prikazuje se na frontendu kao obični klikabilni tekst — klikom se otvara ista obavijest o zakonskom jamstvu. Koristi se samo kada je Stil retka postavljen na \"Prilagođeno\"; ako je prazno, vraća se na naslov obavijesti."
+
+#: admin/class-eggl-settings.php:342
+msgid "Font size (px)"
+msgstr "Veličina fonta (px)"
+
+#: admin/class-eggl-settings.php:344
+msgid "Text size of the custom trigger; the shield icon and chevron scale with it automatically."
+msgstr "Veličina teksta prilagođenog pokretača; ikona štita i strelica se automatski skaliraju s njom."
+
+#: admin/class-eggl-settings.php:348 admin/class-eggl-settings.php:403
+msgid "Shortcode:"
+msgstr "Kratki kod:"
+
+#: admin/class-eggl-settings.php:349
+msgid "Or add the \"EU Guarantee Notice\" block in the editor."
+msgstr "Ili dodajte blok \"Obavijest o EU jamstvu\" u uređivaču."
+
+#: admin/class-eggl-settings.php:350
+msgid "Always available — uses the same display mode and row style settings above. Also requires \"Enable\" above to be on."
+msgstr "Uvijek dostupno — koristi iste postavke načina prikaza i stila retka iznad. Također zahtijeva da je \"Omogući\" iznad uključeno."
+
+#: admin/class-eggl-settings.php:355
+msgid "Where the legal-guarantee notice appears on the product page."
+msgstr "Gdje se obavijest o zakonskom jamstvu pojavljuje na stranici proizvoda."
+
+#: admin/class-eggl-settings.php:360
+msgid "Where the GARAN durability label appears on the product page."
+msgstr "Gdje se GARAN oznaka trajnosti pojavljuje na stranici proizvoda."
+
+#: admin/class-eggl-settings.php:366 admin/class-eggl-settings.php:381
+msgid "Width (px)"
+msgstr "Širina (px)"
+
+#: admin/class-eggl-settings.php:368
+msgid "Sets the size of the compact GARAN badge shown in \"popup\" and \"nested\" display mode. Height adjusts automatically to keep the graphic in proportion. Does not affect \"full\" display mode, which always shows the complete graphic at its standard size."
+msgstr "Postavlja veličinu kompaktne GARAN značke prikazane u \"skočnom\" i \"ugniježđenom\" načinu prikaza. Visina se automatski prilagođava kako bi se zadržale proporcije grafike. Ne utječe na \"puni\" način prikaza, koji uvijek prikazuje cjelovitu grafiku u standardnoj veličini."
+
+#: admin/class-eggl-settings.php:373
+msgid "Show the label at checkout for products in the basket that have one"
+msgstr "Prikaži oznaku na blagajni za proizvode u košarici koji je imaju"
+
+#: admin/class-eggl-settings.php:374
+msgid "Article 8(2) of the Consumer Rights Directive names the durability label among the information that must be shown directly before the consumer places the order."
+msgstr "Članak 8. stavak 2. Direktive o pravima potrošača navodi oznaku trajnosti među informacijama koje se moraju prikazati neposredno prije nego što potrošač izvrši narudžbu."
+
+#: admin/class-eggl-settings.php:375
+msgid "Works on the classic checkout and the block checkout. Also shows on the classic Cart page, under each qualifying item's thumbnail image."
+msgstr "Radi na klasičnoj i blok blagajni. Prikazuje se i na klasičnoj stranici košarice, ispod sličice svake stavke koja ispunjava uvjete."
+
+#: admin/class-eggl-settings.php:383
+msgid "Sets the size of the compact GARAN badge shown at checkout and on the Cart page. Kept separate from the main \"Badge width\" above, since checkout/cart item rows are usually much narrower."
+msgstr "Postavlja veličinu kompaktne GARAN značke prikazane na blagajni i stranici košarice. Odvojeno je od glavne postavke \"Širina značke\" iznad, jer su redci stavki na blagajni/košarici obično mnogo uži."
+
+#: admin/class-eggl-settings.php:388
+msgid "Add the GARAN durability label to WooCommerce order confirmation emails"
+msgstr "Dodaj GARAN oznaku trajnosti u WooCommerce e-poštu potvrde narudžbe"
+
+#: admin/class-eggl-settings.php:389
+msgid "Shown to the customer only (never in the admin's copy), once per qualifying product in the order, on the processing, on-hold, and completed order emails, and on the customer invoice email."
+msgstr "Prikazuje se samo kupcu (nikad u kopiji za administratora), jednom po proizvodu koji ispunjava uvjete u narudžbi, u e-porukama za narudžbu u obradi, na čekanju i dovršenu narudžbu, te u e-pošti s računom za kupca."
+
+#: admin/class-eggl-settings.php:395
+msgid "Short text line per product with a link that opens the label graphic"
+msgstr "Kratki redak teksta po proizvodu s poveznicom koja otvara grafiku oznake"
+
+#: admin/class-eggl-settings.php:396
+msgid "Full label graphic (embedded per product)"
+msgstr "Puna grafika oznake (ugrađena po proizvodu)"
+
+#: admin/class-eggl-settings.php:397
+msgid "Short text line per product, with the label graphic sent as a file attachment"
+msgstr "Kratki redak teksta po proizvodu, s grafikom oznake poslanom kao privitak"
+
+#: admin/class-eggl-settings.php:399
+msgid "\"Short text line\" keeps the email compact: product name and guarantee duration, with a link that opens that product's actual GARAN badge (brand/model/years) as a standalone image. \"Full label graphic\" renders that same badge as a real image directly in the email for every qualifying product — this adds real height with multiple products. \"Attachment\" keeps the same short text line but attaches each qualifying product's label graphic as a PNG file to the email instead of embedding or linking it. Rendered with the bundled font and template graphic (no server configuration needed); if that ever isn't possible it automatically falls back to the same short text line instead of showing nothing."
+msgstr "\"Kratki redak teksta\" održava e-poštu kompaktnom: naziv proizvoda i trajanje jamstva, s poveznicom koja otvara stvarnu GARAN značku proizvoda (marka/model/godine) kao samostalnu sliku. \"Puna grafika oznake\" prikazuje istu značku kao stvarnu sliku izravno u e-pošti za svaki proizvod koji ispunjava uvjete — to znatno povećava visinu e-pošte s više proizvoda. \"Privitak\" zadržava isti kratki redak teksta, ali grafiku oznake svakog proizvoda koji ispunjava uvjete prilaže e-pošti kao PNG datoteku umjesto ugrađivanja ili povezivanja. Izrađuje se s uključenim fontom i predloškom grafike (nije potrebna konfiguracija poslužitelja); ako to ikada nije moguće, automatski se vraća na isti kratki redak teksta umjesto da ne prikaže ništa."
+
+#: admin/class-eggl-settings.php:404
+msgid "Placed on a single product page with no attributes, it pulls the duration/brand/model straight from that product's saved EU Guarantee data (Product data → EU Guarantee) and only shows if that product actually qualifies."
+msgstr "Postavljeno na stranici pojedinog proizvoda bez atributa, povlači trajanje/marku/model izravno iz spremljenih podataka o EU jamstvu tog proizvoda (Podaci proizvoda → EU jamstvo) i prikazuje se samo ako taj proizvod doista ispunjava uvjete."
+
+#: admin/class-eggl-settings.php:405
+msgid "Or add the \"GARAN label\" block, which defaults to the same \"use saved product data\" behaviour, or fills in the same three fields with a live preview when turned off."
+msgstr "Ili dodajte blok \"GARAN oznaka\", koji prema zadanim postavkama koristi isto ponašanje \"koristi spremljene podatke proizvoda\", ili popunite ista tri polja s prikazom uživo kada je isključeno."
+
+#: admin/class-eggl-settings.php:406
+msgid "Give it years/brand/model explicitly — e.g. [eu_garan years=\"5\" brand=\"Acme\" model=\"AC-1200\"] — to override the saved product data and render unconditionally wherever placed, skipping the eligibility check. Uses the same display mode setting above either way. Also requires \"Enable\" above to be on."
+msgstr "Izričito unesite godine/marku/model — npr. [eu_garan years=\"5\" brand=\"Acme\" model=\"AC-1200\"] — kako biste zaobišli spremljene podatke proizvoda i prikazali oznaku bezuvjetno gdje god je postavljena, preskačući provjeru ispunjavanja uvjeta. U oba slučaja koristi istu postavku načina prikaza iznad. Također zahtijeva da je \"Omogući\" iznad uključeno."
+
+#: admin/class-eggl-settings.php:411
+msgid "Show the EU legal-guarantee notice on product pages"
+msgstr "Prikaži obavijest o zakonskom jamstvu EU-a na stranicama proizvoda"
+
+#: admin/class-eggl-settings.php:412
+msgid "Site-wide switch. Turn off to hide the notice everywhere, regardless of per-product settings."
+msgstr "Prekidač za cijelu stranicu. Isključite da biste posvuda sakrili obavijest, bez obzira na postavke po proizvodu."
+
+#: admin/class-eggl-settings.php:417
+msgid "Show the GARAN durability label for qualifying products"
+msgstr "Prikaži GARAN oznaku trajnosti za proizvode koji ispunjavaju uvjete"
+
+#: admin/class-eggl-settings.php:418
+msgid "Site-wide switch. Turn off to hide the GARAN label everywhere, even for products set up to show it. Set the manufacturer guarantee per product under Product data → EU Guarantee."
+msgstr "Prekidač za cijelu stranicu. Isključite da biste posvuda sakrili GARAN oznaku, čak i za proizvode postavljene da je prikazuju. Postavite jamstvo proizvođača po proizvodu u Podaci proizvoda → EU jamstvo."
+
+#: admin/class-eggl-settings.php:423
+msgid "Show a \"Your legal guarantee rights\" sentence in the site header, on every page"
+msgstr "Prikaži rečenicu \"Vaša prava na zakonsko jamstvo\" u zaglavlju stranice, na svakoj stranici"
+
+#: admin/class-eggl-settings.php:424
+msgid "Automatically added as a menu item next to Home / Cart / Checkout — in the desktop, tablet, and mobile navigation alike. The harmonised legal-guarantee notice appears in a small preview on mouse roll-over, and in full on click or tap. Falls back to a standalone banner if no navigation menu can be resolved."
+msgstr "Automatski dodano kao stavka izbornika pored Početna / Košarica / Blagajna — u navigaciji za stolna računala, tablete i mobilne uređaje. Usklađena obavijest o zakonskom jamstvu pojavljuje se u malom pregledu pri prelasku mišem, a u cijelosti pri kliku ili dodiru. Ako se ne može pronaći izbornik za navigaciju, prikazuje se kao samostalni baner."
+
+#: admin/class-eggl-settings.php:429
+msgid "Show the legal-guarantee notice on the Checkout page, under the \"Checkout\" heading"
+msgstr "Prikaži obavijest o zakonskom jamstvu na stranici blagajne, ispod naslova \"Blagajna\""
+
+#: admin/class-eggl-settings.php:430
+msgid "Works with both the classic checkout shortcode and the block-based Checkout page."
+msgstr "Radi i s kratkim kodom klasične blagajne i sa stranicom blagajne temeljenom na blokovima."
+
+#: admin/class-eggl-settings.php:435
+msgid "Add the notice to WooCommerce order confirmation emails"
+msgstr "Dodaj obavijest u WooCommerce e-poštu potvrde narudžbe"
+
+#: admin/class-eggl-settings.php:436
+msgid "Shown to the customer only (never in the admin's copy) on the processing, on-hold, and completed order emails, and on the customer invoice email."
+msgstr "Prikazuje se samo kupcu (nikad u kopiji za administratora) u e-porukama za narudžbu u obradi, na čekanju i dovršenu narudžbu, te u e-pošti s računom za kupca."
+
+#: admin/class-eggl-settings.php:442
+msgid "Full notice graphic (embedded image)"
+msgstr "Puna grafika obavijesti (ugrađena slika)"
+
+#: admin/class-eggl-settings.php:443
+msgid "Short text line with a link that opens the notice graphic"
+msgstr "Kratki redak teksta s poveznicom koja otvara grafiku obavijesti"
+
+#: admin/class-eggl-settings.php:444
+msgid "Short text line, with the notice graphic sent as a file attachment"
+msgstr "Kratki redak teksta, s grafikom obavijesti poslanom kao privitak"
+
+#: admin/class-eggl-settings.php:446
+msgid "\"Full notice graphic\" is embedded directly in the email so it still shows if the recipient's mail client blocks remote images by default. \"Short text line\" keeps the email compact — the link opens the same official notice graphic in a new tab instead. \"Attachment\" keeps that same short text line but attaches the official notice graphic to the email as a file instead of linking or embedding it."
+msgstr "\"Puna grafika obavijesti\" ugrađena je izravno u e-poštu pa se i dalje prikazuje ako klijent e-pošte primatelja zadano blokira udaljene slike. \"Kratki redak teksta\" održava e-poštu kompaktnom — poveznica umjesto toga otvara istu službenu grafiku obavijesti u novoj kartici. \"Privitak\" zadržava isti kratki redak teksta, ali službenu grafiku obavijesti prilaže e-pošti kao datoteku umjesto povezivanja ili ugrađivanja."
+
+#: admin/class-eggl-settings.php:451
+msgid "Show a small \"Powered by GARAN Labs\" credit under the notice"
+msgstr "Prikaži male zasluge \"Powered by GARAN Labs\" ispod obavijesti"
+
+#: admin/class-eggl-settings.php:452
+msgid "Off by default. Turn on only if you want to display the credit on your site."
+msgstr "Zadano isključeno. Uključite samo ako želite prikazati zasluge na svojoj stranici."
+
+#: admin/class-eggl-settings.php:457
+msgid "Also delete all settings when the plugin is deleted"
+msgstr "Također izbriši sve postavke pri brisanju dodatka"
+
+#: admin/class-eggl-settings.php:458
+msgid "Off by default — settings survive a delete/reinstall. Tick only for a clean removal."
+msgstr "Zadano isključeno — postavke opstaju nakon brisanja/ponovne instalacije. Označite samo za potpuno uklanjanje."
+
+#: admin/class-eggl-vendor-uploads.php:20
+#: admin/class-eggl-vendor-uploads.php:21
+#: admin/views/eggl-vendor-uploads-page.php:11
+msgid "Vendor GARAN Labels"
+msgstr "GARAN oznake dobavljača"
+
+#: admin/class-eggl-vendor-uploads.php:43
+msgid "Select or upload the vendor GARAN label image"
+msgstr "Odaberite ili prenesite sliku GARAN oznake dobavljača"
+
+#: admin/class-eggl-vendor-uploads.php:44
+msgid "Use this image"
+msgstr "Koristi ovu sliku"
+
+#: admin/class-eggl-product-fields.php:16
+msgid "EU Guarantee"
+msgstr "EU jamstvo"
+
+#: admin/class-eggl-product-fields.php:61
+msgid "EU guarantee applies"
+msgstr "Primjenjuje se EU jamstvo"
+
+#: admin/class-eggl-product-fields.php:62
+msgid "On for physical goods (B2C). Turn off for out-of-scope items (e.g. food)."
+msgstr "Uključeno za fizičku robu (B2C). Isključite za artikle izvan opsega (npr. hranu)."
+
+#: admin/class-eggl-product-fields.php:73
+msgid "Show GARAN label for this product"
+msgstr "Prikaži GARAN oznaku za ovaj proizvod"
+
+#: admin/class-eggl-product-fields.php:77
+msgid "Guarantee duration (whole years)"
+msgstr "Trajanje jamstva (cijele godine)"
+
+#: admin/class-eggl-product-fields.php:80
+msgid "Only durations of more than 2 years qualify — enter 3 or more."
+msgstr "Uvjete ispunjavaju samo trajanja dulja od 2 godine — unesite 3 ili više."
+
+#: admin/class-eggl-product-fields.php:84
+msgid "Brand/Trademark (producer)"
+msgstr "Marka/žig (proizvođač)"
+
+#: admin/class-eggl-product-fields.php:93
+msgid "Model identifier"
+msgstr "Identifikator modela"
+
+#: admin/class-eggl-product-fields.php:103
+msgid "I confirm that the producer offers this durability guarantee free of charge, that it covers the entire good, and that this information is available to me."
+msgstr "Potvrđujem da proizvođač nudi ovo jamstvo trajnosti besplatno, da pokriva cijelu robu i da su mi te informacije dostupne."
+
+#: admin/class-eggl-product-fields.php:106
+msgid "Saved with this product’s Update/Publish button."
+msgstr "Spremljeno gumbom Ažuriraj/Objavi ovog proizvoda."
+
+#: admin/class-eggl-product-fields.php:110
+msgid "Preview"
+msgstr "Pregled"
+
+#: admin/class-eggl-product-fields.php:118 public/class-eggl-frontend.php:1301
+msgid "GARAN durability label preview"
+msgstr "Pregled GARAN oznake trajnosti"
+
+#: admin/class-eggl-product-fields.php:122
+msgid "This is exactly how the label will render in your storefront."
+msgstr "Ovo je točno kako će se oznaka prikazati u vašoj trgovini."
+
+#: admin/class-eggl-product-fields.php:123
+msgid "This label will not show on the frontend while \"Show GARAN label\" is off."
+msgstr "Ova se oznaka neće prikazati na frontendu dok je \"Prikaži GARAN oznaku\" isključeno."
+
+#: admin/views/eggl-settings-page.php:9
+msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
+msgstr "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
+
+#: admin/views/eggl-settings-page.php:10
+msgid "Display the harmonised EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label on your product pages, in 24 languages. This plugin is a display helper and does not provide legal advice or guarantee compliance."
+msgstr "Prikažite usklađenu obavijest o zakonskom jamstvu EU-a (Uredba (EU) 2025/1960) i GARAN oznaku trajnosti na stranicama svojih proizvoda, na 24 jezika. Ovaj dodatak je pomagalo za prikaz i ne pruža pravni savjet niti jamči usklađenost."
+
+#: admin/views/eggl-settings-page.php:16
+msgid "Display"
+msgstr "Prikaz"
+
+#: admin/views/eggl-settings-page.php:69
+msgid "Save changes"
+msgstr "Spremi promjene"
+
+#: admin/views/eggl-vendor-uploads-page.php:12
+msgid "If a manufacturer or vendor already supplies you with a ready-made GARAN durability label image for a product, upload it here — it then replaces this plugin's own generated label everywhere it would normally show for that product (product page, checkout, cart, and order-confirmation emails). Leave products without one alone; they keep using the label generated from their Brand/Model/Duration fields."
+msgstr "Ako vam proizvođač ili dobavljač već isporučuje gotovu sliku GARAN oznake trajnosti za proizvod, prenesite je ovdje — ona tada zamjenjuje oznaku koju generira ovaj dodatak posvuda gdje bi se inače prikazivala za taj proizvod (stranica proizvoda, blagajna, košarica i e-pošta potvrde narudžbe). Proizvode bez slike ostavite kakvi jesu; oni i dalje koriste oznaku generiranu iz polja Marka/Model/Trajanje."
+
+#: admin/views/eggl-vendor-uploads-page.php:16
+msgid "Vendor GARAN label image saved."
+msgstr "Slika GARAN oznake dobavljača spremljena."
+
+#: admin/views/eggl-vendor-uploads-page.php:18
+msgid "Vendor GARAN label image removed — this product now uses the generated label again."
+msgstr "Slika GARAN oznake dobavljača uklonjena — ovaj proizvod sada ponovno koristi generiranu oznaku."
+
+#: admin/views/eggl-vendor-uploads-page.php:20
+msgid "Could not save — choose both a product and an image."
+msgstr "Nije moguće spremiti — odaberite i proizvod i sliku."
+
+#: admin/views/eggl-vendor-uploads-page.php:24
+msgid "If a product has both a vendor image here and its own Brand/Model/Duration filled in under Product data → EU Guarantee, the vendor image wins: it always shows in place of the generated label graphic, wherever the label would normally appear. The compact preview badge (before a shopper clicks to expand it) still shows the duration you entered there, if any — only the full label graphic is replaced."
+msgstr "Ako proizvod ima i sliku dobavljača ovdje i vlastite podatke Marka/Model/Trajanje ispunjene u Podaci proizvoda → EU jamstvo, slika dobavljača ima prednost: uvijek se prikazuje umjesto generirane grafike oznake, gdje god bi se oznaka inače pojavila. Kompaktna značka pregleda (prije nego kupac klikne za proširenje) i dalje prikazuje trajanje koje ste ondje unijeli, ako postoji — zamjenjuje se samo puna grafika oznake."
+
+#: admin/views/eggl-vendor-uploads-page.php:29
+msgid "Upload a vendor label for a product"
+msgstr "Prenesite oznaku dobavljača za proizvod"
+
+#: admin/views/eggl-vendor-uploads-page.php:37
+#: admin/views/eggl-vendor-uploads-page.php:83
+msgid "Product"
+msgstr "Proizvod"
+
+#: admin/views/eggl-vendor-uploads-page.php:40
+msgid "Search for a product…"
+msgstr "Pretraži proizvod…"
+
+#: admin/views/eggl-vendor-uploads-page.php:46
+msgid "Label image"
+msgstr "Slika oznake"
+
+#: admin/views/eggl-vendor-uploads-page.php:50
+msgid "Select or upload image"
+msgstr "Odaberite ili prenesite sliku"
+
+#: admin/views/eggl-vendor-uploads-page.php:51
+#: admin/views/eggl-vendor-uploads-page.php:105
+msgid "Remove"
+msgstr "Ukloni"
+
+#: admin/views/eggl-vendor-uploads-page.php:52
+msgid "Any image file from your Media Library. It will be shown as-is — full size in \"Full\" display mode, and inside the popup/nested panel in the other modes — in place of the generated label."
+msgstr "Bilo koja slikovna datoteka iz vaše Medijske biblioteke. Prikazat će se onakva kakva jest — u punoj veličini u \"Punom\" načinu prikaza, i unutar skočnog/ugniježđenog panela u ostalim načinima — umjesto generirane oznake."
+
+#: admin/views/eggl-vendor-uploads-page.php:57
+msgid "Duration (years)"
+msgstr "Trajanje (godine)"
+
+#: admin/views/eggl-vendor-uploads-page.php:62
+msgid "Optional — only used for the compact preview badge shown before a shopper clicks to see the full image (e.g. \"5 | GARAN\"). Doesn't require also filling in this product's own Duration/confirmation fields under Product data → EU Guarantee. Leave blank to leave that number off the badge."
+msgstr "Neobvezno — koristi se samo za kompaktnu značku pregleda prikazanu prije nego kupac klikne za prikaz pune slike (npr. \"5 | GARAN\"). Ne zahtijeva da ispunite i vlastita polja Trajanje/potvrda ovog proizvoda u Podaci proizvoda → EU jamstvo. Ostavite prazno da taj broj izostavite sa značke."
+
+#: admin/views/eggl-vendor-uploads-page.php:66
+msgid "Save vendor label for this product"
+msgstr "Spremi oznaku dobavljača za ovaj proizvod"
+
+#: admin/views/eggl-vendor-uploads-page.php:73
+msgid "Products currently using a vendor label"
+msgstr "Proizvodi koji trenutačno koriste oznaku dobavljača"
+
+#: admin/views/eggl-vendor-uploads-page.php:77
+msgid "None yet."
+msgstr "Još nema nijednog."
+
+#: admin/views/eggl-vendor-uploads-page.php:82
+msgid "Image"
+msgstr "Slika"
+
+#: admin/views/eggl-vendor-uploads-page.php:84
+msgid "Badge duration"
+msgstr "Trajanje na znački"
+
+#: admin/views/eggl-vendor-uploads-page.php:104
+msgid "Remove this vendor label? The product will go back to the generated label."
+msgstr "Ukloniti ovu oznaku dobavljača? Proizvod će se vratiti na generiranu oznaku."
+
+#: admin/views/eggl-vendor-uploads-page.php:121
+msgid "&laquo; Previous"
+msgstr "&laquo; Prethodno"
+
+#: admin/views/eggl-vendor-uploads-page.php:122
+msgid "Next &raquo;"
+msgstr "Sljedeće &raquo;"
+
+#: blocks/notice/edit.js:20
+msgid "EU Guarantee Notice (rendered on the front end)"
+msgstr "Obavijest o EU jamstvu (prikazuje se na frontendu)"
+
+#: blocks/garan/edit.js:70
+msgid "Use this product's saved EU Guarantee data"
+msgstr "Koristi spremljene podatke o EU jamstvu ovog proizvoda"
+
+#: blocks/garan/edit.js:86
+msgid "Duration, brand, and model are pulled from this product's saved EU Guarantee data (Product data → EU Guarantee tab) when this block renders on that product. Only shows if the product qualifies. No preview here — check the front end after publishing, or turn this off to set your own values with a live preview."
+msgstr "Trajanje, marka i model preuzimaju se iz spremljenih podataka o EU jamstvu ovog proizvoda (kartica Podaci proizvoda → EU jamstvo) kada se ovaj blok prikazuje na tom proizvodu. Prikazuje se samo ako proizvod ispunjava uvjete. Ovdje nema pregleda — provjerite frontend nakon objave, ili isključite ovo da biste postavili vlastite vrijednosti s prikazom uživo."
+
+#: blocks/garan/edit.js:104
+msgid "Guarantee duration (years)"
+msgstr "Trajanje jamstva (godine)"
+
+#: blocks/garan/edit.js:113
+msgid "Brand/Trademark"
+msgstr "Marka/žig"

@@ -1,0 +1,858 @@
+# Slovak translation for EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce.
+# Copyright (C) 2026 GARAN Labs
+# This file is distributed under the same license as the EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: EU Legal-Guarantee Notice & GARAN Durability Label for "
+"WooCommerce 1.9.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-17 11:18+0530\n"
+"PO-Revision-Date: 2026-09-17 05:51+0000\n"
+"Last-Translator: GARAN Labs <support@garanlabs.eu>\n"
+"Language-Team: Slovenčina <LL@li.org>\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: manual\n"
+
+#: garanlabs-eu-guarantee-notice-durability-labels.php:50
+msgid ""
+"EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce requires "
+"WooCommerce."
+msgstr ""
+"EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce vyžaduje "
+"WooCommerce."
+
+#: includes/class-eggl-deactivation-feedback.php:25
+msgid "Quick Feedback — 30 Seconds!"
+msgstr "Rýchla spätná väzba — 30 sekúnd!"
+
+#: includes/class-eggl-deactivation-feedback.php:27
+msgid "Close"
+msgstr "Zavrieť"
+
+#: includes/class-eggl-deactivation-feedback.php:33
+msgid ""
+"Please let us know why you're deactivating — your feedback helps us improve "
+"the plugin."
+msgstr ""
+"Dajte nám prosím vedieť, prečo plugin deaktivujete — vaša spätná väzba nám "
+"pomáha plugin zlepšovať."
+
+#: includes/class-eggl-deactivation-feedback.php:36
+msgid "Please tell us why you are deactivating the plugin…"
+msgstr "Povedzte nám prosím, prečo plugin deaktivujete…"
+
+#: includes/class-eggl-deactivation-feedback.php:43
+msgid "Skip & Deactivate"
+msgstr "Preskočiť a deaktivovať"
+
+#: includes/class-eggl-deactivation-feedback.php:46
+msgid "Submit & Deactivate"
+msgstr "Odoslať a deaktivovať"
+
+#: includes/class-eggl-deactivation-feedback.php:95
+msgid "Sending…"
+msgstr "Odosiela sa…"
+
+#: admin/class-eggl-settings.php:21 admin/class-eggl-settings.php:22
+msgid "EU Guarantee & GARAN"
+msgstr "Záruka EÚ a GARAN"
+
+#: admin/class-eggl-settings.php:33
+msgid "Settings"
+msgstr "Nastavenia"
+
+#: admin/class-eggl-settings.php:128
+msgid "General"
+msgstr "Všeobecné"
+
+#: admin/class-eggl-settings.php:130
+msgid "Display language"
+msgstr "Zobrazovaný jazyk"
+
+#: admin/class-eggl-settings.php:133
+msgid "Legal Guarantee Notice (Annex I)"
+msgstr "Oznámenie o zákonnej záruke (Príloha I)"
+
+#: admin/class-eggl-settings.php:135 admin/class-eggl-settings.php:160
+msgid "Enable"
+msgstr "Povoliť"
+
+#: admin/class-eggl-settings.php:137 admin/class-eggl-settings.php:162
+msgid "Display mode"
+msgstr "Režim zobrazenia"
+
+#: admin/class-eggl-settings.php:139
+msgid "Row style"
+msgstr "Štýl riadku"
+
+#: admin/class-eggl-settings.php:141
+msgid "Custom trigger text"
+msgstr "Vlastný text spúšťača"
+
+#: admin/class-eggl-settings.php:143
+msgid "Custom trigger size"
+msgstr "Vlastná veľkosť spúšťača"
+
+#: admin/class-eggl-settings.php:145 admin/class-eggl-settings.php:164
+msgid "Product page position"
+msgstr "Pozícia na stránke produktu"
+
+#: admin/class-eggl-settings.php:147
+msgid "Header notice"
+msgstr "Oznámenie v hlavičke"
+
+#: admin/class-eggl-settings.php:149 admin/class-eggl-settings.php:168
+msgid "Checkout page"
+msgstr "Stránka pokladne"
+
+#: admin/class-eggl-settings.php:151 admin/class-eggl-settings.php:172
+msgid "Order confirmation email"
+msgstr "E-mail s potvrdením objednávky"
+
+#: admin/class-eggl-settings.php:153 admin/class-eggl-settings.php:174
+msgid "Email content"
+msgstr "Obsah e-mailu"
+
+#: admin/class-eggl-settings.php:155 admin/class-eggl-settings.php:176
+msgid "Manual placement"
+msgstr "Manuálne umiestnenie"
+
+#: admin/class-eggl-settings.php:158
+msgid "GARAN Durability Label (Annex II)"
+msgstr "Štítok trvanlivosti GARAN (Príloha II)"
+
+#: admin/class-eggl-settings.php:166
+msgid "Badge width"
+msgstr "Šírka odznaku"
+
+#: admin/class-eggl-settings.php:170
+msgid "Checkout badge size"
+msgstr "Veľkosť odznaku v pokladni"
+
+#: admin/class-eggl-settings.php:179 admin/views/eggl-settings-page.php:17
+msgid "Advanced"
+msgstr "Rozšírené"
+
+#: admin/class-eggl-settings.php:181
+msgid "Plugin credit"
+msgstr "Poďakovanie za plugin"
+
+#: admin/class-eggl-settings.php:183
+msgid "On plugin deletion"
+msgstr "Pri odstránení pluginu"
+
+#: admin/class-eggl-settings.php:188
+msgid ""
+"Settings that apply site-wide, to both the legal-guarantee notice and the "
+"GARAN label."
+msgstr ""
+"Nastavenia, ktoré platia pre celý web, tak pre oznámenie o zákonnej záruke, "
+"ako aj pre štítok GARAN."
+
+#: admin/class-eggl-settings.php:192
+msgid ""
+"Everything related to the harmonised EU legal-guarantee notice: where and "
+"how it appears."
+msgstr ""
+"Všetko súvisiace s harmonizovaným oznámením EÚ o zákonnej záruke: kde a ako "
+"sa zobrazuje."
+
+#: admin/class-eggl-settings.php:196
+msgid ""
+"Everything related to the GARAN commercial durability label: where and how "
+"it appears. Set the manufacturer guarantee per product under Product data → "
+"EU Guarantee."
+msgstr ""
+"Všetko súvisiace s komerčným štítkom trvanlivosti GARAN: kde a ako sa "
+"zobrazuje. Záruku výrobcu nastavte pre každý produkt v sekcii Údaje o "
+"produkte → EU Guarantee."
+
+#: admin/class-eggl-settings.php:197
+msgid ""
+"Edit a WooCommerce product and open the \"EU Guarantee\" tab in the product "
+"data box. Fill Guarantee duration, brand and model there and the label "
+"appears on that product."
+msgstr ""
+"Upravte produkt WooCommerce a otvorte kartu „EU Guarantee“ v paneli údajov "
+"o produkte. Vyplňte tam dĺžku trvania záruky, značku a model a štítok sa "
+"pri danom produkte zobrazí."
+
+#: admin/class-eggl-settings.php:201
+msgid ""
+"Housekeeping: plugin credit and what happens to your settings on removal."
+msgstr ""
+"Údržba: poďakovanie za plugin a čo sa stane s vašimi nastaveniami pri "
+"odstránení."
+
+#: admin/class-eggl-settings.php:273
+msgid "Language of the official legal-guarantee notice (Annex I)."
+msgstr "Jazyk oficiálneho oznámenia o zákonnej záruke (Príloha I)."
+
+#: admin/class-eggl-settings.php:279
+msgid "Before the product summary (above the title)"
+msgstr "Pred zhrnutím produktu (nad názvom)"
+
+#: admin/class-eggl-settings.php:280
+msgid "Under the product image (inside the gallery)"
+msgstr "Pod obrázkom produktu (vnútri galérie)"
+
+#: admin/class-eggl-settings.php:281
+msgid "After the product title"
+msgstr "Za názvom produktu"
+
+#: admin/class-eggl-settings.php:282
+msgid "After the price"
+msgstr "Za cenou"
+
+#: admin/class-eggl-settings.php:283
+msgid "After the short description (default)"
+msgstr "Za krátkym popisom (predvolené)"
+
+#: admin/class-eggl-settings.php:284
+msgid "After Add to cart"
+msgstr "Za tlačidlom Pridať do košíka"
+
+#: admin/class-eggl-settings.php:285
+msgid "After the product summary (near the tabs)"
+msgstr "Za zhrnutím produktu (pri kartách)"
+
+#: admin/class-eggl-settings.php:299
+msgid "Popup — compact summary that opens the full graphic in a dialog"
+msgstr ""
+"Vyskakovacie okno — kompaktné zhrnutie, ktoré otvorí celú grafiku v dialógu"
+
+#: admin/class-eggl-settings.php:300
+msgid "Full — display the full graphic directly on the page"
+msgstr "Úplné — zobrazí celú grafiku priamo na stránke"
+
+#: admin/class-eggl-settings.php:301
+msgid ""
+"Nested — compact trigger that expands the full graphic in place when clicked"
+msgstr ""
+"Vnorené — kompaktný spúšťač, ktorý po kliknutí rozbalí celú grafiku na "
+"mieste"
+
+#: admin/class-eggl-settings.php:311
+msgid "How the legal-guarantee notice displays on the product page."
+msgstr "Ako sa oznámenie o zákonnej záruke zobrazuje na stránke produktu."
+
+#: admin/class-eggl-settings.php:320
+msgid "How the GARAN durability label displays on the product page."
+msgstr "Ako sa štítok trvanlivosti GARAN zobrazuje na stránke produktu."
+
+#: admin/class-eggl-settings.php:326
+msgid "Minimal — light neutral row with a chevron (default)"
+msgstr "Minimálne — svetlý neutrálny riadok so šípkou (predvolené)"
+
+#: admin/class-eggl-settings.php:327
+msgid "Classic — teal-accented row with a \"View\" button"
+msgstr "Klasické — riadok zvýraznený tyrkysovou s tlačidlom „View“"
+
+#: admin/class-eggl-settings.php:328
+msgid "Custom — your own text, click to open the notice"
+msgstr "Vlastné — váš vlastný text, kliknutím sa otvorí oznámenie"
+
+#: admin/class-eggl-settings.php:330
+msgid ""
+"Visual style of the compact notice trigger shown in \"popup\" and \"nested\" "
+"display mode, and on the checkout page."
+msgstr ""
+"Vizuálny štýl kompaktného spúšťača oznámenia zobrazeného v režimoch "
+"zobrazenia „popup“ a „nested“ a na stránke pokladne."
+
+#: admin/class-eggl-settings.php:335
+msgid "e.g. Click here to see your legal guarantee rights"
+msgstr "napr. Kliknutím sem zobrazíte svoje práva vyplývajúce zo zákonnej záruky"
+
+#: admin/class-eggl-settings.php:336
+msgid ""
+"Shown on the front end as a plain clickable text — click opens the same "
+"legal-guarantee notice. Only used when Row style is set to \"Custom\"; falls "
+"back to the notice title if left empty."
+msgstr ""
+"Na verejnej časti webu sa zobrazuje ako jednoduchý klikateľný text — po "
+"kliknutí sa otvorí rovnaké oznámenie o zákonnej záruke. Používa sa iba ak "
+"je Štýl riadku nastavený na „Custom“; ak zostane prázdny, použije sa názov "
+"oznámenia."
+
+#: admin/class-eggl-settings.php:342
+msgid "Font size (px)"
+msgstr "Veľkosť písma (px)"
+
+#: admin/class-eggl-settings.php:344
+msgid ""
+"Text size of the custom trigger; the shield icon and chevron scale with it "
+"automatically."
+msgstr ""
+"Veľkosť textu vlastného spúšťača; ikona štítu a šípka sa jej automaticky "
+"prispôsobia."
+
+#: admin/class-eggl-settings.php:348 admin/class-eggl-settings.php:403
+msgid "Shortcode:"
+msgstr "Shortcode:"
+
+#: admin/class-eggl-settings.php:349
+msgid "Or add the \"EU Guarantee Notice\" block in the editor."
+msgstr "Alebo pridajte blok „EU Guarantee Notice“ v editore."
+
+#: admin/class-eggl-settings.php:350
+msgid ""
+"Always available — uses the same display mode and row style settings above. "
+"Also requires \"Enable\" above to be on."
+msgstr ""
+"Vždy dostupné — používa rovnaké nastavenia režimu zobrazenia a štýlu "
+"riadku uvedené vyššie. Vyžaduje tiež, aby bola vyššie zapnutá voľba "
+"„Enable“."
+
+#: admin/class-eggl-settings.php:355
+msgid "Where the legal-guarantee notice appears on the product page."
+msgstr "Kde sa oznámenie o zákonnej záruke zobrazuje na stránke produktu."
+
+#: admin/class-eggl-settings.php:360
+msgid "Where the GARAN durability label appears on the product page."
+msgstr "Kde sa štítok trvanlivosti GARAN zobrazuje na stránke produktu."
+
+#: admin/class-eggl-settings.php:366 admin/class-eggl-settings.php:381
+msgid "Width (px)"
+msgstr "Šírka (px)"
+
+#: admin/class-eggl-settings.php:368
+msgid ""
+"Sets the size of the compact GARAN badge shown in \"popup\" and \"nested\" "
+"display mode. Height adjusts automatically to keep the graphic in "
+"proportion. Does not affect \"full\" display mode, which always shows the "
+"complete graphic at its standard size."
+msgstr ""
+"Nastavuje veľkosť kompaktného odznaku GARAN zobrazeného v režimoch "
+"zobrazenia „popup“ a „nested“. Výška sa automaticky prispôsobí, aby si "
+"grafika zachovala proporcie. Neovplyvňuje režim zobrazenia „full“, ktorý "
+"vždy zobrazuje celú grafiku v jej štandardnej veľkosti."
+
+#: admin/class-eggl-settings.php:373
+msgid "Show the label at checkout for products in the basket that have one"
+msgstr ""
+"Zobraziť štítok v pokladni pri produktoch v košíku, ktoré ho majú"
+
+#: admin/class-eggl-settings.php:374
+msgid ""
+"Article 8(2) of the Consumer Rights Directive names the durability label "
+"among the information that must be shown directly before the consumer places "
+"the order."
+msgstr ""
+"Článok 8 ods. 2 smernice o právach spotrebiteľov uvádza štítok trvanlivosti "
+"medzi informáciami, ktoré musia byť zobrazené priamo predtým, ako "
+"spotrebiteľ zadá objednávku."
+
+#: admin/class-eggl-settings.php:375
+msgid ""
+"Works on the classic checkout and the block checkout. Also shows on the "
+"classic Cart page, under each qualifying item's thumbnail image."
+msgstr ""
+"Funguje na klasickej aj blokovej pokladni. Zobrazuje sa aj na klasickej "
+"stránke košíka, pod miniatúrou každej vyhovujúcej položky."
+
+#: admin/class-eggl-settings.php:383
+msgid ""
+"Sets the size of the compact GARAN badge shown at checkout and on the Cart "
+"page. Kept separate from the main \"Badge width\" above, since checkout/cart "
+"item rows are usually much narrower."
+msgstr ""
+"Nastavuje veľkosť kompaktného odznaku GARAN zobrazeného v pokladni a na "
+"stránke košíka. Je udržiavaná oddelene od hlavnej voľby „Badge width“ "
+"vyššie, keďže riadky položiek v pokladni/košíku bývajú zvyčajne oveľa "
+"užšie."
+
+#: admin/class-eggl-settings.php:388
+msgid "Add the GARAN durability label to WooCommerce order confirmation emails"
+msgstr ""
+"Pridať štítok trvanlivosti GARAN do e-mailov s potvrdením objednávky "
+"WooCommerce"
+
+#: admin/class-eggl-settings.php:389
+msgid ""
+"Shown to the customer only (never in the admin's copy), once per qualifying "
+"product in the order, on the processing, on-hold, and completed order "
+"emails, and on the customer invoice email."
+msgstr ""
+"Zobrazuje sa iba zákazníkovi (nikdy v kópii pre administrátora), raz pre "
+"každý vyhovujúci produkt v objednávke, v e-mailoch pre spracovávané, "
+"pozastavené a dokončené objednávky, ako aj v e-maile s faktúrou pre "
+"zákazníka."
+
+#: admin/class-eggl-settings.php:395
+msgid "Short text line per product with a link that opens the label graphic"
+msgstr "Krátky text pre každý produkt s odkazom, ktorý otvorí grafiku štítku"
+
+#: admin/class-eggl-settings.php:396
+msgid "Full label graphic (embedded per product)"
+msgstr "Celá grafika štítku (vložená pre každý produkt)"
+
+#: admin/class-eggl-settings.php:397
+msgid ""
+"Short text line per product, with the label graphic sent as a file attachment"
+msgstr ""
+"Krátky text pre každý produkt, s grafikou štítku odoslanou ako príloha "
+"súboru"
+
+#: admin/class-eggl-settings.php:399
+msgid ""
+"\"Short text line\" keeps the email compact: product name and guarantee "
+"duration, with a link that opens that product's actual GARAN badge (brand/"
+"model/years) as a standalone image. \"Full label graphic\" renders that same "
+"badge as a real image directly in the email for every qualifying product — "
+"this adds real height with multiple products. \"Attachment\" keeps the same "
+"short text line but attaches each qualifying product's label graphic as a "
+"PNG file to the email instead of embedding or linking it. Rendered with the "
+"bundled font and template graphic (no server configuration needed); if that "
+"ever isn't possible it automatically falls back to the same short text line "
+"instead of showing nothing."
+msgstr ""
+"„Short text line“ udržuje e-mail kompaktný: názov produktu a dĺžka trvania "
+"záruky, s odkazom, ktorý otvorí skutočný odznak GARAN daného produktu "
+"(značka/model/roky) ako samostatný obrázok. „Full label graphic“ vykreslí "
+"ten istý odznak ako skutočný obrázok priamo v e-maile pre každý vyhovujúci "
+"produkt — pri viacerých produktoch to reálne zvyšuje výšku e-mailu. "
+"„Attachment“ zachováva rovnaký krátky text, ale grafiku štítku každého "
+"vyhovujúceho produktu pripája k e-mailu ako súbor PNG namiesto jej "
+"vloženia alebo prelinkovania. Vykresľuje sa pomocou priloženého fontu a "
+"šablóny (nie je potrebná žiadna konfigurácia servera); ak to niekedy nie "
+"je možné, automaticky sa použije rovnaký krátky text namiesto toho, aby sa "
+"nezobrazilo nič."
+
+#: admin/class-eggl-settings.php:404
+msgid ""
+"Placed on a single product page with no attributes, it pulls the duration/"
+"brand/model straight from that product's saved EU Guarantee data (Product "
+"data → EU Guarantee) and only shows if that product actually qualifies."
+msgstr ""
+"Umiestnený na stránke jednotlivého produktu bez atribútov načíta dĺžku "
+"trvania/značku/model priamo z uložených údajov EU Guarantee daného "
+"produktu (Údaje o produkte → EU Guarantee) a zobrazí sa iba vtedy, ak daný "
+"produkt skutočne spĺňa podmienky."
+
+#: admin/class-eggl-settings.php:405
+msgid ""
+"Or add the \"GARAN label\" block, which defaults to the same \"use saved "
+"product data\" behaviour, or fills in the same three fields with a live "
+"preview when turned off."
+msgstr ""
+"Alebo pridajte blok „GARAN label“, ktorý štandardne používa rovnaké "
+"správanie „use saved product data“, alebo pri vypnutí vyplňte rovnaké tri "
+"polia so živým náhľadom."
+
+#: admin/class-eggl-settings.php:406
+msgid ""
+"Give it years/brand/model explicitly — e.g. [eu_garan years=\"5\" "
+"brand=\"Acme\" model=\"AC-1200\"] — to override the saved product data and "
+"render unconditionally wherever placed, skipping the eligibility check. Uses "
+"the same display mode setting above either way. Also requires \"Enable\" "
+"above to be on."
+msgstr ""
+"Zadajte roky/značku/model výslovne — napr. [eu_garan years=\"5\" "
+"brand=\"Acme\" model=\"AC-1200\"] — čím prepíšete uložené údaje produktu a "
+"vykreslíte ho bezpodmienečne kdekoľvek je umiestnený, pričom sa preskočí "
+"kontrola oprávnenosti. V oboch prípadoch sa použije rovnaké nastavenie "
+"režimu zobrazenia vyššie. Vyžaduje tiež, aby bola vyššie zapnutá voľba "
+"„Enable“."
+
+#: admin/class-eggl-settings.php:411
+msgid "Show the EU legal-guarantee notice on product pages"
+msgstr "Zobraziť oznámenie EÚ o zákonnej záruke na stránkach produktov"
+
+#: admin/class-eggl-settings.php:412
+msgid ""
+"Site-wide switch. Turn off to hide the notice everywhere, regardless of per-"
+"product settings."
+msgstr ""
+"Prepínač pre celý web. Vypnutím oznámenie skryjete všade, bez ohľadu na "
+"nastavenia jednotlivých produktov."
+
+#: admin/class-eggl-settings.php:417
+msgid "Show the GARAN durability label for qualifying products"
+msgstr "Zobraziť štítok trvanlivosti GARAN pri vyhovujúcich produktoch"
+
+#: admin/class-eggl-settings.php:418
+msgid ""
+"Site-wide switch. Turn off to hide the GARAN label everywhere, even for "
+"products set up to show it. Set the manufacturer guarantee per product under "
+"Product data → EU Guarantee."
+msgstr ""
+"Prepínač pre celý web. Vypnutím skryjete štítok GARAN všade, aj pri "
+"produktoch, ktoré sú nastavené na jeho zobrazovanie. Záruku výrobcu "
+"nastavte pre každý produkt v sekcii Údaje o produkte → EU Guarantee."
+
+#: admin/class-eggl-settings.php:423
+msgid ""
+"Show a \"Your legal guarantee rights\" sentence in the site header, on every "
+"page"
+msgstr ""
+"Zobraziť vetu „Your legal guarantee rights“ v hlavičke webu, na každej "
+"stránke"
+
+#: admin/class-eggl-settings.php:424
+msgid ""
+"Automatically added as a menu item next to Home / Cart / Checkout — in the "
+"desktop, tablet, and mobile navigation alike. The harmonised legal-guarantee "
+"notice appears in a small preview on mouse roll-over, and in full on click "
+"or tap. Falls back to a standalone banner if no navigation menu can be "
+"resolved."
+msgstr ""
+"Automaticky pridané ako položka menu vedľa Domov / Košík / Pokladňa — v "
+"navigácii pre počítač, tablet aj mobil rovnako. Harmonizované oznámenie o "
+"zákonnej záruke sa zobrazí v malom náhľade pri prejdení myšou a v plnom "
+"znení po kliknutí alebo ťuknutí. Ak sa nepodarí nájsť navigačné menu, "
+"použije sa samostatný banner."
+
+#: admin/class-eggl-settings.php:429
+msgid ""
+"Show the legal-guarantee notice on the Checkout page, under the \"Checkout\" "
+"heading"
+msgstr ""
+"Zobraziť oznámenie o zákonnej záruke na stránke pokladne, pod nadpisom "
+"„Checkout“"
+
+#: admin/class-eggl-settings.php:430
+msgid ""
+"Works with both the classic checkout shortcode and the block-based Checkout "
+"page."
+msgstr ""
+"Funguje s klasickým shortcode pokladne aj s pokladňou založenou na blokoch."
+
+#: admin/class-eggl-settings.php:435
+msgid "Add the notice to WooCommerce order confirmation emails"
+msgstr "Pridať oznámenie do e-mailov s potvrdením objednávky WooCommerce"
+
+#: admin/class-eggl-settings.php:436
+msgid ""
+"Shown to the customer only (never in the admin's copy) on the processing, on-"
+"hold, and completed order emails, and on the customer invoice email."
+msgstr ""
+"Zobrazuje sa iba zákazníkovi (nikdy v kópii pre administrátora) v "
+"e-mailoch pre spracovávané, pozastavené a dokončené objednávky, ako aj v "
+"e-maile s faktúrou pre zákazníka."
+
+#: admin/class-eggl-settings.php:442
+msgid "Full notice graphic (embedded image)"
+msgstr "Celá grafika oznámenia (vložený obrázok)"
+
+#: admin/class-eggl-settings.php:443
+msgid "Short text line with a link that opens the notice graphic"
+msgstr "Krátky text s odkazom, ktorý otvorí grafiku oznámenia"
+
+#: admin/class-eggl-settings.php:444
+msgid "Short text line, with the notice graphic sent as a file attachment"
+msgstr "Krátky text, s grafikou oznámenia odoslanou ako príloha súboru"
+
+#: admin/class-eggl-settings.php:446
+msgid ""
+"\"Full notice graphic\" is embedded directly in the email so it still shows "
+"if the recipient's mail client blocks remote images by default. \"Short text "
+"line\" keeps the email compact — the link opens the same official notice "
+"graphic in a new tab instead. \"Attachment\" keeps that same short text line "
+"but attaches the official notice graphic to the email as a file instead of "
+"linking or embedding it."
+msgstr ""
+"„Full notice graphic“ je vložená priamo do e-mailu, takže sa zobrazí aj "
+"vtedy, keď e-mailový klient príjemcu štandardne blokuje vzdialené obrázky. "
+"„Short text line“ udržuje e-mail kompaktný — odkaz namiesto toho otvorí "
+"rovnakú oficiálnu grafiku oznámenia na novej karte. „Attachment“ zachováva "
+"rovnaký krátky text, ale oficiálnu grafiku oznámenia pripája k e-mailu ako "
+"súbor namiesto jej prelinkovania alebo vloženia."
+
+#: admin/class-eggl-settings.php:451
+msgid "Show a small \"Powered by GARAN Labs\" credit under the notice"
+msgstr "Zobraziť malé poďakovanie „Powered by GARAN Labs“ pod oznámením"
+
+#: admin/class-eggl-settings.php:452
+msgid ""
+"Off by default. Turn on only if you want to display the credit on your site."
+msgstr ""
+"Predvolene vypnuté. Zapnite iba ak chcete toto poďakovanie zobraziť na "
+"svojom webe."
+
+#: admin/class-eggl-settings.php:457
+msgid "Also delete all settings when the plugin is deleted"
+msgstr "Pri odstránení pluginu odstrániť aj všetky nastavenia"
+
+#: admin/class-eggl-settings.php:458
+msgid ""
+"Off by default — settings survive a delete/reinstall. Tick only for a clean "
+"removal."
+msgstr ""
+"Predvolene vypnuté — nastavenia prežijú odstránenie/opätovnú inštaláciu. "
+"Zaškrtnite iba pre úplné odstránenie."
+
+#: admin/class-eggl-vendor-uploads.php:20
+#: admin/class-eggl-vendor-uploads.php:21
+#: admin/views/eggl-vendor-uploads-page.php:11
+msgid "Vendor GARAN Labels"
+msgstr "Štítky GARAN od dodávateľa"
+
+#: admin/class-eggl-vendor-uploads.php:43
+msgid "Select or upload the vendor GARAN label image"
+msgstr "Vyberte alebo nahrajte obrázok štítku GARAN od dodávateľa"
+
+#: admin/class-eggl-vendor-uploads.php:44
+msgid "Use this image"
+msgstr "Použiť tento obrázok"
+
+#: admin/class-eggl-product-fields.php:16
+msgid "EU Guarantee"
+msgstr "Záruka EÚ"
+
+#: admin/class-eggl-product-fields.php:61
+msgid "EU guarantee applies"
+msgstr "Vzťahuje sa záruka EÚ"
+
+#: admin/class-eggl-product-fields.php:62
+msgid ""
+"On for physical goods (B2C). Turn off for out-of-scope items (e.g. food)."
+msgstr ""
+"Zapnuté pre fyzický tovar (B2C). Vypnite pre položky mimo rozsahu (napr. "
+"potraviny)."
+
+#: admin/class-eggl-product-fields.php:73
+msgid "Show GARAN label for this product"
+msgstr "Zobraziť štítok GARAN pre tento produkt"
+
+#: admin/class-eggl-product-fields.php:77
+msgid "Guarantee duration (whole years)"
+msgstr "Dĺžka trvania záruky (celé roky)"
+
+#: admin/class-eggl-product-fields.php:80
+msgid "Only durations of more than 2 years qualify — enter 3 or more."
+msgstr "Vyhovujú iba dĺžky trvania viac ako 2 roky — zadajte 3 alebo viac."
+
+#: admin/class-eggl-product-fields.php:84
+msgid "Brand/Trademark (producer)"
+msgstr "Značka/Ochranná známka (výrobca)"
+
+#: admin/class-eggl-product-fields.php:93
+msgid "Model identifier"
+msgstr "Identifikátor modelu"
+
+#: admin/class-eggl-product-fields.php:103
+msgid ""
+"I confirm that the producer offers this durability guarantee free of charge, "
+"that it covers the entire good, and that this information is available to me."
+msgstr ""
+"Potvrdzujem, že výrobca poskytuje túto záruku trvanlivosti bezplatne, že sa "
+"vzťahuje na celý tovar a že mám túto informáciu k dispozícii."
+
+#: admin/class-eggl-product-fields.php:106
+msgid "Saved with this product’s Update/Publish button."
+msgstr "Uloží sa tlačidlom Aktualizovať/Publikovať tohto produktu."
+
+#: admin/class-eggl-product-fields.php:110
+msgid "Preview"
+msgstr "Náhľad"
+
+#: admin/class-eggl-product-fields.php:118 public/class-eggl-frontend.php:1301
+msgid "GARAN durability label preview"
+msgstr "Náhľad štítku trvanlivosti GARAN"
+
+#: admin/class-eggl-product-fields.php:122
+msgid "This is exactly how the label will render in your storefront."
+msgstr "Presne takto sa štítok zobrazí vo vašom obchode."
+
+#: admin/class-eggl-product-fields.php:123
+msgid ""
+"This label will not show on the frontend while \"Show GARAN label\" is off."
+msgstr ""
+"Tento štítok sa na verejnej časti webu nezobrazí, kým je voľba „Show GARAN "
+"label“ vypnutá."
+
+#: admin/views/eggl-settings-page.php:9
+msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
+msgstr "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
+
+#: admin/views/eggl-settings-page.php:10
+msgid ""
+"Display the harmonised EU legal-guarantee notice (Regulation (EU) 2025/1960) "
+"and the GARAN durability label on your product pages, in 24 languages. This "
+"plugin is a display helper and does not provide legal advice or guarantee "
+"compliance."
+msgstr ""
+"Zobrazte harmonizované oznámenie EÚ o zákonnej záruke (nariadenie (EÚ) "
+"2025/1960) a štítok trvanlivosti GARAN na stránkach vašich produktov, v 24 "
+"jazykoch. Tento plugin je pomocník na zobrazovanie a neposkytuje právne "
+"poradenstvo ani nezaručuje súlad s predpismi."
+
+#: admin/views/eggl-settings-page.php:16
+msgid "Display"
+msgstr "Zobrazenie"
+
+#: admin/views/eggl-settings-page.php:69
+msgid "Save changes"
+msgstr "Uložiť zmeny"
+
+#: admin/views/eggl-vendor-uploads-page.php:12
+msgid ""
+"If a manufacturer or vendor already supplies you with a ready-made GARAN "
+"durability label image for a product, upload it here — it then replaces this "
+"plugin's own generated label everywhere it would normally show for that "
+"product (product page, checkout, cart, and order-confirmation emails). Leave "
+"products without one alone; they keep using the label generated from their "
+"Brand/Model/Duration fields."
+msgstr ""
+"Ak vám výrobca alebo dodávateľ pre produkt už poskytol hotový obrázok "
+"štítku trvanlivosti GARAN, nahrajte ho sem — nahradí vlastný štítok "
+"generovaný týmto pluginom všade tam, kde by sa pre daný produkt bežne "
+"zobrazoval (stránka produktu, pokladňa, košík a e-maily s potvrdením "
+"objednávky). Produkty bez takéhoto obrázku nechajte tak — naďalej budú "
+"používať štítok generovaný z polí Brand/Model/Duration."
+
+#: admin/views/eggl-vendor-uploads-page.php:16
+msgid "Vendor GARAN label image saved."
+msgstr "Obrázok štítku GARAN od dodávateľa bol uložený."
+
+#: admin/views/eggl-vendor-uploads-page.php:18
+msgid ""
+"Vendor GARAN label image removed — this product now uses the generated label "
+"again."
+msgstr ""
+"Obrázok štítku GARAN od dodávateľa bol odstránený — tento produkt teraz "
+"znova používa generovaný štítok."
+
+#: admin/views/eggl-vendor-uploads-page.php:20
+msgid "Could not save — choose both a product and an image."
+msgstr "Nepodarilo sa uložiť — vyberte produkt aj obrázok."
+
+#: admin/views/eggl-vendor-uploads-page.php:24
+msgid ""
+"If a product has both a vendor image here and its own Brand/Model/Duration "
+"filled in under Product data → EU Guarantee, the vendor image wins: it "
+"always shows in place of the generated label graphic, wherever the label "
+"would normally appear. The compact preview badge (before a shopper clicks to "
+"expand it) still shows the duration you entered there, if any — only the "
+"full label graphic is replaced."
+msgstr ""
+"Ak má produkt tu zadaný obrázok od dodávateľa aj vlastné vyplnené polia "
+"Brand/Model/Duration v sekcii Údaje o produkte → EU Guarantee, prednosť má "
+"obrázok od dodávateľa: vždy sa zobrazí namiesto generovanej grafiky "
+"štítku, kdekoľvek by sa štítok bežne zobrazoval. Kompaktný náhľadový "
+"odznak (predtým, než naň zákazník klikne a rozbalí ho) naďalej zobrazuje "
+"dĺžku trvania, ktorú ste tam zadali, ak nejaká je — nahrádza sa iba celá "
+"grafika štítku."
+
+#: admin/views/eggl-vendor-uploads-page.php:29
+msgid "Upload a vendor label for a product"
+msgstr "Nahrať štítok od dodávateľa pre produkt"
+
+#: admin/views/eggl-vendor-uploads-page.php:37
+#: admin/views/eggl-vendor-uploads-page.php:83
+msgid "Product"
+msgstr "Produkt"
+
+#: admin/views/eggl-vendor-uploads-page.php:40
+msgid "Search for a product…"
+msgstr "Vyhľadať produkt…"
+
+#: admin/views/eggl-vendor-uploads-page.php:46
+msgid "Label image"
+msgstr "Obrázok štítku"
+
+#: admin/views/eggl-vendor-uploads-page.php:50
+msgid "Select or upload image"
+msgstr "Vybrať alebo nahrať obrázok"
+
+#: admin/views/eggl-vendor-uploads-page.php:51
+#: admin/views/eggl-vendor-uploads-page.php:105
+msgid "Remove"
+msgstr "Odstrániť"
+
+#: admin/views/eggl-vendor-uploads-page.php:52
+msgid ""
+"Any image file from your Media Library. It will be shown as-is — full size "
+"in \"Full\" display mode, and inside the popup/nested panel in the other "
+"modes — in place of the generated label."
+msgstr ""
+"Akýkoľvek súbor obrázku z vašej Knižnice médií. Zobrazí sa presne tak, ako "
+"je — v plnej veľkosti v režime zobrazenia „Full“ a vo vyskakovacom/vnorenom "
+"paneli v ostatných režimoch — namiesto generovaného štítku."
+
+#: admin/views/eggl-vendor-uploads-page.php:57
+msgid "Duration (years)"
+msgstr "Dĺžka trvania (roky)"
+
+#: admin/views/eggl-vendor-uploads-page.php:62
+msgid ""
+"Optional — only used for the compact preview badge shown before a shopper "
+"clicks to see the full image (e.g. \"5 | GARAN\"). Doesn't require also "
+"filling in this product's own Duration/confirmation fields under Product "
+"data → EU Guarantee. Leave blank to leave that number off the badge."
+msgstr ""
+"Voliteľné — používa sa iba pre kompaktný náhľadový odznak zobrazený "
+"predtým, ako zákazník klikne a zobrazí celý obrázok (napr. „5 | GARAN“). "
+"Nevyžaduje tiež vyplnenie vlastných polí Duration/confirmation tohto "
+"produktu v sekcii Údaje o produkte → EU Guarantee. Ponechajte prázdne, ak "
+"toto číslo nemá byť na odznaku uvedené."
+
+#: admin/views/eggl-vendor-uploads-page.php:66
+msgid "Save vendor label for this product"
+msgstr "Uložiť štítok od dodávateľa pre tento produkt"
+
+#: admin/views/eggl-vendor-uploads-page.php:73
+msgid "Products currently using a vendor label"
+msgstr "Produkty aktuálne používajúce štítok od dodávateľa"
+
+#: admin/views/eggl-vendor-uploads-page.php:77
+msgid "None yet."
+msgstr "Zatiaľ žiadne."
+
+#: admin/views/eggl-vendor-uploads-page.php:82
+msgid "Image"
+msgstr "Obrázok"
+
+#: admin/views/eggl-vendor-uploads-page.php:84
+msgid "Badge duration"
+msgstr "Dĺžka trvania na odznaku"
+
+#: admin/views/eggl-vendor-uploads-page.php:104
+msgid ""
+"Remove this vendor label? The product will go back to the generated label."
+msgstr ""
+"Odstrániť tento štítok od dodávateľa? Produkt sa vráti ku generovanému "
+"štítku."
+
+#: admin/views/eggl-vendor-uploads-page.php:121
+msgid "&laquo; Previous"
+msgstr "&laquo; Predchádzajúce"
+
+#: admin/views/eggl-vendor-uploads-page.php:122
+msgid "Next &raquo;"
+msgstr "Ďalšie &raquo;"
+
+#: blocks/notice/edit.js:20
+msgid "EU Guarantee Notice (rendered on the front end)"
+msgstr "Oznámenie EU Guarantee (zobrazené na verejnej časti webu)"
+
+#: blocks/garan/edit.js:70
+msgid "Use this product's saved EU Guarantee data"
+msgstr "Použiť uložené údaje EU Guarantee tohto produktu"
+
+#: blocks/garan/edit.js:86
+msgid ""
+"Duration, brand, and model are pulled from this product's saved EU Guarantee "
+"data (Product data → EU Guarantee tab) when this block renders on that "
+"product. Only shows if the product qualifies. No preview here — check the "
+"front end after publishing, or turn this off to set your own values with a "
+"live preview."
+msgstr ""
+"Dĺžka trvania, značka a model sa načítajú z uložených údajov EU Guarantee "
+"tohto produktu (karta Údaje o produkte → EU Guarantee), keď sa tento blok "
+"vykreslí na danom produkte. Zobrazí sa iba ak produkt spĺňa podmienky. Tu "
+"žiadny náhľad nie je — skontrolujte verejnú časť webu po publikovaní, "
+"alebo túto voľbu vypnite a nastavte si vlastné hodnoty so živým náhľadom."
+
+#: blocks/garan/edit.js:104
+msgid "Guarantee duration (years)"
+msgstr "Dĺžka trvania záruky (roky)"
+
+#: blocks/garan/edit.js:113
+msgid "Brand/Trademark"
+msgstr "Značka/Ochranná známka"

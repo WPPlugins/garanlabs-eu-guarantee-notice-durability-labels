@@ -1,0 +1,589 @@
+# Translation of garanlabs-eu-guarantee-notice-durability-labels into Irish.
+# Copyright (C) 2026 GARAN Labs
+# This file is distributed under the same license as the EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce package.
+msgid ""
+msgstr ""
+"Project-Id-Version: EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce 1.9.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-17 11:18+0530\n"
+"PO-Revision-Date: 2026-09-17 05:59+0000\n"
+"Last-Translator: GARAN Labs <support@garanlabs.eu>\n"
+"Language-Team: Irish <LL@li.org>\n"
+"Language: ga\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: manual\n"
+
+#: garanlabs-eu-guarantee-notice-durability-labels.php:50
+msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce requires WooCommerce."
+msgstr "Teastaíonn WooCommerce ón bhFógra Ráthaíochta Dlíthiúla AE agus ón Lipéad Marthanachta GARAN le haghaidh WooCommerce."
+
+#: includes/class-eggl-deactivation-feedback.php:25
+msgid "Quick Feedback — 30 Seconds!"
+msgstr "Aiseolas Tapa — 30 Soicind!"
+
+#: includes/class-eggl-deactivation-feedback.php:27
+msgid "Close"
+msgstr "Dún"
+
+#: includes/class-eggl-deactivation-feedback.php:33
+msgid "Please let us know why you're deactivating — your feedback helps us improve the plugin."
+msgstr "Inis dúinn cén fáth a bhfuil tú ag díghníomhachtú an bhreiseáin — cabhraíonn d'aiseolas linn é a fheabhsú."
+
+#: includes/class-eggl-deactivation-feedback.php:36
+msgid "Please tell us why you are deactivating the plugin…"
+msgstr "Inis dúinn cén fáth a bhfuil tú ag díghníomhachtú an bhreiseáin…"
+
+#: includes/class-eggl-deactivation-feedback.php:43
+msgid "Skip & Deactivate"
+msgstr "Ná Bac agus Díghníomhachtaigh"
+
+#: includes/class-eggl-deactivation-feedback.php:46
+msgid "Submit & Deactivate"
+msgstr "Seol agus Díghníomhachtaigh"
+
+#: includes/class-eggl-deactivation-feedback.php:95
+msgid "Sending…"
+msgstr "Á sheoladh…"
+
+#: admin/class-eggl-settings.php:21 admin/class-eggl-settings.php:22
+msgid "EU Guarantee & GARAN"
+msgstr "Ráthaíocht AE agus GARAN"
+
+#: admin/class-eggl-settings.php:33
+msgid "Settings"
+msgstr "Socruithe"
+
+#: admin/class-eggl-settings.php:128
+msgid "General"
+msgstr "Ginearálta"
+
+#: admin/class-eggl-settings.php:130
+msgid "Display language"
+msgstr "Teanga Taispeána"
+
+#: admin/class-eggl-settings.php:133
+msgid "Legal Guarantee Notice (Annex I)"
+msgstr "Fógra Ráthaíochta Dlíthiúla (Iarscríbhinn I)"
+
+#: admin/class-eggl-settings.php:135 admin/class-eggl-settings.php:160
+msgid "Enable"
+msgstr "Cumasaigh"
+
+#: admin/class-eggl-settings.php:137 admin/class-eggl-settings.php:162
+msgid "Display mode"
+msgstr "Modh Taispeána"
+
+#: admin/class-eggl-settings.php:139
+msgid "Row style"
+msgstr "Stíl na Líne"
+
+#: admin/class-eggl-settings.php:141
+msgid "Custom trigger text"
+msgstr "Téacs an truicir shaincheaptha"
+
+#: admin/class-eggl-settings.php:143
+msgid "Custom trigger size"
+msgstr "Méid an truicir shaincheaptha"
+
+#: admin/class-eggl-settings.php:145 admin/class-eggl-settings.php:164
+msgid "Product page position"
+msgstr "Suíomh ar leathanach an táirge"
+
+#: admin/class-eggl-settings.php:147
+msgid "Header notice"
+msgstr "Fógra sa cheanntásc"
+
+#: admin/class-eggl-settings.php:149 admin/class-eggl-settings.php:168
+msgid "Checkout page"
+msgstr "Leathanach an tseiceála amach"
+
+#: admin/class-eggl-settings.php:151 admin/class-eggl-settings.php:172
+msgid "Order confirmation email"
+msgstr "Ríomhphost deimhnithe an oird"
+
+#: admin/class-eggl-settings.php:153 admin/class-eggl-settings.php:174
+msgid "Email content"
+msgstr "Ábhar an ríomhphoist"
+
+#: admin/class-eggl-settings.php:155 admin/class-eggl-settings.php:176
+msgid "Manual placement"
+msgstr "Socrú de láimh"
+
+#: admin/class-eggl-settings.php:158
+msgid "GARAN Durability Label (Annex II)"
+msgstr "Lipéad Marthanachta GARAN (Iarscríbhinn II)"
+
+#: admin/class-eggl-settings.php:166
+msgid "Badge width"
+msgstr "Leithead an tsuaitheantais"
+
+#: admin/class-eggl-settings.php:170
+msgid "Checkout badge size"
+msgstr "Méid an tsuaitheantais ag an seiceáil amach"
+
+#: admin/class-eggl-settings.php:179 admin/views/eggl-settings-page.php:17
+msgid "Advanced"
+msgstr "Ardsocruithe"
+
+#: admin/class-eggl-settings.php:181
+msgid "Plugin credit"
+msgstr "Creidiúint an bhreiseáin"
+
+#: admin/class-eggl-settings.php:183
+msgid "On plugin deletion"
+msgstr "Ar scriosadh an bhreiseáin"
+
+#: admin/class-eggl-settings.php:188
+msgid "Settings that apply site-wide, to both the legal-guarantee notice and the GARAN label."
+msgstr "Socruithe a bhaineann leis an suíomh iomlán, don fhógra ráthaíochta dlíthiúla agus don lipéad GARAN araon."
+
+#: admin/class-eggl-settings.php:192
+msgid "Everything related to the harmonised EU legal-guarantee notice: where and how it appears."
+msgstr "Gach rud a bhaineann leis an bhfógra comhchuibhithe ráthaíochta dlíthiúla AE: cá háit agus conas a thaispeántar é."
+
+#: admin/class-eggl-settings.php:196
+msgid "Everything related to the GARAN commercial durability label: where and how it appears. Set the manufacturer guarantee per product under Product data → EU Guarantee."
+msgstr "Gach rud a bhaineann leis an lipéad tráchtála marthanachta GARAN: cá háit agus conas a thaispeántar é. Socraigh ráthaíocht an mhonaróra do gach táirge faoi Sonraí an Táirge → EU Guarantee."
+
+#: admin/class-eggl-settings.php:197
+msgid "Edit a WooCommerce product and open the \"EU Guarantee\" tab in the product data box. Fill Guarantee duration, brand and model there and the label appears on that product."
+msgstr "Cuir táirge WooCommerce in eagar agus oscail an cluaisín \"EU Guarantee\" i mbosca sonraí an táirge. Líon isteach fad na ráthaíochta, an branda agus an tsamhail ansin agus taispeánfar an lipéad ar an táirge sin."
+
+#: admin/class-eggl-settings.php:201
+msgid "Housekeeping: plugin credit and what happens to your settings on removal."
+msgstr "Cothabháil: creidiúint an bhreiseáin agus a tharlaíonn do do chuid socruithe nuair a bhaintear é."
+
+#: admin/class-eggl-settings.php:273
+msgid "Language of the official legal-guarantee notice (Annex I)."
+msgstr "Teanga an fhógra oifigiúil ráthaíochta dlíthiúla (Iarscríbhinn I)."
+
+#: admin/class-eggl-settings.php:279
+msgid "Before the product summary (above the title)"
+msgstr "Roimh achoimre an táirge (os cionn an teidil)"
+
+#: admin/class-eggl-settings.php:280
+msgid "Under the product image (inside the gallery)"
+msgstr "Faoi íomhá an táirge (laistigh den ghailearaí)"
+
+#: admin/class-eggl-settings.php:281
+msgid "After the product title"
+msgstr "Tar éis theideal an táirge"
+
+#: admin/class-eggl-settings.php:282
+msgid "After the price"
+msgstr "Tar éis an phraghais"
+
+#: admin/class-eggl-settings.php:283
+msgid "After the short description (default)"
+msgstr "Tar éis an ghearrchuntais (réamhshocraithe)"
+
+#: admin/class-eggl-settings.php:284
+msgid "After Add to cart"
+msgstr "Tar éis \"Cuir sa Chairt\""
+
+#: admin/class-eggl-settings.php:285
+msgid "After the product summary (near the tabs)"
+msgstr "Tar éis achoimre an táirge (in aice leis na cluaisíní)"
+
+#: admin/class-eggl-settings.php:299
+msgid "Popup — compact summary that opens the full graphic in a dialog"
+msgstr "Preabfhuinneog — achoimre chomhdhlúite a osclaíonn an ghrafaic iomlán i ndialóg"
+
+#: admin/class-eggl-settings.php:300
+msgid "Full — display the full graphic directly on the page"
+msgstr "Iomlán — taispeánann sé an ghrafaic iomlán go díreach ar an leathanach"
+
+#: admin/class-eggl-settings.php:301
+msgid "Nested — compact trigger that expands the full graphic in place when clicked"
+msgstr "Neadaithe — truicear comhdhlúite a leathnaíonn an ghrafaic iomlán san áit chéanna nuair a chliceáiltear air"
+
+#: admin/class-eggl-settings.php:311
+msgid "How the legal-guarantee notice displays on the product page."
+msgstr "Conas a thaispeántar an fógra ráthaíochta dlíthiúla ar leathanach an táirge."
+
+#: admin/class-eggl-settings.php:320
+msgid "How the GARAN durability label displays on the product page."
+msgstr "Conas a thaispeántar an lipéad marthanachta GARAN ar leathanach an táirge."
+
+#: admin/class-eggl-settings.php:326
+msgid "Minimal — light neutral row with a chevron (default)"
+msgstr "Íosta — líne neodrach éadrom le seiverón (réamhshocraithe)"
+
+#: admin/class-eggl-settings.php:327
+msgid "Classic — teal-accented row with a \"View\" button"
+msgstr "Clasaiceach — líne le hairíonna dath muirghlas agus cnaipe \"Féach\""
+
+#: admin/class-eggl-settings.php:328
+msgid "Custom — your own text, click to open the notice"
+msgstr "Saincheaptha — do théacs féin, cliceáil chun an fógra a oscailt"
+
+#: admin/class-eggl-settings.php:330
+msgid "Visual style of the compact notice trigger shown in \"popup\" and \"nested\" display mode, and on the checkout page."
+msgstr "Stíl amhairc an truicir chomhdhlúite fógra a thaispeántar sa mhodh taispeána \"preabfhuinneog\" agus \"neadaithe\", agus ar leathanach an tseiceála amach."
+
+#: admin/class-eggl-settings.php:335
+msgid "e.g. Click here to see your legal guarantee rights"
+msgstr "m.sh. Cliceáil anseo chun do chearta ráthaíochta dlíthiúla a fheiceáil"
+
+#: admin/class-eggl-settings.php:336
+msgid "Shown on the front end as a plain clickable text — click opens the same legal-guarantee notice. Only used when Row style is set to \"Custom\"; falls back to the notice title if left empty."
+msgstr "Taispeánta ar an aghaidh mar théacs simplí ineláiste — osclaíonn cliceáil an fógra ráthaíochta dlíthiúla céanna. Ní úsáidtear ach amháin nuair atá Stíl na Líne socraithe go \"Saincheaptha\"; téann sé ar ais go teideal an fhógra má fhágtar folamh é."
+
+#: admin/class-eggl-settings.php:342
+msgid "Font size (px)"
+msgstr "Méid an chló (px)"
+
+#: admin/class-eggl-settings.php:344
+msgid "Text size of the custom trigger; the shield icon and chevron scale with it automatically."
+msgstr "Méid théacs an truicir shaincheaptha; scálaíonn deilbhín na sciath agus an seiverón leis go huathoibríoch."
+
+#: admin/class-eggl-settings.php:348 admin/class-eggl-settings.php:403
+msgid "Shortcode:"
+msgstr "Cód gairid:"
+
+#: admin/class-eggl-settings.php:349
+msgid "Or add the \"EU Guarantee Notice\" block in the editor."
+msgstr "Nó cuir an bloc \"EU Guarantee Notice\" leis san eagarthóir."
+
+#: admin/class-eggl-settings.php:350
+msgid "Always available — uses the same display mode and row style settings above. Also requires \"Enable\" above to be on."
+msgstr "Ar fáil i gcónaí — úsáideann sé na socruithe céanna modh taispeána agus stíl líne thuas. Éilíonn sé freisin go bhfuil \"Cumasaigh\" thuas air."
+
+#: admin/class-eggl-settings.php:355
+msgid "Where the legal-guarantee notice appears on the product page."
+msgstr "Cá dtaispeántar an fógra ráthaíochta dlíthiúla ar leathanach an táirge."
+
+#: admin/class-eggl-settings.php:360
+msgid "Where the GARAN durability label appears on the product page."
+msgstr "Cá dtaispeántar an lipéad marthanachta GARAN ar leathanach an táirge."
+
+#: admin/class-eggl-settings.php:366 admin/class-eggl-settings.php:381
+msgid "Width (px)"
+msgstr "Leithead (px)"
+
+#: admin/class-eggl-settings.php:368
+msgid "Sets the size of the compact GARAN badge shown in \"popup\" and \"nested\" display mode. Height adjusts automatically to keep the graphic in proportion. Does not affect \"full\" display mode, which always shows the complete graphic at its standard size."
+msgstr "Socraíonn sé méid an tsuaitheantais chomhdhlúite GARAN a thaispeántar sa mhodh taispeána \"preabfhuinneog\" agus \"neadaithe\". Coigeartaíonn an t-airde go huathoibríoch chun comhréir na grafaice a choinneáil. Ní chuireann sé isteach ar an modh taispeána \"iomlán\", a thaispeánann i gcónaí an ghrafaic iomlán ina gnáthmhéid."
+
+#: admin/class-eggl-settings.php:373
+msgid "Show the label at checkout for products in the basket that have one"
+msgstr "Taispeáin an lipéad ag an seiceáil amach do tháirgí sa chiseán a bhfuil ceann acu"
+
+#: admin/class-eggl-settings.php:374
+msgid "Article 8(2) of the Consumer Rights Directive names the durability label among the information that must be shown directly before the consumer places the order."
+msgstr "Ainmníonn Airteagal 8(2) den Treoir um Chearta Tomhaltóirí an lipéad marthanachta i measc na faisnéise nach mór a thaispeáint go díreach sula gcuireann an tomhaltóir an t-ordú."
+
+#: admin/class-eggl-settings.php:375
+msgid "Works on the classic checkout and the block checkout. Also shows on the classic Cart page, under each qualifying item's thumbnail image."
+msgstr "Oibríonn sé ar an seiceáil amach clasaiceach agus ar an seiceáil amach bloc. Taispeántar é freisin ar leathanach clasaiceach na Cairte, faoi mhionsamhail gach míre incháilithe."
+
+#: admin/class-eggl-settings.php:383
+msgid "Sets the size of the compact GARAN badge shown at checkout and on the Cart page. Kept separate from the main \"Badge width\" above, since checkout/cart item rows are usually much narrower."
+msgstr "Socraíonn sé méid an tsuaitheantais chomhdhlúite GARAN a thaispeántar ag an seiceáil amach agus ar leathanach na Cairte. Coinnithe ar leithligh ón bpríomh-\"Leithead an tsuaitheantais\" thuas, ós rud é go mbíonn línte míreanna seiceála amach/cairte i bhfad níos cúinge de ghnáth."
+
+#: admin/class-eggl-settings.php:388
+msgid "Add the GARAN durability label to WooCommerce order confirmation emails"
+msgstr "Cuir an lipéad marthanachta GARAN leis na ríomhphoist dheimhnithe oird WooCommerce"
+
+#: admin/class-eggl-settings.php:389
+msgid "Shown to the customer only (never in the admin's copy), once per qualifying product in the order, on the processing, on-hold, and completed order emails, and on the customer invoice email."
+msgstr "Taispeánta don chustaiméir amháin (riamh i gcóip an riarthóra), uair amháin do gach táirge incháilithe san ord, ar na ríomhphoist ordaithe atá á bpróiseáil, ar feitheamh agus críochnaithe, agus ar an ríomhphost sonraisc custaiméara."
+
+#: admin/class-eggl-settings.php:395
+msgid "Short text line per product with a link that opens the label graphic"
+msgstr "Líne ghearr théacs do gach táirge le nasc a osclaíonn grafaic an lipéid"
+
+#: admin/class-eggl-settings.php:396
+msgid "Full label graphic (embedded per product)"
+msgstr "Grafaic iomlán an lipéid (leabaithe do gach táirge)"
+
+#: admin/class-eggl-settings.php:397
+msgid "Short text line per product, with the label graphic sent as a file attachment"
+msgstr "Líne ghearr théacs do gach táirge, le grafaic an lipéid seolta mar iatán comhaid"
+
+#: admin/class-eggl-settings.php:399
+msgid "\"Short text line\" keeps the email compact: product name and guarantee duration, with a link that opens that product's actual GARAN badge (brand/model/years) as a standalone image. \"Full label graphic\" renders that same badge as a real image directly in the email for every qualifying product — this adds real height with multiple products. \"Attachment\" keeps the same short text line but attaches each qualifying product's label graphic as a PNG file to the email instead of embedding or linking it. Rendered with the bundled font and template graphic (no server configuration needed); if that ever isn't possible it automatically falls back to the same short text line instead of showing nothing."
+msgstr "Coinníonn \"Líne ghearr théacs\" an ríomhphost comhdhlúite: ainm an táirge agus fad na ráthaíochta, le nasc a osclaíonn suaitheantas GARAN iarbhír an táirge sin (branda/samhail/blianta) mar íomhá neamhspleách. Taispeánann \"Grafaic iomlán an lipéid\" an suaitheantas céanna mar íomhá iarbhír go díreach sa ríomhphost do gach táirge incháilithe — cuireann sé seo airde shuntasach leis nuair a bhíonn táirgí iolracha ann. Coinníonn \"Iatán\" an líne ghearr théacs chéanna ach ceanglaíonn sé grafaic lipéid gach táirge incháilithe mar chomhad PNG leis an ríomhphost in ionad é a leabú nó a nascadh. Rindreáilte leis an gcló agus leis an ngrafaic teimpléid atá san áireamh (níl aon chumraíocht freastalaí ag teastáil); mura féidir sin a dhéanamh choíche, filleann sé go huathoibríoch ar an líne ghearr théacs chéanna in ionad rud ar bith a thaispeáint."
+
+#: admin/class-eggl-settings.php:404
+msgid "Placed on a single product page with no attributes, it pulls the duration/brand/model straight from that product's saved EU Guarantee data (Product data → EU Guarantee) and only shows if that product actually qualifies."
+msgstr "Nuair a chuirtear ar leathanach táirge amháin gan aitreabúidí é, tarraingíonn sé an fad/branda/samhail go díreach ó shonraí sábháilte EU Guarantee an táirge sin (Sonraí an Táirge → EU Guarantee) agus ní thaispeántar é ach amháin má tá an táirge sin incháilithe iarbhír."
+
+#: admin/class-eggl-settings.php:405
+msgid "Or add the \"GARAN label\" block, which defaults to the same \"use saved product data\" behaviour, or fills in the same three fields with a live preview when turned off."
+msgstr "Nó cuir an bloc \"GARAN label\" leis, a úsáideann de réamhshocrú an t-iompar céanna \"úsáid sonraí sábháilte an táirge\", nó a líonann isteach na trí réimse chéanna le réamhamharc beo nuair a mhúchtar é."
+
+#: admin/class-eggl-settings.php:406
+msgid "Give it years/brand/model explicitly — e.g. [eu_garan years=\"5\" brand=\"Acme\" model=\"AC-1200\"] — to override the saved product data and render unconditionally wherever placed, skipping the eligibility check. Uses the same display mode setting above either way. Also requires \"Enable\" above to be on."
+msgstr "Tabhair na blianta/branda/samhail go sonrach — m.sh. [eu_garan years=\"5\" brand=\"Acme\" model=\"AC-1200\"] — chun sáraíocht a dhéanamh ar shonraí sábháilte an táirge agus rindreáil gan choinníoll cibé áit a gcuirtear é, ag scipeáil an tseiceála incháilitheachta. Úsáideann sé an socrú modh taispeána céanna thuas ar aon nós. Éilíonn sé freisin go bhfuil \"Cumasaigh\" thuas air."
+
+#: admin/class-eggl-settings.php:411
+msgid "Show the EU legal-guarantee notice on product pages"
+msgstr "Taispeáin an fógra ráthaíochta dlíthiúla AE ar leathanaigh táirgí"
+
+#: admin/class-eggl-settings.php:412
+msgid "Site-wide switch. Turn off to hide the notice everywhere, regardless of per-product settings."
+msgstr "Lasc don suíomh iomlán. Múch chun an fógra a fholach i ngach áit, beag beann ar shocruithe do tháirgí aonair."
+
+#: admin/class-eggl-settings.php:417
+msgid "Show the GARAN durability label for qualifying products"
+msgstr "Taispeáin an lipéad marthanachta GARAN do tháirgí incháilithe"
+
+#: admin/class-eggl-settings.php:418
+msgid "Site-wide switch. Turn off to hide the GARAN label everywhere, even for products set up to show it. Set the manufacturer guarantee per product under Product data → EU Guarantee."
+msgstr "Lasc don suíomh iomlán. Múch chun an lipéad GARAN a fholach i ngach áit, fiú do tháirgí atá socraithe lena thaispeáint. Socraigh ráthaíocht an mhonaróra do gach táirge faoi Sonraí an Táirge → EU Guarantee."
+
+#: admin/class-eggl-settings.php:423
+msgid "Show a \"Your legal guarantee rights\" sentence in the site header, on every page"
+msgstr "Taispeáin abairt \"Do chearta ráthaíochta dlíthiúla\" i gceanntásc an tsuímh, ar gach leathanach"
+
+#: admin/class-eggl-settings.php:424
+msgid "Automatically added as a menu item next to Home / Cart / Checkout — in the desktop, tablet, and mobile navigation alike. The harmonised legal-guarantee notice appears in a small preview on mouse roll-over, and in full on click or tap. Falls back to a standalone banner if no navigation menu can be resolved."
+msgstr "Curtha leis go huathoibríoch mar mhír roghchláir in aice le Baile / Cairt / Seiceáil Amach — sa nascleanúint deisce, táibléid agus soghluaiste araon. Taispeántar an fógra comhchuibhithe ráthaíochta dlíthiúla i réamhamharc beag nuair a bhogtar an luch os a chionn, agus ina iomláine ar chliceáil nó ar chnag. Titeann sé ar ais ar bhratach neamhspleách mura féidir aon roghchlár nascleanúna a réiteach."
+
+#: admin/class-eggl-settings.php:429
+msgid "Show the legal-guarantee notice on the Checkout page, under the \"Checkout\" heading"
+msgstr "Taispeáin an fógra ráthaíochta dlíthiúla ar leathanach an tSeiceála Amach, faoin gceannteideal \"Checkout\""
+
+#: admin/class-eggl-settings.php:430
+msgid "Works with both the classic checkout shortcode and the block-based Checkout page."
+msgstr "Oibríonn sé leis an gcód gairid clasaiceach seiceála amach agus leis an leathanach Seiceála Amach atá bunaithe ar bhlocanna araon."
+
+#: admin/class-eggl-settings.php:435
+msgid "Add the notice to WooCommerce order confirmation emails"
+msgstr "Cuir an fógra leis na ríomhphoist dheimhnithe oird WooCommerce"
+
+#: admin/class-eggl-settings.php:436
+msgid "Shown to the customer only (never in the admin's copy) on the processing, on-hold, and completed order emails, and on the customer invoice email."
+msgstr "Taispeánta don chustaiméir amháin (riamh i gcóip an riarthóra) ar na ríomhphoist ordaithe atá á bpróiseáil, ar feitheamh agus críochnaithe, agus ar an ríomhphost sonraisc custaiméara."
+
+#: admin/class-eggl-settings.php:442
+msgid "Full notice graphic (embedded image)"
+msgstr "Grafaic iomlán an fhógra (íomhá leabaithe)"
+
+#: admin/class-eggl-settings.php:443
+msgid "Short text line with a link that opens the notice graphic"
+msgstr "Líne ghearr théacs le nasc a osclaíonn grafaic an fhógra"
+
+#: admin/class-eggl-settings.php:444
+msgid "Short text line, with the notice graphic sent as a file attachment"
+msgstr "Líne ghearr théacs, le grafaic an fhógra seolta mar iatán comhaid"
+
+#: admin/class-eggl-settings.php:446
+msgid "\"Full notice graphic\" is embedded directly in the email so it still shows if the recipient's mail client blocks remote images by default. \"Short text line\" keeps the email compact — the link opens the same official notice graphic in a new tab instead. \"Attachment\" keeps that same short text line but attaches the official notice graphic to the email as a file instead of linking or embedding it."
+msgstr "Tá \"Grafaic iomlán an fhógra\" leabaithe go díreach sa ríomhphost sa chaoi go dtaispeántar í fós má chuireann cliant ríomhphoist an fhaighteora bac ar íomhánna cianda de réamhshocrú. Coinníonn \"Líne ghearr théacs\" an ríomhphost comhdhlúite — osclaíonn an nasc an ghrafaic oifigiúil fógra chéanna i gcluaisín nua. Coinníonn \"Iatán\" an líne ghearr théacs chéanna ach ceanglaíonn sé grafaic oifigiúil an fhógra leis an ríomhphost mar chomhad in ionad é a nascadh nó a leabú."
+
+#: admin/class-eggl-settings.php:451
+msgid "Show a small \"Powered by GARAN Labs\" credit under the notice"
+msgstr "Taispeáin creidiúint bheag \"Powered by GARAN Labs\" faoin bhfógra"
+
+#: admin/class-eggl-settings.php:452
+msgid "Off by default. Turn on only if you want to display the credit on your site."
+msgstr "Múchta de réamhshocrú. Cumasaigh é seo ach amháin más mian leat an chreidiúint a thaispeáint ar do shuíomh."
+
+#: admin/class-eggl-settings.php:457
+msgid "Also delete all settings when the plugin is deleted"
+msgstr "Scrios gach socrú freisin nuair a scriostar an breiseán"
+
+#: admin/class-eggl-settings.php:458
+msgid "Off by default — settings survive a delete/reinstall. Tick only for a clean removal."
+msgstr "Múchta de réamhshocrú — maireann na socruithe slán tar éis scriosta/athshuiteála. Ticeáil ach amháin le haghaidh baint iomlán ghlan."
+
+#: admin/class-eggl-vendor-uploads.php:20
+#: admin/class-eggl-vendor-uploads.php:21
+#: admin/views/eggl-vendor-uploads-page.php:11
+msgid "Vendor GARAN Labels"
+msgstr "Lipéid GARAN Díoltóra"
+
+#: admin/class-eggl-vendor-uploads.php:43
+msgid "Select or upload the vendor GARAN label image"
+msgstr "Roghnaigh nó uaslódáil íomhá lipéad GARAN an díoltóra"
+
+#: admin/class-eggl-vendor-uploads.php:44
+msgid "Use this image"
+msgstr "Úsáid an íomhá seo"
+
+#: admin/class-eggl-product-fields.php:16
+msgid "EU Guarantee"
+msgstr "EU Guarantee"
+
+#: admin/class-eggl-product-fields.php:61
+msgid "EU guarantee applies"
+msgstr "Baineann ráthaíocht AE leis"
+
+#: admin/class-eggl-product-fields.php:62
+msgid "On for physical goods (B2C). Turn off for out-of-scope items (e.g. food)."
+msgstr "Cumasaithe d'earraí fisiceacha (B2C). Múch é d'earraí lasmuigh de raon feidhme (m.sh. bia)."
+
+#: admin/class-eggl-product-fields.php:73
+msgid "Show GARAN label for this product"
+msgstr "Taispeáin lipéad GARAN don táirge seo"
+
+#: admin/class-eggl-product-fields.php:77
+msgid "Guarantee duration (whole years)"
+msgstr "Fad na ráthaíochta (blianta iomlána)"
+
+#: admin/class-eggl-product-fields.php:80
+msgid "Only durations of more than 2 years qualify — enter 3 or more."
+msgstr "Ní cháilíonn ach faid os cionn 2 bhliain — cuir isteach 3 nó níos mó."
+
+#: admin/class-eggl-product-fields.php:84
+msgid "Brand/Trademark (producer)"
+msgstr "Branda/Trádmharc (monaróir)"
+
+#: admin/class-eggl-product-fields.php:93
+msgid "Model identifier"
+msgstr "Aitheantóir samhla"
+
+#: admin/class-eggl-product-fields.php:103
+msgid "I confirm that the producer offers this durability guarantee free of charge, that it covers the entire good, and that this information is available to me."
+msgstr "Deimhním go dtairgeann an monaróir an ráthaíocht marthanachta seo saor in aisce, go gclúdaíonn sé an t-earra iomlán, agus go bhfuil an fhaisnéis seo ar fáil dom."
+
+#: admin/class-eggl-product-fields.php:106
+msgid "Saved with this product’s Update/Publish button."
+msgstr "Sábháilte le cnaipe Nuashonraigh/Foilsigh an táirge seo."
+
+#: admin/class-eggl-product-fields.php:110
+msgid "Preview"
+msgstr "Réamhamharc"
+
+#: admin/class-eggl-product-fields.php:118 public/class-eggl-frontend.php:1301
+msgid "GARAN durability label preview"
+msgstr "Réamhamharc ar lipéad marthanachta GARAN"
+
+#: admin/class-eggl-product-fields.php:122
+msgid "This is exactly how the label will render in your storefront."
+msgstr "Seo go beacht mar a thaispeánfar an lipéad i do shiopa."
+
+#: admin/class-eggl-product-fields.php:123
+msgid "This label will not show on the frontend while \"Show GARAN label\" is off."
+msgstr "Ní thaispeánfar an lipéad seo ar an aghaidh fad is atá \"Taispeáin lipéad GARAN\" múchta."
+
+#: admin/views/eggl-settings-page.php:9
+msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
+msgstr "Fógra Ráthaíochta Dlíthiúla AE agus Lipéad Marthanachta GARAN le haghaidh WooCommerce"
+
+#: admin/views/eggl-settings-page.php:10
+msgid "Display the harmonised EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label on your product pages, in 24 languages. This plugin is a display helper and does not provide legal advice or guarantee compliance."
+msgstr "Taispeáin an fógra comhchuibhithe ráthaíochta dlíthiúla AE (Rialachán (AE) 2025/1960) agus an lipéad marthanachta GARAN ar leathanaigh do tháirgí, i 24 teanga. Is cúntóir taispeána é an breiseán seo agus ní sholáthraíonn sé comhairle dhlíthiúil ná ní ráthaíonn sé comhlíonadh."
+
+#: admin/views/eggl-settings-page.php:16
+msgid "Display"
+msgstr "Taispeáint"
+
+#: admin/views/eggl-settings-page.php:69
+msgid "Save changes"
+msgstr "Sábháil athruithe"
+
+#: admin/views/eggl-vendor-uploads-page.php:12
+msgid "If a manufacturer or vendor already supplies you with a ready-made GARAN durability label image for a product, upload it here — it then replaces this plugin's own generated label everywhere it would normally show for that product (product page, checkout, cart, and order-confirmation emails). Leave products without one alone; they keep using the label generated from their Brand/Model/Duration fields."
+msgstr "Má tá íomhá lipéad marthanachta GARAN réidh curtha ar fáil agat cheana féin ó mhonaróir nó díoltóir do tháirge, uaslódáil anseo í — cuireann sé sin ansin in ionad lipéad féin-ghinte an bhreiseáin seo i ngach áit a dtaispeánfaí é de ghnáth don táirge sin (leathanach an táirge, seiceáil amach, cairt, agus ríomhphoist dheimhnithe oird). Fág táirgí gan íomhá ar bith mar atá; leanfaidh siad ar aghaidh ag baint úsáide as an lipéad a ghintear óna réimsí Branda/Samhail/Fad."
+
+#: admin/views/eggl-vendor-uploads-page.php:16
+msgid "Vendor GARAN label image saved."
+msgstr "Sábháladh íomhá lipéad GARAN an díoltóra."
+
+#: admin/views/eggl-vendor-uploads-page.php:18
+msgid "Vendor GARAN label image removed — this product now uses the generated label again."
+msgstr "Baineadh íomhá lipéad GARAN an díoltóra — úsáideann an táirge seo an lipéad ginte arís."
+
+#: admin/views/eggl-vendor-uploads-page.php:20
+msgid "Could not save — choose both a product and an image."
+msgstr "Níorbh fhéidir sábháil — roghnaigh táirge agus íomhá araon."
+
+#: admin/views/eggl-vendor-uploads-page.php:24
+msgid "If a product has both a vendor image here and its own Brand/Model/Duration filled in under Product data → EU Guarantee, the vendor image wins: it always shows in place of the generated label graphic, wherever the label would normally appear. The compact preview badge (before a shopper clicks to expand it) still shows the duration you entered there, if any — only the full label graphic is replaced."
+msgstr "Má tá íomhá díoltóra anseo ag táirge chomh maith lena chuid Branda/Samhail/Fad féin líonta isteach faoi Sonraí an Táirge → EU Guarantee, buann íomhá an díoltóra: taispeántar í i gcónaí in ionad ghrafaic ghinte an lipéid, cibé áit a dtaispeánfaí an lipéad de ghnáth. Taispeánann an suaitheantas réamhamhairc chomhdhlúite (sula gcliceálann ceannaitheoir chun é a leathnú) fad an fhaid a chuir tú isteach ann, más ann dó — ní chuirtear ach grafaic iomlán an lipéid in ionad a chéile."
+
+#: admin/views/eggl-vendor-uploads-page.php:29
+msgid "Upload a vendor label for a product"
+msgstr "Uaslódáil lipéad díoltóra do tháirge"
+
+#: admin/views/eggl-vendor-uploads-page.php:37
+#: admin/views/eggl-vendor-uploads-page.php:83
+msgid "Product"
+msgstr "Táirge"
+
+#: admin/views/eggl-vendor-uploads-page.php:40
+msgid "Search for a product…"
+msgstr "Cuardaigh táirge…"
+
+#: admin/views/eggl-vendor-uploads-page.php:46
+msgid "Label image"
+msgstr "Íomhá an lipéid"
+
+#: admin/views/eggl-vendor-uploads-page.php:50
+msgid "Select or upload image"
+msgstr "Roghnaigh nó uaslódáil íomhá"
+
+#: admin/views/eggl-vendor-uploads-page.php:51
+#: admin/views/eggl-vendor-uploads-page.php:105
+msgid "Remove"
+msgstr "Bain"
+
+#: admin/views/eggl-vendor-uploads-page.php:52
+msgid "Any image file from your Media Library. It will be shown as-is — full size in \"Full\" display mode, and inside the popup/nested panel in the other modes — in place of the generated label."
+msgstr "Aon chomhad íomhá ó do Leabharlann Meán. Taispeánfar í mar atá — méid iomlán sa mhodh taispeána \"Iomlán\", agus laistigh den phainéal preabfhuinneoige/neadaithe sna modhanna eile — in ionad an lipéid ghinte."
+
+#: admin/views/eggl-vendor-uploads-page.php:57
+msgid "Duration (years)"
+msgstr "Fad (blianta)"
+
+#: admin/views/eggl-vendor-uploads-page.php:62
+msgid "Optional — only used for the compact preview badge shown before a shopper clicks to see the full image (e.g. \"5 | GARAN\"). Doesn't require also filling in this product's own Duration/confirmation fields under Product data → EU Guarantee. Leave blank to leave that number off the badge."
+msgstr "Roghnach — ní úsáidtear ach don suaitheantas réamhamhairc chomhdhlúite a thaispeántar sula gcliceálann ceannaitheoir chun an íomhá iomlán a fheiceáil (m.sh. \"5 | GARAN\"). Ní éilíonn sé go líonfar isteach réimsí Fad/deimhnithe an táirge seo féin freisin faoi Sonraí an Táirge → EU Guarantee. Fág folamh é chun an uimhir sin a fhágáil den suaitheantas."
+
+#: admin/views/eggl-vendor-uploads-page.php:66
+msgid "Save vendor label for this product"
+msgstr "Sábháil lipéad díoltóra don táirge seo"
+
+#: admin/views/eggl-vendor-uploads-page.php:73
+msgid "Products currently using a vendor label"
+msgstr "Táirgí atá ag baint úsáide as lipéad díoltóra faoi láthair"
+
+#: admin/views/eggl-vendor-uploads-page.php:77
+msgid "None yet."
+msgstr "Ceann ar bith go fóill."
+
+#: admin/views/eggl-vendor-uploads-page.php:82
+msgid "Image"
+msgstr "Íomhá"
+
+#: admin/views/eggl-vendor-uploads-page.php:84
+msgid "Badge duration"
+msgstr "Fad an tsuaitheantais"
+
+#: admin/views/eggl-vendor-uploads-page.php:104
+msgid "Remove this vendor label? The product will go back to the generated label."
+msgstr "Bain an lipéad díoltóra seo? Rachaidh an táirge ar ais go dtí an lipéad ginte."
+
+#: admin/views/eggl-vendor-uploads-page.php:121
+msgid "&laquo; Previous"
+msgstr "&laquo; Roimhe seo"
+
+#: admin/views/eggl-vendor-uploads-page.php:122
+msgid "Next &raquo;"
+msgstr "Ar aghaidh &raquo;"
+
+#: blocks/notice/edit.js:20
+msgid "EU Guarantee Notice (rendered on the front end)"
+msgstr "EU Guarantee Notice (rindreáilte ar an aghaidh)"
+
+#: blocks/garan/edit.js:70
+msgid "Use this product's saved EU Guarantee data"
+msgstr "Úsáid sonraí sábháilte EU Guarantee an táirge seo"
+
+#: blocks/garan/edit.js:86
+msgid "Duration, brand, and model are pulled from this product's saved EU Guarantee data (Product data → EU Guarantee tab) when this block renders on that product. Only shows if the product qualifies. No preview here — check the front end after publishing, or turn this off to set your own values with a live preview."
+msgstr "Tarraingítear an fad, an branda, agus an tsamhail ó shonraí sábháilte EU Guarantee an táirge seo (cluaisín Sonraí an Táirge → EU Guarantee) nuair a rindreáiltear an bloc seo ar an táirge sin. Ní thaispeántar é ach amháin má tá an táirge incháilithe. Níl aon réamhamharc anseo — seiceáil an aghaidh tar éis foilsithe, nó múch é seo chun do luachanna féin a shocrú le réamhamharc beo."
+
+#: blocks/garan/edit.js:104
+msgid "Guarantee duration (years)"
+msgstr "Fad na ráthaíochta (blianta)"
+
+#: blocks/garan/edit.js:113
+msgid "Brand/Trademark"
+msgstr "Branda/Trádmharc"
+

@@ -4,7 +4,7 @@ Tags: legal guarantee, consumer rights, garan, durability label, guarantee notic
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.9.1
+Stable tag: 1.9.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -112,6 +112,10 @@ Yes. If a manufacturer or vendor already supplies a ready-made GARAN label graph
 5. Upload a vendor label for a product
 
 == Changelog ==
+
+= 1.9.2 =
+* Automatic translation added
+* Minor Bug Fixes.
 
 = 1.9.1 =
 * Tested for compatibility with WooCommerce 11.1.0

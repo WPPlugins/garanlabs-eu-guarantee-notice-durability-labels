@@ -98,7 +98,7 @@ class EGGL_Settings {
         ]);
         register_setting(self::OPTION_GROUP_DISPLAY, 'eggl_locale', [
             'sanitize_callback' => [$this, 'sanitize_locale'],
-            'default' => EGGL_I18N::detect_site_lang(),
+            'default' => 'auto',
         ]);
         register_setting(self::OPTION_GROUP_DISPLAY, 'eggl_header_notice_enable', [
             'sanitize_callback' => [$this, 'sanitize_checkbox'],
@@ -218,7 +218,8 @@ class EGGL_Settings {
 
     public function sanitize_locale($value) {
         $value = sanitize_text_field((string) $value);
-        return array_key_exists($value, EGGL_I18N::languages()) ? $value : EGGL_I18N::detect_site_lang();
+        if ($value === 'auto') return 'auto';
+        return array_key_exists($value, EGGL_I18N::languages()) ? $value : 'auto';
     }
 
     public function sanitize_checkbox($value) {
@@ -264,13 +265,21 @@ class EGGL_Settings {
     }
 
     public function field_locale() {
-        $locale = get_option('eggl_locale', EGGL_I18N::detect_site_lang());
+        $locale = get_option('eggl_locale', 'auto');
+        $languages = EGGL_I18N::languages();
+        $detected = isset($languages[EGGL_I18N::detect_site_lang()]) ? $languages[EGGL_I18N::detect_site_lang()] : $languages['en'];
+
         echo '<select name="eggl_locale" id="eggl_locale">';
-        foreach (EGGL_I18N::languages() as $code => $name) {
+        printf(
+            '<option value="auto"%s>%s</option>',
+            selected($locale, 'auto', false),
+            esc_html(sprintf(__('Automatic — matches your site language (currently %s)', 'garanlabs-eu-guarantee-notice-durability-labels'), $detected))
+        );
+        foreach ($languages as $code => $name) {
             printf('<option value="%s"%s>%s</option>', esc_attr($code), selected($locale, $code, false), esc_html($name));
         }
         echo '</select>';
-        echo '<p class="description">' . esc_html__('Language of the official legal-guarantee notice (Annex I).', 'garanlabs-eu-guarantee-notice-durability-labels') . '</p>';
+        echo '<p class="description">' . esc_html__('Language of the official legal-guarantee notice (Annex I). "Automatic" follows your site\'s own language (Settings → General → Site Language) and updates if that ever changes; pick a specific language instead to keep the notice fixed regardless of site language.', 'garanlabs-eu-guarantee-notice-durability-labels') . '</p>';
     }
 
     /** Human-readable labels for EGGL_Frontend::positions(), in on-page order. */

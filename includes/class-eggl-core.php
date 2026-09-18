@@ -33,6 +33,10 @@ class EGGL_Core {
         $this->loader->add_action('admin_menu', $vendor_uploads, 'register_menu');
         $this->loader->add_action('admin_init', $vendor_uploads, 'maybe_handle_request');
         $this->loader->add_action('admin_enqueue_scripts', $vendor_uploads, 'enqueue_assets');
+
+        $deactivation_feedback = new EGGL_Deactivation_Feedback();
+        $this->loader->add_action('admin_footer-plugins.php', $deactivation_feedback, 'render_modal');
+        $this->loader->add_action('wp_ajax_eggl_submit_deactivation_feedback', $deactivation_feedback, 'ajax_submit');
     }
 
     private function define_public_hooks() {

@@ -1,0 +1,586 @@
+# Translation of garanlabs-eu-guarantee-notice-durability-labels into Bulgarian.
+# This file is distributed under the same license as the EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce package.
+msgid ""
+msgstr ""
+"Project-Id-Version: EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce 1.9.1\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-09-17 11:36+0000\n"
+"Last-Translator: GARAN Labs <support@garanlabs.eu>\n"
+"Language-Team: Bulgarian <LL@li.org>\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: manual\n"
+
+#: garanlabs-eu-guarantee-notice-durability-labels.php:50
+msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce requires WooCommerce."
+msgstr "Известие за законова гаранция на ЕС и етикет за трайност GARAN за WooCommerce изисква WooCommerce."
+
+#: includes/class-eggl-deactivation-feedback.php:25
+msgid "Quick Feedback — 30 Seconds!"
+msgstr "Бърза обратна връзка — 30 секунди!"
+
+#: includes/class-eggl-deactivation-feedback.php:27
+msgid "Close"
+msgstr "Затвори"
+
+#: includes/class-eggl-deactivation-feedback.php:33
+msgid "Please let us know why you're deactivating — your feedback helps us improve the plugin."
+msgstr "Моля, споделете защо деактивирате — обратната връзка ни помага да подобрим приставката."
+
+#: includes/class-eggl-deactivation-feedback.php:36
+msgid "Please tell us why you are deactivating the plugin…"
+msgstr "Моля, споделете защо деактивирате приставката…"
+
+#: includes/class-eggl-deactivation-feedback.php:43
+msgid "Skip & Deactivate"
+msgstr "Пропусни и деактивирай"
+
+#: includes/class-eggl-deactivation-feedback.php:46
+msgid "Submit & Deactivate"
+msgstr "Изпрати и деактивирай"
+
+#: includes/class-eggl-deactivation-feedback.php:95
+msgid "Sending…"
+msgstr "Изпращане…"
+
+#: admin/class-eggl-settings.php:21 admin/class-eggl-settings.php:22
+msgid "EU Guarantee & GARAN"
+msgstr "Гаранция на ЕС и GARAN"
+
+#: admin/class-eggl-settings.php:33
+msgid "Settings"
+msgstr "Настройки"
+
+#: admin/class-eggl-settings.php:128
+msgid "General"
+msgstr "Общи"
+
+#: admin/class-eggl-settings.php:130
+msgid "Display language"
+msgstr "Език на показване"
+
+#: admin/class-eggl-settings.php:133
+msgid "Legal Guarantee Notice (Annex I)"
+msgstr "Известие за законова гаранция (Приложение I)"
+
+#: admin/class-eggl-settings.php:135 admin/class-eggl-settings.php:160
+msgid "Enable"
+msgstr "Активирай"
+
+#: admin/class-eggl-settings.php:137 admin/class-eggl-settings.php:162
+msgid "Display mode"
+msgstr "Режим на показване"
+
+#: admin/class-eggl-settings.php:139
+msgid "Row style"
+msgstr "Стил на реда"
+
+#: admin/class-eggl-settings.php:141
+msgid "Custom trigger text"
+msgstr "Персонализиран текст на тригера"
+
+#: admin/class-eggl-settings.php:143
+msgid "Custom trigger size"
+msgstr "Персонализиран размер на тригера"
+
+#: admin/class-eggl-settings.php:145 admin/class-eggl-settings.php:164
+msgid "Product page position"
+msgstr "Позиция на страницата на продукта"
+
+#: admin/class-eggl-settings.php:147
+msgid "Header notice"
+msgstr "Известие в заглавната част"
+
+#: admin/class-eggl-settings.php:149 admin/class-eggl-settings.php:168
+msgid "Checkout page"
+msgstr "Страница за плащане"
+
+#: admin/class-eggl-settings.php:151 admin/class-eggl-settings.php:172
+msgid "Order confirmation email"
+msgstr "Имейл за потвърждение на поръчката"
+
+#: admin/class-eggl-settings.php:153 admin/class-eggl-settings.php:174
+msgid "Email content"
+msgstr "Съдържание на имейла"
+
+#: admin/class-eggl-settings.php:155 admin/class-eggl-settings.php:176
+msgid "Manual placement"
+msgstr "Ръчно поставяне"
+
+#: admin/class-eggl-settings.php:158
+msgid "GARAN Durability Label (Annex II)"
+msgstr "Етикет за трайност GARAN (Приложение II)"
+
+#: admin/class-eggl-settings.php:166
+msgid "Badge width"
+msgstr "Ширина на етикета"
+
+#: admin/class-eggl-settings.php:170
+msgid "Checkout badge size"
+msgstr "Размер на етикета при плащане"
+
+#: admin/class-eggl-settings.php:179 admin/views/eggl-settings-page.php:17
+msgid "Advanced"
+msgstr "Разширени"
+
+#: admin/class-eggl-settings.php:181
+msgid "Plugin credit"
+msgstr "Признание за приставката"
+
+#: admin/class-eggl-settings.php:183
+msgid "On plugin deletion"
+msgstr "При изтриване на приставката"
+
+#: admin/class-eggl-settings.php:188
+msgid "Settings that apply site-wide, to both the legal-guarantee notice and the GARAN label."
+msgstr "Настройки, които се прилагат за целия сайт — както за известието за законова гаранция, така и за етикета GARAN."
+
+#: admin/class-eggl-settings.php:192
+msgid "Everything related to the harmonised EU legal-guarantee notice: where and how it appears."
+msgstr "Всичко, свързано с хармонизираното известие за законова гаранция на ЕС: къде и как се показва."
+
+#: admin/class-eggl-settings.php:196
+msgid "Everything related to the GARAN commercial durability label: where and how it appears. Set the manufacturer guarantee per product under Product data → EU Guarantee."
+msgstr "Всичко, свързано с търговския етикет за трайност GARAN: къде и как се показва. Задайте гаранцията на производителя за всеки продукт в раздел Данни за продукта → Гаранция на ЕС."
+
+#: admin/class-eggl-settings.php:197
+msgid "Edit a WooCommerce product and open the \"EU Guarantee\" tab in the product data box. Fill Guarantee duration, brand and model there and the label appears on that product."
+msgstr "Редактирайте продукт на WooCommerce и отворете раздела „Гаранция на ЕС“ в полето за данни на продукта. Попълнете там продължителността на гаранцията, марката и модела и етикетът ще се появи на този продукт."
+
+#: admin/class-eggl-settings.php:201
+msgid "Housekeeping: plugin credit and what happens to your settings on removal."
+msgstr "Поддръжка: признание за приставката и какво се случва с настройките ви при премахване."
+
+#: admin/class-eggl-settings.php:273
+msgid "Language of the official legal-guarantee notice (Annex I)."
+msgstr "Език на официалното известие за законова гаранция (Приложение I)."
+
+#: admin/class-eggl-settings.php:279
+msgid "Before the product summary (above the title)"
+msgstr "Преди резюмето на продукта (над заглавието)"
+
+#: admin/class-eggl-settings.php:280
+msgid "Under the product image (inside the gallery)"
+msgstr "Под изображението на продукта (в галерията)"
+
+#: admin/class-eggl-settings.php:281
+msgid "After the product title"
+msgstr "След заглавието на продукта"
+
+#: admin/class-eggl-settings.php:282
+msgid "After the price"
+msgstr "След цената"
+
+#: admin/class-eggl-settings.php:283
+msgid "After the short description (default)"
+msgstr "След краткото описание (по подразбиране)"
+
+#: admin/class-eggl-settings.php:284
+msgid "After Add to cart"
+msgstr "След „Добави в количката“"
+
+#: admin/class-eggl-settings.php:285
+msgid "After the product summary (near the tabs)"
+msgstr "След резюмето на продукта (близо до разделите)"
+
+#: admin/class-eggl-settings.php:299
+msgid "Popup — compact summary that opens the full graphic in a dialog"
+msgstr "Изскачащ прозорец — компактно резюме, което отваря пълната графика в диалогов прозорец"
+
+#: admin/class-eggl-settings.php:300
+msgid "Full — display the full graphic directly on the page"
+msgstr "Пълен — показва пълната графика директно на страницата"
+
+#: admin/class-eggl-settings.php:301
+msgid "Nested — compact trigger that expands the full graphic in place when clicked"
+msgstr "Вложен — компактен тригер, който разгъва пълната графика на място при кликване"
+
+#: admin/class-eggl-settings.php:311
+msgid "How the legal-guarantee notice displays on the product page."
+msgstr "Как известието за законова гаранция се показва на страницата на продукта."
+
+#: admin/class-eggl-settings.php:320
+msgid "How the GARAN durability label displays on the product page."
+msgstr "Как етикетът за трайност GARAN се показва на страницата на продукта."
+
+#: admin/class-eggl-settings.php:326
+msgid "Minimal — light neutral row with a chevron (default)"
+msgstr "Минимален — светъл неутрален ред със стрелка (по подразбиране)"
+
+#: admin/class-eggl-settings.php:327
+msgid "Classic — teal-accented row with a \"View\" button"
+msgstr "Класически — ред с тюркоазен акцент с бутон „Преглед“"
+
+#: admin/class-eggl-settings.php:328
+msgid "Custom — your own text, click to open the notice"
+msgstr "Персонализиран — ваш собствен текст, кликването отваря известието"
+
+#: admin/class-eggl-settings.php:330
+msgid "Visual style of the compact notice trigger shown in \"popup\" and \"nested\" display mode, and on the checkout page."
+msgstr "Визуален стил на компактния тригер на известието, показван в режим на показване „изскачащ прозорец“ и „вложен“, както и на страницата за плащане."
+
+#: admin/class-eggl-settings.php:335
+msgid "e.g. Click here to see your legal guarantee rights"
+msgstr "напр. Кликнете тук, за да видите законовите си гаранционни права"
+
+#: admin/class-eggl-settings.php:336
+msgid "Shown on the front end as a plain clickable text — click opens the same legal-guarantee notice. Only used when Row style is set to \"Custom\"; falls back to the notice title if left empty."
+msgstr "Показва се във външния интерфейс като обикновен кликаем текст — кликването отваря същото известие за законова гаранция. Използва се само когато стилът на реда е зададен на „Персонализиран“; ако полето остане празно, се връща към заглавието на известието."
+
+#: admin/class-eggl-settings.php:342
+msgid "Font size (px)"
+msgstr "Размер на шрифта (px)"
+
+#: admin/class-eggl-settings.php:344
+msgid "Text size of the custom trigger; the shield icon and chevron scale with it automatically."
+msgstr "Размер на текста на персонализирания тригер; иконата на щита и стрелката се мащабират автоматично заедно с него."
+
+#: admin/class-eggl-settings.php:348 admin/class-eggl-settings.php:403
+msgid "Shortcode:"
+msgstr "Кратък код:"
+
+#: admin/class-eggl-settings.php:349
+msgid "Or add the \"EU Guarantee Notice\" block in the editor."
+msgstr "Или добавете блока „Известие за гаранция на ЕС“ в редактора."
+
+#: admin/class-eggl-settings.php:350
+msgid "Always available — uses the same display mode and row style settings above. Also requires \"Enable\" above to be on."
+msgstr "Винаги налично — използва същите настройки за режим на показване и стил на реда по-горе. Изисква също „Активирай“ по-горе да е включено."
+
+#: admin/class-eggl-settings.php:355
+msgid "Where the legal-guarantee notice appears on the product page."
+msgstr "Къде се показва известието за законова гаранция на страницата на продукта."
+
+#: admin/class-eggl-settings.php:360
+msgid "Where the GARAN durability label appears on the product page."
+msgstr "Къде се показва етикетът за трайност GARAN на страницата на продукта."
+
+#: admin/class-eggl-settings.php:366 admin/class-eggl-settings.php:381
+msgid "Width (px)"
+msgstr "Ширина (px)"
+
+#: admin/class-eggl-settings.php:368
+msgid "Sets the size of the compact GARAN badge shown in \"popup\" and \"nested\" display mode. Height adjusts automatically to keep the graphic in proportion. Does not affect \"full\" display mode, which always shows the complete graphic at its standard size."
+msgstr "Задава размера на компактния етикет GARAN, показван в режим на показване „изскачащ прозорец“ и „вложен“. Височината се коригира автоматично, за да запази пропорциите на графиката. Не засяга режима на показване „пълен“, който винаги показва пълната графика в стандартния ѝ размер."
+
+#: admin/class-eggl-settings.php:373
+msgid "Show the label at checkout for products in the basket that have one"
+msgstr "Показвай етикета при плащане за продукти в количката, които имат такъв"
+
+#: admin/class-eggl-settings.php:374
+msgid "Article 8(2) of the Consumer Rights Directive names the durability label among the information that must be shown directly before the consumer places the order."
+msgstr "Член 8, параграф 2 от Директивата за правата на потребителите посочва етикета за трайност сред информацията, която трябва да бъде показана на потребителя непосредствено преди подаване на поръчката."
+
+#: admin/class-eggl-settings.php:375
+msgid "Works on the classic checkout and the block checkout. Also shows on the classic Cart page, under each qualifying item's thumbnail image."
+msgstr "Работи както с класическото плащане, така и с плащането на базата на блокове. Показва се също на класическата страница на количката, под миниатюрното изображение на всеки отговарящ на условията артикул."
+
+#: admin/class-eggl-settings.php:383
+msgid "Sets the size of the compact GARAN badge shown at checkout and on the Cart page. Kept separate from the main \"Badge width\" above, since checkout/cart item rows are usually much narrower."
+msgstr "Задава размера на компактния етикет GARAN, показван при плащане и на страницата на количката. Държи се отделно от основната „Ширина на етикета“ по-горе, тъй като редовете за артикули при плащане/количка обикновено са много по-тесни."
+
+#: admin/class-eggl-settings.php:388
+msgid "Add the GARAN durability label to WooCommerce order confirmation emails"
+msgstr "Добави етикета за трайност GARAN към имейлите за потвърждение на поръчка на WooCommerce"
+
+#: admin/class-eggl-settings.php:389
+msgid "Shown to the customer only (never in the admin's copy), once per qualifying product in the order, on the processing, on-hold, and completed order emails, and on the customer invoice email."
+msgstr "Показва се само на клиента (никога в копието за администратора), веднъж за всеки отговарящ на условията продукт в поръчката, в имейлите за „обработва се“, „изчаква“ и „завършена“ поръчка, както и в имейла с фактурата на клиента."
+
+#: admin/class-eggl-settings.php:395
+msgid "Short text line per product with a link that opens the label graphic"
+msgstr "Кратък текстов ред за продукт с връзка, която отваря графиката на етикета"
+
+#: admin/class-eggl-settings.php:396
+msgid "Full label graphic (embedded per product)"
+msgstr "Пълна графика на етикета (вградена за всеки продукт)"
+
+#: admin/class-eggl-settings.php:397
+msgid "Short text line per product, with the label graphic sent as a file attachment"
+msgstr "Кратък текстов ред за продукт, като графиката на етикета се изпраща като прикачен файл"
+
+#: admin/class-eggl-settings.php:399
+msgid "\"Short text line\" keeps the email compact: product name and guarantee duration, with a link that opens that product's actual GARAN badge (brand/model/years) as a standalone image. \"Full label graphic\" renders that same badge as a real image directly in the email for every qualifying product — this adds real height with multiple products. \"Attachment\" keeps the same short text line but attaches each qualifying product's label graphic as a PNG file to the email instead of embedding or linking it. Rendered with the bundled font and template graphic (no server configuration needed); if that ever isn't possible it automatically falls back to the same short text line instead of showing nothing."
+msgstr "„Кратък текстов ред“ поддържа имейла компактен: име на продукта и продължителност на гаранцията, с връзка, която отваря действителния GARAN етикет на продукта (марка/модел/години) като самостоятелно изображение. „Пълна графика на етикета“ визуализира същия етикет като истинско изображение директно в имейла за всеки отговарящ на условията продукт — това увеличава реално височината при няколко продукта. „Прикачен файл“ запазва същия кратък текстов ред, но прикачва графиката на етикета на всеки отговарящ на условията продукт като PNG файл към имейла, вместо да я вгражда или свързва. Визуализира се с вградения шрифт и шаблонна графика (не се изисква конфигурация на сървъра); ако това по изключение не е възможно, автоматично се връща към същия кратък текстов ред, вместо да не показва нищо."
+
+#: admin/class-eggl-settings.php:404
+msgid "Placed on a single product page with no attributes, it pulls the duration/brand/model straight from that product's saved EU Guarantee data (Product data → EU Guarantee) and only shows if that product actually qualifies."
+msgstr "Поставен на страница на единичен продукт без атрибути, той извлича продължителността/марката/модела директно от запазените данни за гаранция на ЕС на този продукт (Данни за продукта → Гаранция на ЕС) и се показва само ако продуктът действително отговаря на условията."
+
+#: admin/class-eggl-settings.php:405
+msgid "Or add the \"GARAN label\" block, which defaults to the same \"use saved product data\" behaviour, or fills in the same three fields with a live preview when turned off."
+msgstr "Или добавете блока „Етикет GARAN“, който по подразбиране използва същото поведение „използвай запазените данни за продукта“, или попълва същите три полета с преглед на живо, когато е изключен."
+
+#: admin/class-eggl-settings.php:406
+msgid "Give it years/brand/model explicitly — e.g. [eu_garan years=\"5\" brand=\"Acme\" model=\"AC-1200\"] — to override the saved product data and render unconditionally wherever placed, skipping the eligibility check. Uses the same display mode setting above either way. Also requires \"Enable\" above to be on."
+msgstr "Задайте години/марка/модел изрично — напр. [eu_garan years=\"5\" brand=\"Acme\" model=\"AC-1200\"] — за да презапишете запазените данни за продукта и да визуализирате безусловно, където и да е поставен, пропускайки проверката за допустимост. И в двата случая се използва същата настройка за режим на показване по-горе. Изисква също „Активирай“ по-горе да е включено."
+
+#: admin/class-eggl-settings.php:411
+msgid "Show the EU legal-guarantee notice on product pages"
+msgstr "Показвай известието за законова гаранция на ЕС на страниците на продуктите"
+
+#: admin/class-eggl-settings.php:412
+msgid "Site-wide switch. Turn off to hide the notice everywhere, regardless of per-product settings."
+msgstr "Общ превключвател за сайта. Изключете го, за да скриете известието навсякъде, независимо от настройките за отделните продукти."
+
+#: admin/class-eggl-settings.php:417
+msgid "Show the GARAN durability label for qualifying products"
+msgstr "Показвай етикета за трайност GARAN за отговарящи на условията продукти"
+
+#: admin/class-eggl-settings.php:418
+msgid "Site-wide switch. Turn off to hide the GARAN label everywhere, even for products set up to show it. Set the manufacturer guarantee per product under Product data → EU Guarantee."
+msgstr "Общ превключвател за сайта. Изключете го, за да скриете етикета GARAN навсякъде, дори за продукти, настроени да го показват. Задайте гаранцията на производителя за всеки продукт в раздел Данни за продукта → Гаранция на ЕС."
+
+#: admin/class-eggl-settings.php:423
+msgid "Show a \"Your legal guarantee rights\" sentence in the site header, on every page"
+msgstr "Показвай изречението „Вашите законови гаранционни права“ в заглавната част на сайта на всяка страница"
+
+#: admin/class-eggl-settings.php:424
+msgid "Automatically added as a menu item next to Home / Cart / Checkout — in the desktop, tablet, and mobile navigation alike. The harmonised legal-guarantee notice appears in a small preview on mouse roll-over, and in full on click or tap. Falls back to a standalone banner if no navigation menu can be resolved."
+msgstr "Автоматично се добавя като елемент от менюто до Начало / Количка / Плащане — както в навигацията за компютър, таблет, така и за мобилно устройство. Хармонизираното известие за законова гаранция се показва в малък преглед при задържане на курсора и изцяло при кликване или докосване. При липса на навигационно меню се връща към самостоятелен банер."
+
+#: admin/class-eggl-settings.php:429
+msgid "Show the legal-guarantee notice on the Checkout page, under the \"Checkout\" heading"
+msgstr "Показвай известието за законова гаранция на страницата за плащане, под заглавието „Плащане“"
+
+#: admin/class-eggl-settings.php:430
+msgid "Works with both the classic checkout shortcode and the block-based Checkout page."
+msgstr "Работи както с класическия кратък код за плащане, така и с базираната на блокове страница за плащане."
+
+#: admin/class-eggl-settings.php:435
+msgid "Add the notice to WooCommerce order confirmation emails"
+msgstr "Добави известието към имейлите за потвърждение на поръчка на WooCommerce"
+
+#: admin/class-eggl-settings.php:436
+msgid "Shown to the customer only (never in the admin's copy) on the processing, on-hold, and completed order emails, and on the customer invoice email."
+msgstr "Показва се само на клиента (никога в копието за администратора) в имейлите за „обработва се“, „изчаква“ и „завършена“ поръчка, както и в имейла с фактурата на клиента."
+
+#: admin/class-eggl-settings.php:442
+msgid "Full notice graphic (embedded image)"
+msgstr "Пълна графика на известието (вградено изображение)"
+
+#: admin/class-eggl-settings.php:443
+msgid "Short text line with a link that opens the notice graphic"
+msgstr "Кратък текстов ред с връзка, която отваря графиката на известието"
+
+#: admin/class-eggl-settings.php:444
+msgid "Short text line, with the notice graphic sent as a file attachment"
+msgstr "Кратък текстов ред, като графиката на известието се изпраща като прикачен файл"
+
+#: admin/class-eggl-settings.php:446
+msgid "\"Full notice graphic\" is embedded directly in the email so it still shows if the recipient's mail client blocks remote images by default. \"Short text line\" keeps the email compact — the link opens the same official notice graphic in a new tab instead. \"Attachment\" keeps that same short text line but attaches the official notice graphic to the email as a file instead of linking or embedding it."
+msgstr "„Пълна графика на известието“ се вгражда директно в имейла, така че продължава да се показва, дори ако пощенският клиент на получателя блокира отдалечени изображения по подразбиране. „Кратък текстов ред“ поддържа имейла компактен — връзката вместо това отваря същата официална графика на известието в нов раздел. „Прикачен файл“ запазва същия кратък текстов ред, но прикача официалната графика на известието към имейла като файл, вместо да я свързва или вгражда."
+
+#: admin/class-eggl-settings.php:451
+msgid "Show a small \"Powered by GARAN Labs\" credit under the notice"
+msgstr "Показвай малко признание „Powered by GARAN Labs“ под известието"
+
+#: admin/class-eggl-settings.php:452
+msgid "Off by default. Turn on only if you want to display the credit on your site."
+msgstr "Изключено по подразбиране. Включете само ако желаете да показвате признанието на сайта си."
+
+#: admin/class-eggl-settings.php:457
+msgid "Also delete all settings when the plugin is deleted"
+msgstr "Изтрий също всички настройки, когато приставката бъде изтрита"
+
+#: admin/class-eggl-settings.php:458
+msgid "Off by default — settings survive a delete/reinstall. Tick only for a clean removal."
+msgstr "Изключено по подразбиране — настройките се запазват при изтриване/преинсталиране. Отметнете само за пълно премахване."
+
+#: admin/class-eggl-vendor-uploads.php:20
+#: admin/class-eggl-vendor-uploads.php:21
+#: admin/views/eggl-vendor-uploads-page.php:11
+msgid "Vendor GARAN Labels"
+msgstr "Етикети GARAN на доставчика"
+
+#: admin/class-eggl-vendor-uploads.php:43
+msgid "Select or upload the vendor GARAN label image"
+msgstr "Изберете или качете изображението на етикета GARAN на доставчика"
+
+#: admin/class-eggl-vendor-uploads.php:44
+msgid "Use this image"
+msgstr "Използвай това изображение"
+
+#: admin/class-eggl-product-fields.php:16
+msgid "EU Guarantee"
+msgstr "Гаранция на ЕС"
+
+#: admin/class-eggl-product-fields.php:61
+msgid "EU guarantee applies"
+msgstr "Прилага се гаранция на ЕС"
+
+#: admin/class-eggl-product-fields.php:62
+msgid "On for physical goods (B2C). Turn off for out-of-scope items (e.g. food)."
+msgstr "Включено за физически стоки (B2C). Изключете за артикули извън обхвата (напр. храна)."
+
+#: admin/class-eggl-product-fields.php:73
+msgid "Show GARAN label for this product"
+msgstr "Показвай етикета GARAN за този продукт"
+
+#: admin/class-eggl-product-fields.php:77
+msgid "Guarantee duration (whole years)"
+msgstr "Продължителност на гаранцията (цели години)"
+
+#: admin/class-eggl-product-fields.php:80
+msgid "Only durations of more than 2 years qualify — enter 3 or more."
+msgstr "Отговарят на условията само продължителности над 2 години — въведете 3 или повече."
+
+#: admin/class-eggl-product-fields.php:84
+msgid "Brand/Trademark (producer)"
+msgstr "Марка/търговска марка (производител)"
+
+#: admin/class-eggl-product-fields.php:93
+msgid "Model identifier"
+msgstr "Идентификатор на модела"
+
+#: admin/class-eggl-product-fields.php:103
+msgid "I confirm that the producer offers this durability guarantee free of charge, that it covers the entire good, and that this information is available to me."
+msgstr "Потвърждавам, че производителят предлага тази гаранция за трайност безплатно, че тя покрива цялата стока и че тази информация ми е предоставена."
+
+#: admin/class-eggl-product-fields.php:106
+msgid "Saved with this product’s Update/Publish button."
+msgstr "Запазва се с бутона „Актуализирай“/„Публикувай“ на този продукт."
+
+#: admin/class-eggl-product-fields.php:110
+msgid "Preview"
+msgstr "Преглед"
+
+#: admin/class-eggl-product-fields.php:118 public/class-eggl-frontend.php:1301
+msgid "GARAN durability label preview"
+msgstr "Преглед на етикета за трайност GARAN"
+
+#: admin/class-eggl-product-fields.php:122
+msgid "This is exactly how the label will render in your storefront."
+msgstr "Точно така ще се визуализира етикетът във вашия магазин."
+
+#: admin/class-eggl-product-fields.php:123
+msgid "This label will not show on the frontend while \"Show GARAN label\" is off."
+msgstr "Този етикет няма да се показва във външния интерфейс, докато „Показвай етикет GARAN“ е изключено."
+
+#: admin/views/eggl-settings-page.php:9
+msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
+msgstr "Известие за законова гаранция на ЕС и етикет за трайност GARAN за WooCommerce"
+
+#: admin/views/eggl-settings-page.php:10
+msgid "Display the harmonised EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label on your product pages, in 24 languages. This plugin is a display helper and does not provide legal advice or guarantee compliance."
+msgstr "Показвайте хармонизираното известие за законова гаранция на ЕС (Регламент (ЕС) 2025/1960) и етикета за трайност GARAN на страниците на вашите продукти на 24 езика. Тази приставка е инструмент за визуализация и не предоставя правни съвети, нито гарантира съответствие."
+
+#: admin/views/eggl-settings-page.php:16
+msgid "Display"
+msgstr "Показване"
+
+#: admin/views/eggl-settings-page.php:69
+msgid "Save changes"
+msgstr "Запази промените"
+
+#: admin/views/eggl-vendor-uploads-page.php:12
+msgid "If a manufacturer or vendor already supplies you with a ready-made GARAN durability label image for a product, upload it here — it then replaces this plugin's own generated label everywhere it would normally show for that product (product page, checkout, cart, and order-confirmation emails). Leave products without one alone; they keep using the label generated from their Brand/Model/Duration fields."
+msgstr "Ако производител или доставчик вече ви е предоставил готово изображение на етикет за трайност GARAN за продукт, качете го тук — то ще замени собствения генериран етикет на приставката навсякъде, където обикновено би се показал за този продукт (страница на продукта, плащане, количка и имейли за потвърждение на поръчка). Оставете продуктите без такова изображение непроменени; те ще продължат да използват етикета, генериран от полетата Марка/Модел/Продължителност."
+
+#: admin/views/eggl-vendor-uploads-page.php:16
+msgid "Vendor GARAN label image saved."
+msgstr "Изображението на етикета GARAN на доставчика е запазено."
+
+#: admin/views/eggl-vendor-uploads-page.php:18
+msgid "Vendor GARAN label image removed — this product now uses the generated label again."
+msgstr "Изображението на етикета GARAN на доставчика е премахнато — този продукт вече отново използва генерирания етикет."
+
+#: admin/views/eggl-vendor-uploads-page.php:20
+msgid "Could not save — choose both a product and an image."
+msgstr "Неуспешно запазване — изберете както продукт, така и изображение."
+
+#: admin/views/eggl-vendor-uploads-page.php:24
+msgid "If a product has both a vendor image here and its own Brand/Model/Duration filled in under Product data → EU Guarantee, the vendor image wins: it always shows in place of the generated label graphic, wherever the label would normally appear. The compact preview badge (before a shopper clicks to expand it) still shows the duration you entered there, if any — only the full label graphic is replaced."
+msgstr "Ако продукт тук има както изображение от доставчика, така и попълнени собствени данни за Марка/Модел/Продължителност в раздел Данни за продукта → Гаранция на ЕС, изображението от доставчика има предимство: то винаги се показва вместо генерираната графика на етикета, навсякъде където етикетът обикновено би се появил. Компактният преглед на етикета (преди купувачът да кликне, за да го разгъне) продължава да показва въведената там продължителност, ако има такава — заменя се само пълната графика на етикета."
+
+#: admin/views/eggl-vendor-uploads-page.php:29
+msgid "Upload a vendor label for a product"
+msgstr "Качи етикет на доставчик за продукт"
+
+#: admin/views/eggl-vendor-uploads-page.php:37
+#: admin/views/eggl-vendor-uploads-page.php:83
+msgid "Product"
+msgstr "Продукт"
+
+#: admin/views/eggl-vendor-uploads-page.php:40
+msgid "Search for a product…"
+msgstr "Търсене на продукт…"
+
+#: admin/views/eggl-vendor-uploads-page.php:46
+msgid "Label image"
+msgstr "Изображение на етикета"
+
+#: admin/views/eggl-vendor-uploads-page.php:50
+msgid "Select or upload image"
+msgstr "Избери или качи изображение"
+
+#: admin/views/eggl-vendor-uploads-page.php:51
+#: admin/views/eggl-vendor-uploads-page.php:105
+msgid "Remove"
+msgstr "Премахни"
+
+#: admin/views/eggl-vendor-uploads-page.php:52
+msgid "Any image file from your Media Library. It will be shown as-is — full size in \"Full\" display mode, and inside the popup/nested panel in the other modes — in place of the generated label."
+msgstr "Всяко изображение от вашата медийна библиотека. Ще се показва в оригиналния си вид — в пълен размер в режим на показване „Пълен“ и вътре в панела за изскачащ прозорец/вложен панел в другите режими — вместо генерирания етикет."
+
+#: admin/views/eggl-vendor-uploads-page.php:57
+msgid "Duration (years)"
+msgstr "Продължителност (години)"
+
+#: admin/views/eggl-vendor-uploads-page.php:62
+msgid "Optional — only used for the compact preview badge shown before a shopper clicks to see the full image (e.g. \"5 | GARAN\"). Doesn't require also filling in this product's own Duration/confirmation fields under Product data → EU Guarantee. Leave blank to leave that number off the badge."
+msgstr "Незадължително — използва се само за компактния преглед на етикета, показван преди купувачът да кликне, за да види пълното изображение (напр. „5 | GARAN“). Не изисква също попълване на собствените полета за продължителност/потвърждение на този продукт в раздел Данни за продукта → Гаранция на ЕС. Оставете празно, за да пропуснете това число от етикета."
+
+#: admin/views/eggl-vendor-uploads-page.php:66
+msgid "Save vendor label for this product"
+msgstr "Запази етикет на доставчик за този продукт"
+
+#: admin/views/eggl-vendor-uploads-page.php:73
+msgid "Products currently using a vendor label"
+msgstr "Продукти, които в момента използват етикет на доставчик"
+
+#: admin/views/eggl-vendor-uploads-page.php:77
+msgid "None yet."
+msgstr "Все още няма."
+
+#: admin/views/eggl-vendor-uploads-page.php:82
+msgid "Image"
+msgstr "Изображение"
+
+#: admin/views/eggl-vendor-uploads-page.php:84
+msgid "Badge duration"
+msgstr "Продължителност на етикета"
+
+#: admin/views/eggl-vendor-uploads-page.php:104
+msgid "Remove this vendor label? The product will go back to the generated label."
+msgstr "Да премахна ли този етикет на доставчик? Продуктът ще се върне към генерирания етикет."
+
+#: admin/views/eggl-vendor-uploads-page.php:121
+msgid "&laquo; Previous"
+msgstr "&laquo; Предишна"
+
+#: admin/views/eggl-vendor-uploads-page.php:122
+msgid "Next &raquo;"
+msgstr "Следваща &raquo;"
+
+#: blocks/notice/edit.js:20
+msgid "EU Guarantee Notice (rendered on the front end)"
+msgstr "Известие за гаранция на ЕС (показвано във външния интерфейс)"
+
+#: blocks/garan/edit.js:70
+msgid "Use this product's saved EU Guarantee data"
+msgstr "Използвай запазените данни за гаранция на ЕС на този продукт"
+
+#: blocks/garan/edit.js:86
+msgid "Duration, brand, and model are pulled from this product's saved EU Guarantee data (Product data → EU Guarantee tab) when this block renders on that product. Only shows if the product qualifies. No preview here — check the front end after publishing, or turn this off to set your own values with a live preview."
+msgstr "Продължителността, марката и моделът се извличат от запазените данни за гаранция на ЕС на този продукт (Данни за продукта → раздел Гаранция на ЕС), когато този блок се визуализира при този продукт. Показва се само ако продуктът отговаря на условията. Тук няма преглед — проверете външния интерфейс след публикуване или изключете това, за да зададете собствени стойности с преглед на живо."
+
+#: blocks/garan/edit.js:104
+msgid "Guarantee duration (years)"
+msgstr "Продължителност на гаранцията (години)"
+
+#: blocks/garan/edit.js:113
+msgid "Brand/Trademark"
+msgstr "Марка/търговска марка"

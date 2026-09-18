@@ -1,0 +1,589 @@
+# Hungarian translation of EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce.
+# Copyright (C) 2026 GARAN Labs
+# This file is distributed under the same license as the EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce package.
+msgid ""
+msgstr ""
+"Project-Id-Version: EU Legal-Guarantee Notice & GARAN Durability Label for "
+"WooCommerce 1.9.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-17 11:18+0530\n"
+"PO-Revision-Date: 2026-09-17 12:00+0000\n"
+"Last-Translator: GARAN Labs <support@garanlabs.eu>\n"
+"Language-Team: Magyar <LL@li.org>\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: manual\n"
+
+#: garanlabs-eu-guarantee-notice-durability-labels.php:50
+msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce requires WooCommerce."
+msgstr "Az EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce működéséhez szükséges a WooCommerce."
+
+#: includes/class-eggl-deactivation-feedback.php:25
+msgid "Quick Feedback — 30 Seconds!"
+msgstr "Gyors visszajelzés — 30 másodperc!"
+
+#: includes/class-eggl-deactivation-feedback.php:27
+msgid "Close"
+msgstr "Bezárás"
+
+#: includes/class-eggl-deactivation-feedback.php:33
+msgid "Please let us know why you're deactivating — your feedback helps us improve the plugin."
+msgstr "Kérjük, mondja el, miért kapcsolja ki a bővítményt — visszajelzése segít nekünk a fejlesztésben."
+
+#: includes/class-eggl-deactivation-feedback.php:36
+msgid "Please tell us why you are deactivating the plugin…"
+msgstr "Kérjük, mondja el, miért kapcsolja ki a bővítményt…"
+
+#: includes/class-eggl-deactivation-feedback.php:43
+msgid "Skip & Deactivate"
+msgstr "Kihagyás és kikapcsolás"
+
+#: includes/class-eggl-deactivation-feedback.php:46
+msgid "Submit & Deactivate"
+msgstr "Küldés és kikapcsolás"
+
+#: includes/class-eggl-deactivation-feedback.php:95
+msgid "Sending…"
+msgstr "Küldés…"
+
+#: admin/class-eggl-settings.php:21 admin/class-eggl-settings.php:22
+msgid "EU Guarantee & GARAN"
+msgstr "EU szavatosság és GARAN"
+
+#: admin/class-eggl-settings.php:33
+msgid "Settings"
+msgstr "Beállítások"
+
+#: admin/class-eggl-settings.php:128
+msgid "General"
+msgstr "Általános"
+
+#: admin/class-eggl-settings.php:130
+msgid "Display language"
+msgstr "Megjelenítési nyelv"
+
+#: admin/class-eggl-settings.php:133
+msgid "Legal Guarantee Notice (Annex I)"
+msgstr "Jogi szavatossági tájékoztató (I. melléklet)"
+
+#: admin/class-eggl-settings.php:135 admin/class-eggl-settings.php:160
+msgid "Enable"
+msgstr "Engedélyezés"
+
+#: admin/class-eggl-settings.php:137 admin/class-eggl-settings.php:162
+msgid "Display mode"
+msgstr "Megjelenítési mód"
+
+#: admin/class-eggl-settings.php:139
+msgid "Row style"
+msgstr "Sor stílusa"
+
+#: admin/class-eggl-settings.php:141
+msgid "Custom trigger text"
+msgstr "Egyéni indító szöveg"
+
+#: admin/class-eggl-settings.php:143
+msgid "Custom trigger size"
+msgstr "Egyéni indító mérete"
+
+#: admin/class-eggl-settings.php:145 admin/class-eggl-settings.php:164
+msgid "Product page position"
+msgstr "Pozíció a termékoldalon"
+
+#: admin/class-eggl-settings.php:147
+msgid "Header notice"
+msgstr "Fejléc-értesítés"
+
+#: admin/class-eggl-settings.php:149 admin/class-eggl-settings.php:168
+msgid "Checkout page"
+msgstr "Pénztár oldal"
+
+#: admin/class-eggl-settings.php:151 admin/class-eggl-settings.php:172
+msgid "Order confirmation email"
+msgstr "Rendelés-visszaigazoló e-mail"
+
+#: admin/class-eggl-settings.php:153 admin/class-eggl-settings.php:174
+msgid "Email content"
+msgstr "E-mail tartalma"
+
+#: admin/class-eggl-settings.php:155 admin/class-eggl-settings.php:176
+msgid "Manual placement"
+msgstr "Kézi elhelyezés"
+
+#: admin/class-eggl-settings.php:158
+msgid "GARAN Durability Label (Annex II)"
+msgstr "GARAN tartóssági címke (II. melléklet)"
+
+#: admin/class-eggl-settings.php:166
+msgid "Badge width"
+msgstr "Jelvény szélessége"
+
+#: admin/class-eggl-settings.php:170
+msgid "Checkout badge size"
+msgstr "Jelvény mérete a pénztárnál"
+
+#: admin/class-eggl-settings.php:179 admin/views/eggl-settings-page.php:17
+msgid "Advanced"
+msgstr "Speciális"
+
+#: admin/class-eggl-settings.php:181
+msgid "Plugin credit"
+msgstr "Bővítmény elismerés"
+
+#: admin/class-eggl-settings.php:183
+msgid "On plugin deletion"
+msgstr "A bővítmény törlésekor"
+
+#: admin/class-eggl-settings.php:188
+msgid "Settings that apply site-wide, to both the legal-guarantee notice and the GARAN label."
+msgstr "Az egész webhelyre érvényes beállítások, mind a jogi szavatossági tájékoztatóra, mind a GARAN címkére vonatkozóan."
+
+#: admin/class-eggl-settings.php:192
+msgid "Everything related to the harmonised EU legal-guarantee notice: where and how it appears."
+msgstr "Minden, ami a harmonizált EU jogi szavatossági tájékoztatóval kapcsolatos: hol és hogyan jelenik meg."
+
+#: admin/class-eggl-settings.php:196
+msgid "Everything related to the GARAN commercial durability label: where and how it appears. Set the manufacturer guarantee per product under Product data → EU Guarantee."
+msgstr "Minden, ami a GARAN kereskedelmi tartóssági címkével kapcsolatos: hol és hogyan jelenik meg. A gyártói jótállást termékenként a Termékadatok → EU szavatosság alatt állíthatja be."
+
+#: admin/class-eggl-settings.php:197
+msgid "Edit a WooCommerce product and open the \"EU Guarantee\" tab in the product data box. Fill Guarantee duration, brand and model there and the label appears on that product."
+msgstr "Szerkesszen egy WooCommerce terméket, és nyissa meg az \"EU szavatosság\" fület a termékadat-dobozban. Töltse ki ott a szavatosság időtartamát, a márkát és a modellt, és a címke megjelenik azon a terméken."
+
+#: admin/class-eggl-settings.php:201
+msgid "Housekeeping: plugin credit and what happens to your settings on removal."
+msgstr "Karbantartás: a bővítmény elismerése, és hogy mi történik a beállításaival eltávolításkor."
+
+#: admin/class-eggl-settings.php:273
+msgid "Language of the official legal-guarantee notice (Annex I)."
+msgstr "A hivatalos jogi szavatossági tájékoztató nyelve (I. melléklet)."
+
+#: admin/class-eggl-settings.php:279
+msgid "Before the product summary (above the title)"
+msgstr "A termékösszefoglaló előtt (a cím felett)"
+
+#: admin/class-eggl-settings.php:280
+msgid "Under the product image (inside the gallery)"
+msgstr "A termékkép alatt (a galérián belül)"
+
+#: admin/class-eggl-settings.php:281
+msgid "After the product title"
+msgstr "A termék címe után"
+
+#: admin/class-eggl-settings.php:282
+msgid "After the price"
+msgstr "Az ár után"
+
+#: admin/class-eggl-settings.php:283
+msgid "After the short description (default)"
+msgstr "A rövid leírás után (alapértelmezett)"
+
+#: admin/class-eggl-settings.php:284
+msgid "After Add to cart"
+msgstr "A Kosárba tevés után"
+
+#: admin/class-eggl-settings.php:285
+msgid "After the product summary (near the tabs)"
+msgstr "A termékösszefoglaló után (a fülek közelében)"
+
+#: admin/class-eggl-settings.php:299
+msgid "Popup — compact summary that opens the full graphic in a dialog"
+msgstr "Felugró ablak — kompakt összefoglaló, amely párbeszédpanelen nyitja meg a teljes grafikát"
+
+#: admin/class-eggl-settings.php:300
+msgid "Full — display the full graphic directly on the page"
+msgstr "Teljes — a teljes grafikát közvetlenül az oldalon jeleníti meg"
+
+#: admin/class-eggl-settings.php:301
+msgid "Nested — compact trigger that expands the full graphic in place when clicked"
+msgstr "Beágyazott — kompakt indító, amely kattintásra a helyén bontja ki a teljes grafikát"
+
+#: admin/class-eggl-settings.php:311
+msgid "How the legal-guarantee notice displays on the product page."
+msgstr "Hogyan jelenik meg a jogi szavatossági tájékoztató a termékoldalon."
+
+#: admin/class-eggl-settings.php:320
+msgid "How the GARAN durability label displays on the product page."
+msgstr "Hogyan jelenik meg a GARAN tartóssági címke a termékoldalon."
+
+#: admin/class-eggl-settings.php:326
+msgid "Minimal — light neutral row with a chevron (default)"
+msgstr "Minimál — világos, semleges sor egy nyíllal (alapértelmezett)"
+
+#: admin/class-eggl-settings.php:327
+msgid "Classic — teal-accented row with a \"View\" button"
+msgstr "Klasszikus — türkiz akcentusú sor egy \"Megtekintés\" gombbal"
+
+#: admin/class-eggl-settings.php:328
+msgid "Custom — your own text, click to open the notice"
+msgstr "Egyéni — saját szöveg, kattintásra megnyílik a tájékoztató"
+
+#: admin/class-eggl-settings.php:330
+msgid "Visual style of the compact notice trigger shown in \"popup\" and \"nested\" display mode, and on the checkout page."
+msgstr "A kompakt tájékoztató-indító vizuális stílusa, amely \"felugró\" és \"beágyazott\" megjelenítési módban, valamint a pénztár oldalon jelenik meg."
+
+#: admin/class-eggl-settings.php:335
+msgid "e.g. Click here to see your legal guarantee rights"
+msgstr "pl. Kattintson ide a jogi szavatossági jogaiért"
+
+#: admin/class-eggl-settings.php:336
+msgid "Shown on the front end as a plain clickable text — click opens the same legal-guarantee notice. Only used when Row style is set to \"Custom\"; falls back to the notice title if left empty."
+msgstr "A frontenden egyszerű, kattintható szövegként jelenik meg — kattintásra ugyanaz a jogi szavatossági tájékoztató nyílik meg. Csak akkor használatos, ha a Sor stílusa \"Egyéni\"-re van állítva; üresen hagyva a tájékoztató címére esik vissza."
+
+#: admin/class-eggl-settings.php:342
+msgid "Font size (px)"
+msgstr "Betűméret (px)"
+
+#: admin/class-eggl-settings.php:344
+msgid "Text size of the custom trigger; the shield icon and chevron scale with it automatically."
+msgstr "Az egyéni indító szövegének mérete; a pajzs ikon és a nyíl automatikusan igazodik hozzá."
+
+#: admin/class-eggl-settings.php:348 admin/class-eggl-settings.php:403
+msgid "Shortcode:"
+msgstr "Rövidkód:"
+
+#: admin/class-eggl-settings.php:349
+msgid "Or add the \"EU Guarantee Notice\" block in the editor."
+msgstr "Vagy adja hozzá az \"EU szavatossági tájékoztató\" blokkot a szerkesztőben."
+
+#: admin/class-eggl-settings.php:350
+msgid "Always available — uses the same display mode and row style settings above. Also requires \"Enable\" above to be on."
+msgstr "Mindig elérhető — a fenti megjelenítési mód és sorstílus beállításait használja. Ehhez a fenti \"Engedélyezés\" kapcsolónak is bekapcsolva kell lennie."
+
+#: admin/class-eggl-settings.php:355
+msgid "Where the legal-guarantee notice appears on the product page."
+msgstr "Hol jelenik meg a jogi szavatossági tájékoztató a termékoldalon."
+
+#: admin/class-eggl-settings.php:360
+msgid "Where the GARAN durability label appears on the product page."
+msgstr "Hol jelenik meg a GARAN tartóssági címke a termékoldalon."
+
+#: admin/class-eggl-settings.php:366 admin/class-eggl-settings.php:381
+msgid "Width (px)"
+msgstr "Szélesség (px)"
+
+#: admin/class-eggl-settings.php:368
+msgid "Sets the size of the compact GARAN badge shown in \"popup\" and \"nested\" display mode. Height adjusts automatically to keep the graphic in proportion. Does not affect \"full\" display mode, which always shows the complete graphic at its standard size."
+msgstr "Beállítja a \"felugró\" és \"beágyazott\" megjelenítési módban látható kompakt GARAN jelvény méretét. A magasság automatikusan igazodik, hogy a grafika arányos maradjon. Nincs hatással a \"teljes\" megjelenítési módra, amely mindig a teljes grafikát jeleníti meg a szabványos méretében."
+
+#: admin/class-eggl-settings.php:373
+msgid "Show the label at checkout for products in the basket that have one"
+msgstr "Címke megjelenítése a pénztárnál a kosárban lévő, azzal rendelkező termékekhez"
+
+#: admin/class-eggl-settings.php:374
+msgid "Article 8(2) of the Consumer Rights Directive names the durability label among the information that must be shown directly before the consumer places the order."
+msgstr "A fogyasztói jogokról szóló irányelv 8. cikkének (2) bekezdése a tartóssági címkét azon információk közé sorolja, amelyeket közvetlenül a fogyasztó rendelésének leadása előtt meg kell jeleníteni."
+
+#: admin/class-eggl-settings.php:375
+msgid "Works on the classic checkout and the block checkout. Also shows on the classic Cart page, under each qualifying item's thumbnail image."
+msgstr "Működik a klasszikus és a blokk alapú pénztárral is. Megjelenik a klasszikus Kosár oldalon is, minden jogosult tétel bélyegképe alatt."
+
+#: admin/class-eggl-settings.php:383
+msgid "Sets the size of the compact GARAN badge shown at checkout and on the Cart page. Kept separate from the main \"Badge width\" above, since checkout/cart item rows are usually much narrower."
+msgstr "Beállítja a pénztárnál és a Kosár oldalon megjelenő kompakt GARAN jelvény méretét. Külön kezelve a fenti fő \"Jelvény szélessége\" beállítástól, mivel a pénztári/kosár tételsorok általában sokkal keskenyebbek."
+
+#: admin/class-eggl-settings.php:388
+msgid "Add the GARAN durability label to WooCommerce order confirmation emails"
+msgstr "GARAN tartóssági címke hozzáadása a WooCommerce rendelés-visszaigazoló e-mailekhez"
+
+#: admin/class-eggl-settings.php:389
+msgid "Shown to the customer only (never in the admin's copy), once per qualifying product in the order, on the processing, on-hold, and completed order emails, and on the customer invoice email."
+msgstr "Csak a vásárlónak jelenik meg (soha nem az admin másolatában), a rendelésben szereplő minden jogosult termékenként egyszer, a feldolgozás alatt, függőben lévő és teljesített rendelési e-mailekben, valamint a vásárlói számla e-mailben."
+
+#: admin/class-eggl-settings.php:395
+msgid "Short text line per product with a link that opens the label graphic"
+msgstr "Rövid szövegsor termékenként, egy linkkel, amely megnyitja a címke grafikáját"
+
+#: admin/class-eggl-settings.php:396
+msgid "Full label graphic (embedded per product)"
+msgstr "Teljes címkegrafika (termékenként beágyazva)"
+
+#: admin/class-eggl-settings.php:397
+msgid "Short text line per product, with the label graphic sent as a file attachment"
+msgstr "Rövid szövegsor termékenként, a címke grafikájával fájlmellékletként elküldve"
+
+#: admin/class-eggl-settings.php:399
+msgid "\"Short text line\" keeps the email compact: product name and guarantee duration, with a link that opens that product's actual GARAN badge (brand/model/years) as a standalone image. \"Full label graphic\" renders that same badge as a real image directly in the email for every qualifying product — this adds real height with multiple products. \"Attachment\" keeps the same short text line but attaches each qualifying product's label graphic as a PNG file to the email instead of embedding or linking it. Rendered with the bundled font and template graphic (no server configuration needed); if that ever isn't possible it automatically falls back to the same short text line instead of showing nothing."
+msgstr "\"A rövid szövegsor\" kompaktan tartja az e-mailt: terméknév és szavatossági időtartam, egy linkkel, amely a termék tényleges GARAN jelvényét (márka/modell/évek) önálló képként nyitja meg. \"A teljes címkegrafika\" ugyanazt a jelvényt valódi képként jeleníti meg közvetlenül az e-mailben minden jogosult termékhez — ez több terméknél jelentősen megnöveli az e-mail magasságát. \"A melléklet\" megtartja ugyanazt a rövid szövegsort, de minden jogosult termék címkegrafikáját PNG fájlként csatolja az e-mailhez beágyazás vagy hivatkozás helyett. A mellékelt betűtípussal és sablon-grafikával készül (nincs szükség szerverbeállításra); ha ez valaha nem lehetséges, automatikusan visszaáll ugyanarra a rövid szövegsorra ahelyett, hogy semmit sem mutatna."
+
+#: admin/class-eggl-settings.php:404
+msgid "Placed on a single product page with no attributes, it pulls the duration/brand/model straight from that product's saved EU Guarantee data (Product data → EU Guarantee) and only shows if that product actually qualifies."
+msgstr "Ha attribútumok nélküli egyedi termékoldalon van elhelyezve, az időtartamot/márkát/modellt közvetlenül a termék mentett EU szavatossági adataiból veszi (Termékadatok → EU szavatosság), és csak akkor jelenik meg, ha a termék valóban jogosult."
+
+#: admin/class-eggl-settings.php:405
+msgid "Or add the \"GARAN label\" block, which defaults to the same \"use saved product data\" behaviour, or fills in the same three fields with a live preview when turned off."
+msgstr "Vagy adja hozzá a \"GARAN címke\" blokkot, amely alapértelmezés szerint ugyanazt a \"mentett termékadatok használata\" viselkedést követi, vagy kikapcsolva ugyanazt a három mezőt tölti ki élő előnézettel."
+
+#: admin/class-eggl-settings.php:406
+msgid "Give it years/brand/model explicitly — e.g. [eu_garan years=\"5\" brand=\"Acme\" model=\"AC-1200\"] — to override the saved product data and render unconditionally wherever placed, skipping the eligibility check. Uses the same display mode setting above either way. Also requires \"Enable\" above to be on."
+msgstr "Adja meg kifejezetten az éveket/márkát/modellt — pl. [eu_garan years=\"5\" brand=\"Acme\" model=\"AC-1200\"] — hogy felülírja a mentett termékadatokat, és feltétel nélkül megjelenítse bárhová is kerül, kihagyva a jogosultsági ellenőrzést. Mindkét esetben a fenti megjelenítési mód beállítást használja. Ehhez a fenti \"Engedélyezés\" kapcsolónak is bekapcsolva kell lennie."
+
+#: admin/class-eggl-settings.php:411
+msgid "Show the EU legal-guarantee notice on product pages"
+msgstr "Az EU jogi szavatossági tájékoztató megjelenítése a termékoldalakon"
+
+#: admin/class-eggl-settings.php:412
+msgid "Site-wide switch. Turn off to hide the notice everywhere, regardless of per-product settings."
+msgstr "Webhely szintű kapcsoló. Kapcsolja ki, hogy mindenhol elrejtse a tájékoztatót, a termékenkénti beállításoktól függetlenül."
+
+#: admin/class-eggl-settings.php:417
+msgid "Show the GARAN durability label for qualifying products"
+msgstr "A GARAN tartóssági címke megjelenítése a jogosult termékeknél"
+
+#: admin/class-eggl-settings.php:418
+msgid "Site-wide switch. Turn off to hide the GARAN label everywhere, even for products set up to show it. Set the manufacturer guarantee per product under Product data → EU Guarantee."
+msgstr "Webhely szintű kapcsoló. Kapcsolja ki, hogy mindenhol elrejtse a GARAN címkét, még azoknál a termékeknél is, amelyek meg vannak jelölve annak megjelenítésére. A gyártói jótállást termékenként a Termékadatok → EU szavatosság alatt állíthatja be."
+
+#: admin/class-eggl-settings.php:423
+msgid "Show a \"Your legal guarantee rights\" sentence in the site header, on every page"
+msgstr "\"Az Ön jogi szavatossági jogai\" mondat megjelenítése a webhely fejlécében, minden oldalon"
+
+#: admin/class-eggl-settings.php:424
+msgid "Automatically added as a menu item next to Home / Cart / Checkout — in the desktop, tablet, and mobile navigation alike. The harmonised legal-guarantee notice appears in a small preview on mouse roll-over, and in full on click or tap. Falls back to a standalone banner if no navigation menu can be resolved."
+msgstr "Automatikusan hozzáadva menüelemként a Kezdőlap / Kosár / Pénztár mellé — asztali, táblagépes és mobil navigációban egyaránt. A harmonizált jogi szavatossági tájékoztató kis előnézetben jelenik meg egérrel való rámutatáskor, és teljes egészében kattintásra vagy érintésre. Ha nem található navigációs menü, önálló bannerre esik vissza."
+
+#: admin/class-eggl-settings.php:429
+msgid "Show the legal-guarantee notice on the Checkout page, under the \"Checkout\" heading"
+msgstr "A jogi szavatossági tájékoztató megjelenítése a Pénztár oldalon, a \"Pénztár\" cím alatt"
+
+#: admin/class-eggl-settings.php:430
+msgid "Works with both the classic checkout shortcode and the block-based Checkout page."
+msgstr "Működik mind a klasszikus pénztár rövidkóddal, mind a blokk alapú Pénztár oldallal."
+
+#: admin/class-eggl-settings.php:435
+msgid "Add the notice to WooCommerce order confirmation emails"
+msgstr "A tájékoztató hozzáadása a WooCommerce rendelés-visszaigazoló e-mailekhez"
+
+#: admin/class-eggl-settings.php:436
+msgid "Shown to the customer only (never in the admin's copy) on the processing, on-hold, and completed order emails, and on the customer invoice email."
+msgstr "Csak a vásárlónak jelenik meg (soha nem az admin másolatában) a feldolgozás alatt, függőben lévő és teljesített rendelési e-mailekben, valamint a vásárlói számla e-mailben."
+
+#: admin/class-eggl-settings.php:442
+msgid "Full notice graphic (embedded image)"
+msgstr "Teljes tájékoztató-grafika (beágyazott kép)"
+
+#: admin/class-eggl-settings.php:443
+msgid "Short text line with a link that opens the notice graphic"
+msgstr "Rövid szövegsor egy linkkel, amely megnyitja a tájékoztató grafikáját"
+
+#: admin/class-eggl-settings.php:444
+msgid "Short text line, with the notice graphic sent as a file attachment"
+msgstr "Rövid szövegsor, a tájékoztató grafikájával fájlmellékletként elküldve"
+
+#: admin/class-eggl-settings.php:446
+msgid "\"Full notice graphic\" is embedded directly in the email so it still shows if the recipient's mail client blocks remote images by default. \"Short text line\" keeps the email compact — the link opens the same official notice graphic in a new tab instead. \"Attachment\" keeps that same short text line but attaches the official notice graphic to the email as a file instead of linking or embedding it."
+msgstr "\"A teljes tájékoztató-grafika\" közvetlenül be van ágyazva az e-mailbe, így akkor is megjelenik, ha a címzett levelezőprogramja alapértelmezés szerint blokkolja a távoli képeket. \"A rövid szövegsor\" kompaktan tartja az e-mailt — a link helyette ugyanazt a hivatalos tájékoztató-grafikát nyitja meg új lapon. \"A melléklet\" megtartja ugyanazt a rövid szövegsort, de a hivatalos tájékoztató-grafikát fájlként csatolja az e-mailhez hivatkozás vagy beágyazás helyett."
+
+#: admin/class-eggl-settings.php:451
+msgid "Show a small \"Powered by GARAN Labs\" credit under the notice"
+msgstr "Kis \"Powered by GARAN Labs\" elismerés megjelenítése a tájékoztató alatt"
+
+#: admin/class-eggl-settings.php:452
+msgid "Off by default. Turn on only if you want to display the credit on your site."
+msgstr "Alapértelmezés szerint kikapcsolva. Csak akkor kapcsolja be, ha meg szeretné jeleníteni az elismerést a webhelyén."
+
+#: admin/class-eggl-settings.php:457
+msgid "Also delete all settings when the plugin is deleted"
+msgstr "Az összes beállítás törlése is a bővítmény törlésekor"
+
+#: admin/class-eggl-settings.php:458
+msgid "Off by default — settings survive a delete/reinstall. Tick only for a clean removal."
+msgstr "Alapértelmezés szerint kikapcsolva — a beállítások túlélik a törlést/újratelepítést. Csak a teljes eltávolításhoz jelölje be."
+
+#: admin/class-eggl-vendor-uploads.php:20
+#: admin/class-eggl-vendor-uploads.php:21
+#: admin/views/eggl-vendor-uploads-page.php:11
+msgid "Vendor GARAN Labels"
+msgstr "Beszállítói GARAN címkék"
+
+#: admin/class-eggl-vendor-uploads.php:43
+msgid "Select or upload the vendor GARAN label image"
+msgstr "Válassza ki vagy töltse fel a beszállítói GARAN címke képét"
+
+#: admin/class-eggl-vendor-uploads.php:44
+msgid "Use this image"
+msgstr "Ezt a képet használja"
+
+#: admin/class-eggl-product-fields.php:16
+msgid "EU Guarantee"
+msgstr "EU szavatosság"
+
+#: admin/class-eggl-product-fields.php:61
+msgid "EU guarantee applies"
+msgstr "EU szavatosság érvényes"
+
+#: admin/class-eggl-product-fields.php:62
+msgid "On for physical goods (B2C). Turn off for out-of-scope items (e.g. food)."
+msgstr "Bekapcsolva fizikai termékekhez (B2C). Kapcsolja ki a hatályon kívüli tételekhez (pl. élelmiszer)."
+
+#: admin/class-eggl-product-fields.php:73
+msgid "Show GARAN label for this product"
+msgstr "GARAN címke megjelenítése ehhez a termékhez"
+
+#: admin/class-eggl-product-fields.php:77
+msgid "Guarantee duration (whole years)"
+msgstr "Szavatossági időtartam (egész évek)"
+
+#: admin/class-eggl-product-fields.php:80
+msgid "Only durations of more than 2 years qualify — enter 3 or more."
+msgstr "Csak a 2 évnél hosszabb időtartamok jogosultak — adjon meg 3-at vagy többet."
+
+#: admin/class-eggl-product-fields.php:84
+msgid "Brand/Trademark (producer)"
+msgstr "Márka/védjegy (gyártó)"
+
+#: admin/class-eggl-product-fields.php:93
+msgid "Model identifier"
+msgstr "Modellazonosító"
+
+#: admin/class-eggl-product-fields.php:103
+msgid "I confirm that the producer offers this durability guarantee free of charge, that it covers the entire good, and that this information is available to me."
+msgstr "Megerősítem, hogy a gyártó ezt a tartóssági jótállást ingyenesen kínálja, hogy az a teljes termékre kiterjed, és hogy ez az információ rendelkezésemre áll."
+
+#: admin/class-eggl-product-fields.php:106
+msgid "Saved with this product’s Update/Publish button."
+msgstr "A termék Frissítés/Közzététel gombjával mentve."
+
+#: admin/class-eggl-product-fields.php:110
+msgid "Preview"
+msgstr "Előnézet"
+
+#: admin/class-eggl-product-fields.php:118 public/class-eggl-frontend.php:1301
+msgid "GARAN durability label preview"
+msgstr "GARAN tartóssági címke előnézete"
+
+#: admin/class-eggl-product-fields.php:122
+msgid "This is exactly how the label will render in your storefront."
+msgstr "Pontosan így fog megjelenni a címke az Ön áruházában."
+
+#: admin/class-eggl-product-fields.php:123
+msgid "This label will not show on the frontend while \"Show GARAN label\" is off."
+msgstr "Ez a címke nem jelenik meg a frontenden, amíg a \"GARAN címke megjelenítése\" ki van kapcsolva."
+
+#: admin/views/eggl-settings-page.php:9
+msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
+msgstr "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
+
+#: admin/views/eggl-settings-page.php:10
+msgid "Display the harmonised EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label on your product pages, in 24 languages. This plugin is a display helper and does not provide legal advice or guarantee compliance."
+msgstr "Jelenítse meg a harmonizált EU jogi szavatossági tájékoztatót (2025/1960 (EU) rendelet) és a GARAN tartóssági címkét a termékoldalain, 24 nyelven. Ez a bővítmény egy megjelenítési segédeszköz, és nem nyújt jogi tanácsot, illetve nem garantálja a megfelelést."
+
+#: admin/views/eggl-settings-page.php:16
+msgid "Display"
+msgstr "Megjelenítés"
+
+#: admin/views/eggl-settings-page.php:69
+msgid "Save changes"
+msgstr "Módosítások mentése"
+
+#: admin/views/eggl-vendor-uploads-page.php:12
+msgid "If a manufacturer or vendor already supplies you with a ready-made GARAN durability label image for a product, upload it here — it then replaces this plugin's own generated label everywhere it would normally show for that product (product page, checkout, cart, and order-confirmation emails). Leave products without one alone; they keep using the label generated from their Brand/Model/Duration fields."
+msgstr "Ha egy gyártó vagy beszállító már készen kapott GARAN tartóssági címke képet biztosít Önnek egy termékhez, töltse fel itt — ez ezután lecseréli a bővítmény által generált címkét mindenhol, ahol az adott terméknél normál esetben megjelenne (termékoldal, pénztár, kosár és rendelés-visszaigazoló e-mailek). A kép nélküli termékeket hagyja érintetlenül; azok továbbra is a Márka/Modell/Időtartam mezőkből generált címkét használják."
+
+#: admin/views/eggl-vendor-uploads-page.php:16
+msgid "Vendor GARAN label image saved."
+msgstr "Beszállítói GARAN címke képe elmentve."
+
+#: admin/views/eggl-vendor-uploads-page.php:18
+msgid "Vendor GARAN label image removed — this product now uses the generated label again."
+msgstr "Beszállítói GARAN címke képe eltávolítva — ez a termék most ismét a generált címkét használja."
+
+#: admin/views/eggl-vendor-uploads-page.php:20
+msgid "Could not save — choose both a product and an image."
+msgstr "Nem sikerült menteni — válasszon ki egy terméket és egy képet is."
+
+#: admin/views/eggl-vendor-uploads-page.php:24
+msgid "If a product has both a vendor image here and its own Brand/Model/Duration filled in under Product data → EU Guarantee, the vendor image wins: it always shows in place of the generated label graphic, wherever the label would normally appear. The compact preview badge (before a shopper clicks to expand it) still shows the duration you entered there, if any — only the full label graphic is replaced."
+msgstr "Ha egy terméknek itt is van beszállítói képe, és a saját Márka/Modell/Időtartam mezői is ki vannak töltve a Termékadatok → EU szavatosság alatt, a beszállítói kép élvez elsőbbséget: mindig a generált címkegrafika helyett jelenik meg, bárhol is jelenne meg normál esetben a címke. A kompakt előnézeti jelvény (mielőtt a vásárló rákattint a kibontásához) továbbra is az ott megadott időtartamot mutatja, ha van ilyen — csak a teljes címkegrafika kerül lecserélésre."
+
+#: admin/views/eggl-vendor-uploads-page.php:29
+msgid "Upload a vendor label for a product"
+msgstr "Beszállítói címke feltöltése egy termékhez"
+
+#: admin/views/eggl-vendor-uploads-page.php:37
+#: admin/views/eggl-vendor-uploads-page.php:83
+msgid "Product"
+msgstr "Termék"
+
+#: admin/views/eggl-vendor-uploads-page.php:40
+msgid "Search for a product…"
+msgstr "Termék keresése…"
+
+#: admin/views/eggl-vendor-uploads-page.php:46
+msgid "Label image"
+msgstr "Címke képe"
+
+#: admin/views/eggl-vendor-uploads-page.php:50
+msgid "Select or upload image"
+msgstr "Kép kiválasztása vagy feltöltése"
+
+#: admin/views/eggl-vendor-uploads-page.php:51
+#: admin/views/eggl-vendor-uploads-page.php:105
+msgid "Remove"
+msgstr "Eltávolítás"
+
+#: admin/views/eggl-vendor-uploads-page.php:52
+msgid "Any image file from your Media Library. It will be shown as-is — full size in \"Full\" display mode, and inside the popup/nested panel in the other modes — in place of the generated label."
+msgstr "Bármely képfájl a Médiatárból. Úgy jelenik meg, ahogy van — teljes méretben \"Teljes\" megjelenítési módban, és a felugró/beágyazott panelen belül a többi módban — a generált címke helyett."
+
+#: admin/views/eggl-vendor-uploads-page.php:57
+msgid "Duration (years)"
+msgstr "Időtartam (évek)"
+
+#: admin/views/eggl-vendor-uploads-page.php:62
+msgid "Optional — only used for the compact preview badge shown before a shopper clicks to see the full image (e.g. \"5 | GARAN\"). Doesn't require also filling in this product's own Duration/confirmation fields under Product data → EU Guarantee. Leave blank to leave that number off the badge."
+msgstr "Nem kötelező — csak a kompakt előnézeti jelvényhez használatos, amely azelőtt jelenik meg, hogy a vásárló a teljes kép megtekintéséhez kattintana (pl. \"5 | GARAN\"). Nem szükséges hozzá a termék saját Időtartam/megerősítés mezőit is kitölteni a Termékadatok → EU szavatosság alatt. Hagyja üresen, hogy ez a szám ne jelenjen meg a jelvényen."
+
+#: admin/views/eggl-vendor-uploads-page.php:66
+msgid "Save vendor label for this product"
+msgstr "Beszállítói címke mentése ehhez a termékhez"
+
+#: admin/views/eggl-vendor-uploads-page.php:73
+msgid "Products currently using a vendor label"
+msgstr "Jelenleg beszállítói címkét használó termékek"
+
+#: admin/views/eggl-vendor-uploads-page.php:77
+msgid "None yet."
+msgstr "Még egy sincs."
+
+#: admin/views/eggl-vendor-uploads-page.php:82
+msgid "Image"
+msgstr "Kép"
+
+#: admin/views/eggl-vendor-uploads-page.php:84
+msgid "Badge duration"
+msgstr "Jelvény időtartama"
+
+#: admin/views/eggl-vendor-uploads-page.php:104
+msgid "Remove this vendor label? The product will go back to the generated label."
+msgstr "Eltávolítja ezt a beszállítói címkét? A termék visszaáll a generált címkére."
+
+#: admin/views/eggl-vendor-uploads-page.php:121
+msgid "&laquo; Previous"
+msgstr "&laquo; Előző"
+
+#: admin/views/eggl-vendor-uploads-page.php:122
+msgid "Next &raquo;"
+msgstr "Következő &raquo;"
+
+#: blocks/notice/edit.js:20
+msgid "EU Guarantee Notice (rendered on the front end)"
+msgstr "EU szavatossági tájékoztató (a frontenden jelenik meg)"
+
+#: blocks/garan/edit.js:70
+msgid "Use this product's saved EU Guarantee data"
+msgstr "A termék mentett EU szavatossági adatainak használata"
+
+#: blocks/garan/edit.js:86
+msgid "Duration, brand, and model are pulled from this product's saved EU Guarantee data (Product data → EU Guarantee tab) when this block renders on that product. Only shows if the product qualifies. No preview here — check the front end after publishing, or turn this off to set your own values with a live preview."
+msgstr "Az időtartam, a márka és a modell a termék mentett EU szavatossági adataiból származik (Termékadatok → EU szavatosság fül), amikor ez a blokk megjelenik azon a terméken. Csak akkor jelenik meg, ha a termék jogosult. Itt nincs előnézet — közzététel után ellenőrizze a frontendet, vagy kapcsolja ki ezt, hogy saját értékeket állítson be élő előnézettel."
+
+#: blocks/garan/edit.js:104
+msgid "Guarantee duration (years)"
+msgstr "Szavatossági időtartam (évek)"
+
+#: blocks/garan/edit.js:113
+msgid "Brand/Trademark"
+msgstr "Márka/védjegy"

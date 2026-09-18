@@ -26,16 +26,21 @@ class EGGL_I18N {
         return self::$languages;
     }
 
+    /**
+     * "auto" (the default) re-detects the site's current language on every
+     * call, so the notice keeps following the site language if it's changed
+     * later — it's never frozen at whatever was seeded on activation.
+     */
     public static function store_lang() {
-        return strtolower(substr((string) get_option('eggl_locale', self::detect_site_lang()), 0, 2));
+        $value = (string) get_option('eggl_locale', 'auto');
+        if ($value === 'auto') $value = self::detect_site_lang();
+        return strtolower(substr($value, 0, 2));
     }
 
     /**
-     * Best-guess initial "Display language" for a fresh install: the WordPress
+     * Best-guess "Display language" for the "Automatic" option: the WordPress
      * site's own configured language (get_locale()) if it's one of the 24
-     * languages this plugin supports, else English. Used to seed eggl_locale on
-     * activation and as the fallback if that option is ever missing — never
-     * overrides a value the merchant has already explicitly chosen.
+     * languages this plugin supports, else English.
      *
      * Returns one of languages()'s own keys — "en" (bare) or a hyphenated
      * "xx-XX" like "it-IT" — since that's the actual format eggl_locale is

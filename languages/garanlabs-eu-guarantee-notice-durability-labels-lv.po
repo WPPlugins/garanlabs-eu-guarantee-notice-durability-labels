@@ -1,0 +1,585 @@
+# Translation of garanlabs-eu-guarantee-notice-durability-labels in Latviesu
+msgid ""
+msgstr ""
+"Project-Id-Version: EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce 1.9.1\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-09-17 11:37+0000\n"
+"Last-Translator: GARAN Labs <support@garanlabs.eu>\n"
+"Language-Team: Latviesu <LL@li.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: manual\n"
+
+#: garanlabs-eu-guarantee-notice-durability-labels.php:50
+msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce requires WooCommerce."
+msgstr "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce nepieciešams WooCommerce spraudnis."
+
+#: includes/class-eggl-deactivation-feedback.php:25
+msgid "Quick Feedback — 30 Seconds!"
+msgstr "Ātra atsauksme — 30 sekundes!"
+
+#: includes/class-eggl-deactivation-feedback.php:27
+msgid "Close"
+msgstr "Aizvērt"
+
+#: includes/class-eggl-deactivation-feedback.php:33
+msgid "Please let us know why you're deactivating — your feedback helps us improve the plugin."
+msgstr "Lūdzu, informējiet mūs, kāpēc deaktivizējat spraudni — jūsu atsauksme palīdz mums to uzlabot."
+
+#: includes/class-eggl-deactivation-feedback.php:36
+msgid "Please tell us why you are deactivating the plugin…"
+msgstr "Lūdzu, pastāstiet mums, kāpēc deaktivizējat spraudni…"
+
+#: includes/class-eggl-deactivation-feedback.php:43
+msgid "Skip & Deactivate"
+msgstr "Izlaist un deaktivizēt"
+
+#: includes/class-eggl-deactivation-feedback.php:46
+msgid "Submit & Deactivate"
+msgstr "Nosūtīt un deaktivizēt"
+
+#: includes/class-eggl-deactivation-feedback.php:95
+msgid "Sending…"
+msgstr "Sūta…"
+
+#: admin/class-eggl-settings.php:21 admin/class-eggl-settings.php:22
+msgid "EU Guarantee & GARAN"
+msgstr "ES garantija un GARAN"
+
+#: admin/class-eggl-settings.php:33
+msgid "Settings"
+msgstr "Iestatījumi"
+
+#: admin/class-eggl-settings.php:128
+msgid "General"
+msgstr "Vispārīgi"
+
+#: admin/class-eggl-settings.php:130
+msgid "Display language"
+msgstr "Attēlošanas valoda"
+
+#: admin/class-eggl-settings.php:133
+msgid "Legal Guarantee Notice (Annex I)"
+msgstr "Juridiskās garantijas paziņojums (I pielikums)"
+
+#: admin/class-eggl-settings.php:135 admin/class-eggl-settings.php:160
+msgid "Enable"
+msgstr "Iespējot"
+
+#: admin/class-eggl-settings.php:137 admin/class-eggl-settings.php:162
+msgid "Display mode"
+msgstr "Attēlošanas režīms"
+
+#: admin/class-eggl-settings.php:139
+msgid "Row style"
+msgstr "Rindas stils"
+
+#: admin/class-eggl-settings.php:141
+msgid "Custom trigger text"
+msgstr "Pielāgots aktivizētāja teksts"
+
+#: admin/class-eggl-settings.php:143
+msgid "Custom trigger size"
+msgstr "Pielāgots aktivizētāja izmērs"
+
+#: admin/class-eggl-settings.php:145 admin/class-eggl-settings.php:164
+msgid "Product page position"
+msgstr "Pozīcija produkta lapā"
+
+#: admin/class-eggl-settings.php:147
+msgid "Header notice"
+msgstr "Paziņojums galvenē"
+
+#: admin/class-eggl-settings.php:149 admin/class-eggl-settings.php:168
+msgid "Checkout page"
+msgstr "Norēķinu lapa"
+
+#: admin/class-eggl-settings.php:151 admin/class-eggl-settings.php:172
+msgid "Order confirmation email"
+msgstr "Pasūtījuma apstiprinājuma e-pasts"
+
+#: admin/class-eggl-settings.php:153 admin/class-eggl-settings.php:174
+msgid "Email content"
+msgstr "E-pasta saturs"
+
+#: admin/class-eggl-settings.php:155 admin/class-eggl-settings.php:176
+msgid "Manual placement"
+msgstr "Manuāla izvietošana"
+
+#: admin/class-eggl-settings.php:158
+msgid "GARAN Durability Label (Annex II)"
+msgstr "GARAN izturības etiķete (II pielikums)"
+
+#: admin/class-eggl-settings.php:166
+msgid "Badge width"
+msgstr "Nozīmītes platums"
+
+#: admin/class-eggl-settings.php:170
+msgid "Checkout badge size"
+msgstr "Nozīmītes izmērs norēķinos"
+
+#: admin/class-eggl-settings.php:179 admin/views/eggl-settings-page.php:17
+msgid "Advanced"
+msgstr "Papildu"
+
+#: admin/class-eggl-settings.php:181
+msgid "Plugin credit"
+msgstr "Spraudņa atzīme"
+
+#: admin/class-eggl-settings.php:183
+msgid "On plugin deletion"
+msgstr "Dzēšot spraudni"
+
+#: admin/class-eggl-settings.php:188
+msgid "Settings that apply site-wide, to both the legal-guarantee notice and the GARAN label."
+msgstr "Iestatījumi, kas attiecas uz visu vietni — gan juridiskās garantijas paziņojumu, gan GARAN etiķeti."
+
+#: admin/class-eggl-settings.php:192
+msgid "Everything related to the harmonised EU legal-guarantee notice: where and how it appears."
+msgstr "Viss, kas saistīts ar saskaņoto ES juridiskās garantijas paziņojumu: kur un kā tas parādās."
+
+#: admin/class-eggl-settings.php:196
+msgid "Everything related to the GARAN commercial durability label: where and how it appears. Set the manufacturer guarantee per product under Product data → EU Guarantee."
+msgstr "Viss, kas saistīts ar komerciālo GARAN izturības etiķeti: kur un kā tā parādās. Iestatiet ražotāja garantiju katram produktam sadaļā Produkta dati → ES garantija."
+
+#: admin/class-eggl-settings.php:197
+msgid "Edit a WooCommerce product and open the \"EU Guarantee\" tab in the product data box. Fill Guarantee duration, brand and model there and the label appears on that product."
+msgstr "Rediģējiet WooCommerce produktu un atveriet cilni \"ES garantija\" produkta datu lodziņā. Aizpildiet tur garantijas ilgumu, zīmolu un modeli, un etiķete parādīsies šim produktam."
+
+#: admin/class-eggl-settings.php:201
+msgid "Housekeeping: plugin credit and what happens to your settings on removal."
+msgstr "Sakārtošana: spraudņa atzīme un kas notiek ar jūsu iestatījumiem, dzēšot spraudni."
+
+#: admin/class-eggl-settings.php:273
+msgid "Language of the official legal-guarantee notice (Annex I)."
+msgstr "Oficiālā juridiskās garantijas paziņojuma valoda (I pielikums)."
+
+#: admin/class-eggl-settings.php:279
+msgid "Before the product summary (above the title)"
+msgstr "Pirms produkta kopsavilkuma (virs nosaukuma)"
+
+#: admin/class-eggl-settings.php:280
+msgid "Under the product image (inside the gallery)"
+msgstr "Zem produkta attēla (galerijā)"
+
+#: admin/class-eggl-settings.php:281
+msgid "After the product title"
+msgstr "Pēc produkta nosaukuma"
+
+#: admin/class-eggl-settings.php:282
+msgid "After the price"
+msgstr "Pēc cenas"
+
+#: admin/class-eggl-settings.php:283
+msgid "After the short description (default)"
+msgstr "Pēc īsā apraksta (pēc noklusējuma)"
+
+#: admin/class-eggl-settings.php:284
+msgid "After Add to cart"
+msgstr "Pēc \"Pievienot grozam\""
+
+#: admin/class-eggl-settings.php:285
+msgid "After the product summary (near the tabs)"
+msgstr "Pēc produkta kopsavilkuma (pie cilnēm)"
+
+#: admin/class-eggl-settings.php:299
+msgid "Popup — compact summary that opens the full graphic in a dialog"
+msgstr "Uznirstošais logs — kompakts kopsavilkums, kas atver pilnu attēlu dialoglodziņā"
+
+#: admin/class-eggl-settings.php:300
+msgid "Full — display the full graphic directly on the page"
+msgstr "Pilns — pilnā attēla rādīšana tieši lapā"
+
+#: admin/class-eggl-settings.php:301
+msgid "Nested — compact trigger that expands the full graphic in place when clicked"
+msgstr "Iegults — kompakts aktivizētājs, kas izvērš pilno attēlu tajā pašā vietā pēc noklikšķināšanas"
+
+#: admin/class-eggl-settings.php:311
+msgid "How the legal-guarantee notice displays on the product page."
+msgstr "Kā juridiskās garantijas paziņojums tiek attēlots produkta lapā."
+
+#: admin/class-eggl-settings.php:320
+msgid "How the GARAN durability label displays on the product page."
+msgstr "Kā GARAN izturības etiķete tiek attēlota produkta lapā."
+
+#: admin/class-eggl-settings.php:326
+msgid "Minimal — light neutral row with a chevron (default)"
+msgstr "Minimāls — gaiša, neitrāla rinda ar ķeksīti (pēc noklusējuma)"
+
+#: admin/class-eggl-settings.php:327
+msgid "Classic — teal-accented row with a \"View\" button"
+msgstr "Klasisks — rinda ar tirkīza akcentu un pogu \"Skatīt\""
+
+#: admin/class-eggl-settings.php:328
+msgid "Custom — your own text, click to open the notice"
+msgstr "Pielāgots — jūsu paša teksts, klikšķis atver paziņojumu"
+
+#: admin/class-eggl-settings.php:330
+msgid "Visual style of the compact notice trigger shown in \"popup\" and \"nested\" display mode, and on the checkout page."
+msgstr "Kompaktā paziņojuma aktivizētāja vizuālais stils, kas redzams \"uznirstošā loga\" un \"iegultajā\" attēlošanas režīmā, kā arī norēķinu lapā."
+
+#: admin/class-eggl-settings.php:335
+msgid "e.g. Click here to see your legal guarantee rights"
+msgstr "piem., noklikšķiniet šeit, lai skatītu savas juridiskās garantijas tiesības"
+
+#: admin/class-eggl-settings.php:336
+msgid "Shown on the front end as a plain clickable text — click opens the same legal-guarantee notice. Only used when Row style is set to \"Custom\"; falls back to the notice title if left empty."
+msgstr "Priekšgalā tiek rādīts kā vienkāršs klikšķināms teksts — klikšķis atver to pašu juridiskās garantijas paziņojumu. Izmanto tikai tad, ja rindas stils iestatīts uz \"Pielāgots\"; ja atstāts tukšs, tiek izmantots paziņojuma nosaukums."
+
+#: admin/class-eggl-settings.php:342
+msgid "Font size (px)"
+msgstr "Fonta izmērs (px)"
+
+#: admin/class-eggl-settings.php:344
+msgid "Text size of the custom trigger; the shield icon and chevron scale with it automatically."
+msgstr "Pielāgotā aktivizētāja teksta izmērs; vairoga ikona un ķeksītis mērogojas automātiski."
+
+#: admin/class-eggl-settings.php:348 admin/class-eggl-settings.php:403
+msgid "Shortcode:"
+msgstr "Īsais kods:"
+
+#: admin/class-eggl-settings.php:349
+msgid "Or add the \"EU Guarantee Notice\" block in the editor."
+msgstr "Vai pievienojiet redaktorā bloku \"ES garantijas paziņojums\"."
+
+#: admin/class-eggl-settings.php:350
+msgid "Always available — uses the same display mode and row style settings above. Also requires \"Enable\" above to be on."
+msgstr "Vienmēr pieejams — izmanto tos pašus iepriekš norādītos attēlošanas režīma un rindas stila iestatījumus. Nepieciešams arī, lai iepriekš minētais \"Iespējot\" būtu ieslēgts."
+
+#: admin/class-eggl-settings.php:355
+msgid "Where the legal-guarantee notice appears on the product page."
+msgstr "Kur produkta lapā parādās juridiskās garantijas paziņojums."
+
+#: admin/class-eggl-settings.php:360
+msgid "Where the GARAN durability label appears on the product page."
+msgstr "Kur produkta lapā parādās GARAN izturības etiķete."
+
+#: admin/class-eggl-settings.php:366 admin/class-eggl-settings.php:381
+msgid "Width (px)"
+msgstr "Platums (px)"
+
+#: admin/class-eggl-settings.php:368
+msgid "Sets the size of the compact GARAN badge shown in \"popup\" and \"nested\" display mode. Height adjusts automatically to keep the graphic in proportion. Does not affect \"full\" display mode, which always shows the complete graphic at its standard size."
+msgstr "Iestata kompaktās GARAN nozīmītes izmēru, kas redzams \"uznirstošā loga\" un \"iegultajā\" attēlošanas režīmā. Augstums pielāgojas automātiski, lai saglabātu attēla proporcijas. Neietekmē \"pilno\" attēlošanas režīmu, kurā vienmēr tiek rādīts pilnais attēls standarta izmērā."
+
+#: admin/class-eggl-settings.php:373
+msgid "Show the label at checkout for products in the basket that have one"
+msgstr "Rādīt etiķeti norēķinos produktiem grozā, kuriem tā ir"
+
+#: admin/class-eggl-settings.php:374
+msgid "Article 8(2) of the Consumer Rights Directive names the durability label among the information that must be shown directly before the consumer places the order."
+msgstr "Patērētāju tiesību direktīvas 8. panta 2. punkts min izturības etiķeti kā informāciju, kas jāparāda patērētājam tieši pirms pasūtījuma veikšanas."
+
+#: admin/class-eggl-settings.php:375
+msgid "Works on the classic checkout and the block checkout. Also shows on the classic Cart page, under each qualifying item's thumbnail image."
+msgstr "Darbojas klasiskajos un bloku norēķinos. Parādās arī klasiskajā groza lapā, zem katra atbilstošā produkta sīktēla."
+
+#: admin/class-eggl-settings.php:383
+msgid "Sets the size of the compact GARAN badge shown at checkout and on the Cart page. Kept separate from the main \"Badge width\" above, since checkout/cart item rows are usually much narrower."
+msgstr "Iestata kompaktās GARAN nozīmītes izmēru, kas redzams norēķinos un groza lapā. Atsevišķi no iepriekšējā galvenā \"Nozīmītes platuma\", jo norēķinu/groza rindas parasti ir daudz šaurākas."
+
+#: admin/class-eggl-settings.php:388
+msgid "Add the GARAN durability label to WooCommerce order confirmation emails"
+msgstr "Pievienot GARAN izturības etiķeti WooCommerce pasūtījuma apstiprinājuma e-pastiem"
+
+#: admin/class-eggl-settings.php:389
+msgid "Shown to the customer only (never in the admin's copy), once per qualifying product in the order, on the processing, on-hold, and completed order emails, and on the customer invoice email."
+msgstr "Redzams tikai klientam (nekad administratora kopijā), vienreiz katram atbilstošajam produktam pasūtījumā, e-pastos \"tiek apstrādāts\", \"aizturēts\" un \"pabeigts\", kā arī klienta rēķina e-pastā."
+
+#: admin/class-eggl-settings.php:395
+msgid "Short text line per product with a link that opens the label graphic"
+msgstr "Īsa teksta rinda katram produktam ar saiti, kas atver etiķetes attēlu"
+
+#: admin/class-eggl-settings.php:396
+msgid "Full label graphic (embedded per product)"
+msgstr "Pilns etiķetes attēls (iegults katram produktam)"
+
+#: admin/class-eggl-settings.php:397
+msgid "Short text line per product, with the label graphic sent as a file attachment"
+msgstr "Īsa teksta rinda katram produktam, ar etiķetes attēlu, kas nosūtīts kā pielikums"
+
+#: admin/class-eggl-settings.php:399
+msgid "\"Short text line\" keeps the email compact: product name and guarantee duration, with a link that opens that product's actual GARAN badge (brand/model/years) as a standalone image. \"Full label graphic\" renders that same badge as a real image directly in the email for every qualifying product — this adds real height with multiple products. \"Attachment\" keeps the same short text line but attaches each qualifying product's label graphic as a PNG file to the email instead of embedding or linking it. Rendered with the bundled font and template graphic (no server configuration needed); if that ever isn't possible it automatically falls back to the same short text line instead of showing nothing."
+msgstr "\"Īsa teksta rinda\" saglabā e-pastu kompaktu: produkta nosaukums un garantijas ilgums, ar saiti, kas atver šī produkta faktisko GARAN nozīmīti (zīmols/modelis/gadi) kā atsevišķu attēlu. \"Pilns etiķetes attēls\" attēlo to pašu nozīmīti kā īstu attēlu tieši e-pastā katram atbilstošajam produktam — tas palielina reālo augstumu, ja produktu ir vairāki. \"Pielikums\" saglabā to pašu īso teksta rindu, bet pievieno katra atbilstošā produkta etiķetes attēlu kā PNG failu e-pastam, nevis iegulst vai saista to. Tiek attēlots ar iekļauto fontu un veidnes attēlu (servera konfigurācija nav nepieciešama); ja tas kādreiz nav iespējams, automātiski tiek izmantota tā pati īsā teksta rinda, nevis nerādīt neko."
+
+#: admin/class-eggl-settings.php:404
+msgid "Placed on a single product page with no attributes, it pulls the duration/brand/model straight from that product's saved EU Guarantee data (Product data → EU Guarantee) and only shows if that product actually qualifies."
+msgstr "Ievietots atsevišķa produkta lapā bez atribūtiem, tas iegūst ilgumu/zīmolu/modeli tieši no šī produkta saglabātajiem ES garantijas datiem (Produkta dati → ES garantija) un parādās tikai tad, ja produkts faktiski atbilst prasībām."
+
+#: admin/class-eggl-settings.php:405
+msgid "Or add the \"GARAN label\" block, which defaults to the same \"use saved product data\" behaviour, or fills in the same three fields with a live preview when turned off."
+msgstr "Vai pievienojiet bloku \"GARAN etiķete\", kas pēc noklusējuma darbojas tāpat kā \"izmantot saglabātos produkta datus\", vai, izslēdzot šo iestatījumu, aizpilda tos pašus trīs laukus ar tiešraides priekšskatījumu."
+
+#: admin/class-eggl-settings.php:406
+msgid "Give it years/brand/model explicitly — e.g. [eu_garan years=\"5\" brand=\"Acme\" model=\"AC-1200\"] — to override the saved product data and render unconditionally wherever placed, skipping the eligibility check. Uses the same display mode setting above either way. Also requires \"Enable\" above to be on."
+msgstr "Norādiet gadus/zīmolu/modeli tieši — piem., [eu_garan years=\"5\" brand=\"Acme\" model=\"AC-1200\"] — lai pārrakstītu saglabātos produkta datus un attēlotu bez nosacījumiem jebkurā vietā, kur tas ievietots, izlaižot atbilstības pārbaudi. Abos gadījumos izmanto to pašu iepriekš norādīto attēlošanas režīma iestatījumu. Nepieciešams arī, lai iepriekš minētais \"Iespējot\" būtu ieslēgts."
+
+#: admin/class-eggl-settings.php:411
+msgid "Show the EU legal-guarantee notice on product pages"
+msgstr "Rādīt ES juridiskās garantijas paziņojumu produktu lapās"
+
+#: admin/class-eggl-settings.php:412
+msgid "Site-wide switch. Turn off to hide the notice everywhere, regardless of per-product settings."
+msgstr "Visas vietnes slēdzis. Izslēdziet, lai paslēptu paziņojumu visur, neatkarīgi no atsevišķu produktu iestatījumiem."
+
+#: admin/class-eggl-settings.php:417
+msgid "Show the GARAN durability label for qualifying products"
+msgstr "Rādīt GARAN izturības etiķeti atbilstošajiem produktiem"
+
+#: admin/class-eggl-settings.php:418
+msgid "Site-wide switch. Turn off to hide the GARAN label everywhere, even for products set up to show it. Set the manufacturer guarantee per product under Product data → EU Guarantee."
+msgstr "Visas vietnes slēdzis. Izslēdziet, lai paslēptu GARAN etiķeti visur, pat produktiem, kas iestatīti to rādīt. Iestatiet ražotāja garantiju katram produktam sadaļā Produkta dati → ES garantija."
+
+#: admin/class-eggl-settings.php:423
+msgid "Show a \"Your legal guarantee rights\" sentence in the site header, on every page"
+msgstr "Rādīt teikumu \"Jūsu juridiskās garantijas tiesības\" vietnes galvenē, katrā lapā"
+
+#: admin/class-eggl-settings.php:424
+msgid "Automatically added as a menu item next to Home / Cart / Checkout — in the desktop, tablet, and mobile navigation alike. The harmonised legal-guarantee notice appears in a small preview on mouse roll-over, and in full on click or tap. Falls back to a standalone banner if no navigation menu can be resolved."
+msgstr "Automātiski pievienots kā izvēlnes vienums blakus Sākums / Grozs / Norēķini — gan galddatora, gan planšetes, gan mobilajā navigācijā. Saskaņotais juridiskās garantijas paziņojums parādās nelielā priekšskatījumā, novietojot peli virs tā, un pilnībā pēc klikšķa vai pieskāriena. Ja navigācijas izvēlni nevar atrast, tiek izmantots atsevišķs baneris."
+
+#: admin/class-eggl-settings.php:429
+msgid "Show the legal-guarantee notice on the Checkout page, under the \"Checkout\" heading"
+msgstr "Rādīt juridiskās garantijas paziņojumu norēķinu lapā, zem virsraksta \"Norēķini\""
+
+#: admin/class-eggl-settings.php:430
+msgid "Works with both the classic checkout shortcode and the block-based Checkout page."
+msgstr "Darbojas gan ar klasisko norēķinu īso kodu, gan ar bloku norēķinu lapu."
+
+#: admin/class-eggl-settings.php:435
+msgid "Add the notice to WooCommerce order confirmation emails"
+msgstr "Pievienot paziņojumu WooCommerce pasūtījuma apstiprinājuma e-pastiem"
+
+#: admin/class-eggl-settings.php:436
+msgid "Shown to the customer only (never in the admin's copy) on the processing, on-hold, and completed order emails, and on the customer invoice email."
+msgstr "Redzams tikai klientam (nekad administratora kopijā) e-pastos \"tiek apstrādāts\", \"aizturēts\" un \"pabeigts\", kā arī klienta rēķina e-pastā."
+
+#: admin/class-eggl-settings.php:442
+msgid "Full notice graphic (embedded image)"
+msgstr "Pilns paziņojuma attēls (iegults attēls)"
+
+#: admin/class-eggl-settings.php:443
+msgid "Short text line with a link that opens the notice graphic"
+msgstr "Īsa teksta rinda ar saiti, kas atver paziņojuma attēlu"
+
+#: admin/class-eggl-settings.php:444
+msgid "Short text line, with the notice graphic sent as a file attachment"
+msgstr "Īsa teksta rinda, ar paziņojuma attēlu, kas nosūtīts kā pielikums"
+
+#: admin/class-eggl-settings.php:446
+msgid "\"Full notice graphic\" is embedded directly in the email so it still shows if the recipient's mail client blocks remote images by default. \"Short text line\" keeps the email compact — the link opens the same official notice graphic in a new tab instead. \"Attachment\" keeps that same short text line but attaches the official notice graphic to the email as a file instead of linking or embedding it."
+msgstr "\"Pilns paziņojuma attēls\" tiek iegults tieši e-pastā, tāpēc tas joprojām parādās, ja saņēmēja e-pasta klients pēc noklusējuma bloķē attālos attēlus. \"Īsa teksta rinda\" saglabā e-pastu kompaktu — saite tā vietā atver to pašu oficiālo paziņojuma attēlu jaunā cilnē. \"Pielikums\" saglabā to pašu īso teksta rindu, bet pievieno oficiālo paziņojuma attēlu e-pastam kā failu, nevis saista vai iegulst to."
+
+#: admin/class-eggl-settings.php:451
+msgid "Show a small \"Powered by GARAN Labs\" credit under the notice"
+msgstr "Rādīt nelielu atzīmi \"Powered by GARAN Labs\" zem paziņojuma"
+
+#: admin/class-eggl-settings.php:452
+msgid "Off by default. Turn on only if you want to display the credit on your site."
+msgstr "Pēc noklusējuma izslēgts. Ieslēdziet tikai tad, ja vēlaties rādīt atzīmi savā vietnē."
+
+#: admin/class-eggl-settings.php:457
+msgid "Also delete all settings when the plugin is deleted"
+msgstr "Dzēst arī visus iestatījumus, dzēšot spraudni"
+
+#: admin/class-eggl-settings.php:458
+msgid "Off by default — settings survive a delete/reinstall. Tick only for a clean removal."
+msgstr "Pēc noklusējuma izslēgts — iestatījumi saglabājas, dzēšot/pārinstalējot. Atzīmējiet tikai pilnīgai noņemšanai."
+
+#: admin/class-eggl-vendor-uploads.php:20
+#: admin/class-eggl-vendor-uploads.php:21
+#: admin/views/eggl-vendor-uploads-page.php:11
+msgid "Vendor GARAN Labels"
+msgstr "Piegādātāja GARAN etiķetes"
+
+#: admin/class-eggl-vendor-uploads.php:43
+msgid "Select or upload the vendor GARAN label image"
+msgstr "Atlasiet vai augšupielādējiet piegādātāja GARAN etiķetes attēlu"
+
+#: admin/class-eggl-vendor-uploads.php:44
+msgid "Use this image"
+msgstr "Izmantot šo attēlu"
+
+#: admin/class-eggl-product-fields.php:16
+msgid "EU Guarantee"
+msgstr "ES garantija"
+
+#: admin/class-eggl-product-fields.php:61
+msgid "EU guarantee applies"
+msgstr "ES garantija ir piemērojama"
+
+#: admin/class-eggl-product-fields.php:62
+msgid "On for physical goods (B2C). Turn off for out-of-scope items (e.g. food)."
+msgstr "Ieslēgts fiziskām precēm (B2C). Izslēdziet precēm, uz kurām tas neattiecas (piem., pārtikai)."
+
+#: admin/class-eggl-product-fields.php:73
+msgid "Show GARAN label for this product"
+msgstr "Rādīt GARAN etiķeti šim produktam"
+
+#: admin/class-eggl-product-fields.php:77
+msgid "Guarantee duration (whole years)"
+msgstr "Garantijas ilgums (pilni gadi)"
+
+#: admin/class-eggl-product-fields.php:80
+msgid "Only durations of more than 2 years qualify — enter 3 or more."
+msgstr "Atbilst tikai ilgumi virs 2 gadiem — ievadiet 3 vai vairāk."
+
+#: admin/class-eggl-product-fields.php:84
+msgid "Brand/Trademark (producer)"
+msgstr "Zīmols/preču zīme (ražotājs)"
+
+#: admin/class-eggl-product-fields.php:93
+msgid "Model identifier"
+msgstr "Modeļa identifikators"
+
+#: admin/class-eggl-product-fields.php:103
+msgid "I confirm that the producer offers this durability guarantee free of charge, that it covers the entire good, and that this information is available to me."
+msgstr "Apstiprinu, ka ražotājs šo izturības garantiju piedāvā bez maksas, ka tā attiecas uz visu preci un ka šī informācija man ir pieejama."
+
+#: admin/class-eggl-product-fields.php:106
+msgid "Saved with this product’s Update/Publish button."
+msgstr "Saglabāts ar šī produkta \"Atjaunināt/Publicēt\" pogu."
+
+#: admin/class-eggl-product-fields.php:110
+msgid "Preview"
+msgstr "Priekšskatījums"
+
+#: admin/class-eggl-product-fields.php:118 public/class-eggl-frontend.php:1301
+msgid "GARAN durability label preview"
+msgstr "GARAN izturības etiķetes priekšskatījums"
+
+#: admin/class-eggl-product-fields.php:122
+msgid "This is exactly how the label will render in your storefront."
+msgstr "Tieši tā etiķete izskatīsies jūsu veikalā."
+
+#: admin/class-eggl-product-fields.php:123
+msgid "This label will not show on the frontend while \"Show GARAN label\" is off."
+msgstr "Šī etiķete netiks rādīta vietnē, kamēr \"Rādīt GARAN etiķeti\" ir izslēgts."
+
+#: admin/views/eggl-settings-page.php:9
+msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
+msgstr "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
+
+#: admin/views/eggl-settings-page.php:10
+msgid "Display the harmonised EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label on your product pages, in 24 languages. This plugin is a display helper and does not provide legal advice or guarantee compliance."
+msgstr "Rādiet saskaņoto ES juridiskās garantijas paziņojumu (Regula (ES) 2025/1960) un GARAN izturības etiķeti produktu lapās 24 valodās. Šis spraudnis ir attēlošanas rīks un nesniedz juridiskas konsultācijas, kā arī negarantē atbilstību."
+
+#: admin/views/eggl-settings-page.php:16
+msgid "Display"
+msgstr "Attēlošana"
+
+#: admin/views/eggl-settings-page.php:69
+msgid "Save changes"
+msgstr "Saglabāt izmaiņas"
+
+#: admin/views/eggl-vendor-uploads-page.php:12
+msgid "If a manufacturer or vendor already supplies you with a ready-made GARAN durability label image for a product, upload it here — it then replaces this plugin's own generated label everywhere it would normally show for that product (product page, checkout, cart, and order-confirmation emails). Leave products without one alone; they keep using the label generated from their Brand/Model/Duration fields."
+msgstr "Ja ražotājs vai piegādātājs jums jau nodrošina gatavu GARAN izturības etiķetes attēlu produktam, augšupielādējiet to šeit — tas tad visur aizstāj spraudņa ģenerēto etiķeti šim produktam (produkta lapā, norēķinos, grozā un pasūtījuma apstiprinājuma e-pastos). Atstājiet neskartus produktus bez sava attēla; tie turpinās izmantot etiķeti, kas ģenerēta no to Zīmola/Modeļa/Ilguma laukiem."
+
+#: admin/views/eggl-vendor-uploads-page.php:16
+msgid "Vendor GARAN label image saved."
+msgstr "Piegādātāja GARAN etiķetes attēls saglabāts."
+
+#: admin/views/eggl-vendor-uploads-page.php:18
+msgid "Vendor GARAN label image removed — this product now uses the generated label again."
+msgstr "Piegādātāja GARAN etiķetes attēls noņemts — šis produkts tagad atkal izmanto ģenerēto etiķeti."
+
+#: admin/views/eggl-vendor-uploads-page.php:20
+msgid "Could not save — choose both a product and an image."
+msgstr "Nevarēja saglabāt — izvēlieties gan produktu, gan attēlu."
+
+#: admin/views/eggl-vendor-uploads-page.php:24
+msgid "If a product has both a vendor image here and its own Brand/Model/Duration filled in under Product data → EU Guarantee, the vendor image wins: it always shows in place of the generated label graphic, wherever the label would normally appear. The compact preview badge (before a shopper clicks to expand it) still shows the duration you entered there, if any — only the full label graphic is replaced."
+msgstr "Ja produktam ir gan piegādātāja attēls šeit, gan savi Zīmola/Modeļa/Ilguma lauki, kas aizpildīti sadaļā Produkta dati → ES garantija, uzvar piegādātāja attēls: tas vienmēr tiek rādīts ģenerētā etiķetes attēla vietā, visur, kur etiķete parasti parādītos. Kompaktā priekšskatījuma nozīmīte (pirms pircējs noklikšķina, lai to palielinātu) joprojām rāda tur ievadīto ilgumu, ja tāds ir — tiek aizstāts tikai pilnais etiķetes attēls."
+
+#: admin/views/eggl-vendor-uploads-page.php:29
+msgid "Upload a vendor label for a product"
+msgstr "Augšupielādēt piegādātāja etiķeti produktam"
+
+#: admin/views/eggl-vendor-uploads-page.php:37
+#: admin/views/eggl-vendor-uploads-page.php:83
+msgid "Product"
+msgstr "Produkts"
+
+#: admin/views/eggl-vendor-uploads-page.php:40
+msgid "Search for a product…"
+msgstr "Meklēt produktu…"
+
+#: admin/views/eggl-vendor-uploads-page.php:46
+msgid "Label image"
+msgstr "Etiķetes attēls"
+
+#: admin/views/eggl-vendor-uploads-page.php:50
+msgid "Select or upload image"
+msgstr "Atlasīt vai augšupielādēt attēlu"
+
+#: admin/views/eggl-vendor-uploads-page.php:51
+#: admin/views/eggl-vendor-uploads-page.php:105
+msgid "Remove"
+msgstr "Noņemt"
+
+#: admin/views/eggl-vendor-uploads-page.php:52
+msgid "Any image file from your Media Library. It will be shown as-is — full size in \"Full\" display mode, and inside the popup/nested panel in the other modes — in place of the generated label."
+msgstr "Jebkurš attēla fails no jūsu multivides bibliotēkas. Tas tiks rādīts tāds, kāds ir — pilnā izmērā \"Pilnajā\" attēlošanas režīmā un uznirstošā/iegultā panelī citos režīmos — ģenerētās etiķetes vietā."
+
+#: admin/views/eggl-vendor-uploads-page.php:57
+msgid "Duration (years)"
+msgstr "Ilgums (gadi)"
+
+#: admin/views/eggl-vendor-uploads-page.php:62
+msgid "Optional — only used for the compact preview badge shown before a shopper clicks to see the full image (e.g. \"5 | GARAN\"). Doesn't require also filling in this product's own Duration/confirmation fields under Product data → EU Guarantee. Leave blank to leave that number off the badge."
+msgstr "Nav obligāts — izmanto tikai kompaktajai priekšskatījuma nozīmītei, kas redzama, pirms pircējs noklikšķina, lai redzētu pilnu attēlu (piem., \"5 | GARAN\"). Neprasa arī aizpildīt šī produkta paša Ilguma/apstiprinājuma laukus sadaļā Produkta dati → ES garantija. Atstājiet tukšu, lai neatstātu šo skaitli uz nozīmītes."
+
+#: admin/views/eggl-vendor-uploads-page.php:66
+msgid "Save vendor label for this product"
+msgstr "Saglabāt piegādātāja etiķeti šim produktam"
+
+#: admin/views/eggl-vendor-uploads-page.php:73
+msgid "Products currently using a vendor label"
+msgstr "Produkti, kas pašlaik izmanto piegādātāja etiķeti"
+
+#: admin/views/eggl-vendor-uploads-page.php:77
+msgid "None yet."
+msgstr "Vēl nav neviena."
+
+#: admin/views/eggl-vendor-uploads-page.php:82
+msgid "Image"
+msgstr "Attēls"
+
+#: admin/views/eggl-vendor-uploads-page.php:84
+msgid "Badge duration"
+msgstr "Nozīmītes ilgums"
+
+#: admin/views/eggl-vendor-uploads-page.php:104
+msgid "Remove this vendor label? The product will go back to the generated label."
+msgstr "Noņemt šo piegādātāja etiķeti? Produkts atgriezīsies pie ģenerētās etiķetes."
+
+#: admin/views/eggl-vendor-uploads-page.php:121
+msgid "&laquo; Previous"
+msgstr "&laquo; Iepriekšējā"
+
+#: admin/views/eggl-vendor-uploads-page.php:122
+msgid "Next &raquo;"
+msgstr "Nākamā &raquo;"
+
+#: blocks/notice/edit.js:20
+msgid "EU Guarantee Notice (rendered on the front end)"
+msgstr "ES garantijas paziņojums (attēlots vietnes priekšgalā)"
+
+#: blocks/garan/edit.js:70
+msgid "Use this product's saved EU Guarantee data"
+msgstr "Izmantot šī produkta saglabātos ES garantijas datus"
+
+#: blocks/garan/edit.js:86
+msgid "Duration, brand, and model are pulled from this product's saved EU Guarantee data (Product data → EU Guarantee tab) when this block renders on that product. Only shows if the product qualifies. No preview here — check the front end after publishing, or turn this off to set your own values with a live preview."
+msgstr "Ilgums, zīmols un modelis tiek iegūti no šī produkta saglabātajiem ES garantijas datiem (cilne Produkta dati → ES garantija), kad šis bloks tiek attēlots šim produktam. Parādās tikai tad, ja produkts atbilst prasībām. Šeit nav priekšskatījuma — pēc publicēšanas pārbaudiet vietnes priekšgalu vai izslēdziet šo, lai iestatītu savas vērtības ar tiešraides priekšskatījumu."
+
+#: blocks/garan/edit.js:104
+msgid "Guarantee duration (years)"
+msgstr "Garantijas ilgums (gadi)"
+
+#: blocks/garan/edit.js:113
+msgid "Brand/Trademark"
+msgstr "Zīmols/preču zīme"

@@ -1,0 +1,589 @@
+# Translation of garanlabs-eu-guarantee-notice-durability-labels into Finnish.
+# Copyright (C) 2026 GARAN Labs
+# This file is distributed under the same license as the EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce package.
+msgid ""
+msgstr ""
+"Project-Id-Version: EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce 1.9.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-17 11:18+0530\n"
+"PO-Revision-Date: 2026-09-17 05:59+0000\n"
+"Last-Translator: GARAN Labs <support@garanlabs.eu>\n"
+"Language-Team: Finnish <LL@li.org>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: manual\n"
+
+#: garanlabs-eu-guarantee-notice-durability-labels.php:50
+msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce requires WooCommerce."
+msgstr "EU:n lakisääteinen takuuilmoitus ja GARAN-kestävyysmerkintä WooCommercelle vaatii WooCommercen."
+
+#: includes/class-eggl-deactivation-feedback.php:25
+msgid "Quick Feedback — 30 Seconds!"
+msgstr "Nopea palaute — 30 sekuntia!"
+
+#: includes/class-eggl-deactivation-feedback.php:27
+msgid "Close"
+msgstr "Sulje"
+
+#: includes/class-eggl-deactivation-feedback.php:33
+msgid "Please let us know why you're deactivating — your feedback helps us improve the plugin."
+msgstr "Kerro meille, miksi poistat lisäosan käytöstä — palautteesi auttaa meitä kehittämään sitä."
+
+#: includes/class-eggl-deactivation-feedback.php:36
+msgid "Please tell us why you are deactivating the plugin…"
+msgstr "Kerro, miksi poistat lisäosan käytöstä…"
+
+#: includes/class-eggl-deactivation-feedback.php:43
+msgid "Skip & Deactivate"
+msgstr "Ohita ja poista käytöstä"
+
+#: includes/class-eggl-deactivation-feedback.php:46
+msgid "Submit & Deactivate"
+msgstr "Lähetä ja poista käytöstä"
+
+#: includes/class-eggl-deactivation-feedback.php:95
+msgid "Sending…"
+msgstr "Lähetetään…"
+
+#: admin/class-eggl-settings.php:21 admin/class-eggl-settings.php:22
+msgid "EU Guarantee & GARAN"
+msgstr "EU-takuu ja GARAN"
+
+#: admin/class-eggl-settings.php:33
+msgid "Settings"
+msgstr "Asetukset"
+
+#: admin/class-eggl-settings.php:128
+msgid "General"
+msgstr "Yleiset"
+
+#: admin/class-eggl-settings.php:130
+msgid "Display language"
+msgstr "Näyttökieli"
+
+#: admin/class-eggl-settings.php:133
+msgid "Legal Guarantee Notice (Annex I)"
+msgstr "Lakisääteinen takuuilmoitus (liite I)"
+
+#: admin/class-eggl-settings.php:135 admin/class-eggl-settings.php:160
+msgid "Enable"
+msgstr "Ota käyttöön"
+
+#: admin/class-eggl-settings.php:137 admin/class-eggl-settings.php:162
+msgid "Display mode"
+msgstr "Näyttötila"
+
+#: admin/class-eggl-settings.php:139
+msgid "Row style"
+msgstr "Rivin tyyli"
+
+#: admin/class-eggl-settings.php:141
+msgid "Custom trigger text"
+msgstr "Mukautetun avaajan teksti"
+
+#: admin/class-eggl-settings.php:143
+msgid "Custom trigger size"
+msgstr "Mukautetun avaajan koko"
+
+#: admin/class-eggl-settings.php:145 admin/class-eggl-settings.php:164
+msgid "Product page position"
+msgstr "Sijainti tuotesivulla"
+
+#: admin/class-eggl-settings.php:147
+msgid "Header notice"
+msgstr "Ylätunnisteen ilmoitus"
+
+#: admin/class-eggl-settings.php:149 admin/class-eggl-settings.php:168
+msgid "Checkout page"
+msgstr "Kassasivu"
+
+#: admin/class-eggl-settings.php:151 admin/class-eggl-settings.php:172
+msgid "Order confirmation email"
+msgstr "Tilausvahvistussähköposti"
+
+#: admin/class-eggl-settings.php:153 admin/class-eggl-settings.php:174
+msgid "Email content"
+msgstr "Sähköpostin sisältö"
+
+#: admin/class-eggl-settings.php:155 admin/class-eggl-settings.php:176
+msgid "Manual placement"
+msgstr "Manuaalinen sijoittelu"
+
+#: admin/class-eggl-settings.php:158
+msgid "GARAN Durability Label (Annex II)"
+msgstr "GARAN-kestävyysmerkintä (liite II)"
+
+#: admin/class-eggl-settings.php:166
+msgid "Badge width"
+msgstr "Merkin leveys"
+
+#: admin/class-eggl-settings.php:170
+msgid "Checkout badge size"
+msgstr "Merkin koko kassalla"
+
+#: admin/class-eggl-settings.php:179 admin/views/eggl-settings-page.php:17
+msgid "Advanced"
+msgstr "Lisäasetukset"
+
+#: admin/class-eggl-settings.php:181
+msgid "Plugin credit"
+msgstr "Lisäosan kredit"
+
+#: admin/class-eggl-settings.php:183
+msgid "On plugin deletion"
+msgstr "Lisäosan poistamisen yhteydessä"
+
+#: admin/class-eggl-settings.php:188
+msgid "Settings that apply site-wide, to both the legal-guarantee notice and the GARAN label."
+msgstr "Koko sivustoa koskevat asetukset sekä lakisääteiselle takuuilmoitukselle että GARAN-merkinnälle."
+
+#: admin/class-eggl-settings.php:192
+msgid "Everything related to the harmonised EU legal-guarantee notice: where and how it appears."
+msgstr "Kaikki yhdenmukaistettuun EU:n lakisääteiseen takuuilmoitukseen liittyvä: missä ja miten se näkyy."
+
+#: admin/class-eggl-settings.php:196
+msgid "Everything related to the GARAN commercial durability label: where and how it appears. Set the manufacturer guarantee per product under Product data → EU Guarantee."
+msgstr "Kaikki GARAN-kaupalliseen kestävyysmerkintään liittyvä: missä ja miten se näkyy. Aseta valmistajan takuu tuotekohtaisesti kohdassa Tuotetiedot → EU Guarantee."
+
+#: admin/class-eggl-settings.php:197
+msgid "Edit a WooCommerce product and open the \"EU Guarantee\" tab in the product data box. Fill Guarantee duration, brand and model there and the label appears on that product."
+msgstr "Muokkaa WooCommerce-tuotetta ja avaa \"EU Guarantee\" -välilehti tuotetietolaatikossa. Täytä siellä takuun kesto, merkki ja malli, niin merkintä ilmestyy kyseiselle tuotteelle."
+
+#: admin/class-eggl-settings.php:201
+msgid "Housekeeping: plugin credit and what happens to your settings on removal."
+msgstr "Ylläpito: lisäosan kredit ja mitä asetuksillesi tapahtuu poiston yhteydessä."
+
+#: admin/class-eggl-settings.php:273
+msgid "Language of the official legal-guarantee notice (Annex I)."
+msgstr "Virallisen lakisääteisen takuuilmoituksen kieli (liite I)."
+
+#: admin/class-eggl-settings.php:279
+msgid "Before the product summary (above the title)"
+msgstr "Ennen tuotteen tiivistelmää (otsikon yläpuolella)"
+
+#: admin/class-eggl-settings.php:280
+msgid "Under the product image (inside the gallery)"
+msgstr "Tuotekuvan alla (galleriassa)"
+
+#: admin/class-eggl-settings.php:281
+msgid "After the product title"
+msgstr "Tuotteen otsikon jälkeen"
+
+#: admin/class-eggl-settings.php:282
+msgid "After the price"
+msgstr "Hinnan jälkeen"
+
+#: admin/class-eggl-settings.php:283
+msgid "After the short description (default)"
+msgstr "Lyhyen kuvauksen jälkeen (oletus)"
+
+#: admin/class-eggl-settings.php:284
+msgid "After Add to cart"
+msgstr "\"Lisää ostoskoriin\" -painikkeen jälkeen"
+
+#: admin/class-eggl-settings.php:285
+msgid "After the product summary (near the tabs)"
+msgstr "Tuotteen tiivistelmän jälkeen (välilehtien lähellä)"
+
+#: admin/class-eggl-settings.php:299
+msgid "Popup — compact summary that opens the full graphic in a dialog"
+msgstr "Ponnahdusikkuna — kompakti tiivistelmä, joka avaa koko grafiikan valintaikkunassa"
+
+#: admin/class-eggl-settings.php:300
+msgid "Full — display the full graphic directly on the page"
+msgstr "Täysi — näyttää koko grafiikan suoraan sivulla"
+
+#: admin/class-eggl-settings.php:301
+msgid "Nested — compact trigger that expands the full graphic in place when clicked"
+msgstr "Sisäkkäinen — kompakti avaaja, joka laajentaa koko grafiikan paikalleen napsautettaessa"
+
+#: admin/class-eggl-settings.php:311
+msgid "How the legal-guarantee notice displays on the product page."
+msgstr "Miten lakisääteinen takuuilmoitus näkyy tuotesivulla."
+
+#: admin/class-eggl-settings.php:320
+msgid "How the GARAN durability label displays on the product page."
+msgstr "Miten GARAN-kestävyysmerkintä näkyy tuotesivulla."
+
+#: admin/class-eggl-settings.php:326
+msgid "Minimal — light neutral row with a chevron (default)"
+msgstr "Minimalistinen — vaalea, neutraali rivi ja kulmamerkki (oletus)"
+
+#: admin/class-eggl-settings.php:327
+msgid "Classic — teal-accented row with a \"View\" button"
+msgstr "Klassinen — meripihkanvihreällä korostettu rivi ja \"Näytä\"-painike"
+
+#: admin/class-eggl-settings.php:328
+msgid "Custom — your own text, click to open the notice"
+msgstr "Mukautettu — oma tekstisi, napsauta avataksesi ilmoituksen"
+
+#: admin/class-eggl-settings.php:330
+msgid "Visual style of the compact notice trigger shown in \"popup\" and \"nested\" display mode, and on the checkout page."
+msgstr "Kompaktin ilmoitusavaajan visuaalinen tyyli, joka näkyy \"ponnahdusikkuna\"- ja \"sisäkkäinen\"-näyttötilassa sekä kassasivulla."
+
+#: admin/class-eggl-settings.php:335
+msgid "e.g. Click here to see your legal guarantee rights"
+msgstr "esim. Napsauta tästä nähdäksesi lakisääteiset takuuoikeutesi"
+
+#: admin/class-eggl-settings.php:336
+msgid "Shown on the front end as a plain clickable text — click opens the same legal-guarantee notice. Only used when Row style is set to \"Custom\"; falls back to the notice title if left empty."
+msgstr "Näytetään käyttöliittymässä pelkkänä napsautettavana tekstinä — napsautus avaa saman lakisääteisen takuuilmoituksen. Käytössä vain, kun rivin tyyliksi on asetettu \"Mukautettu\"; jos kenttä jätetään tyhjäksi, käytetään ilmoituksen otsikkoa."
+
+#: admin/class-eggl-settings.php:342
+msgid "Font size (px)"
+msgstr "Fontin koko (px)"
+
+#: admin/class-eggl-settings.php:344
+msgid "Text size of the custom trigger; the shield icon and chevron scale with it automatically."
+msgstr "Mukautetun avaajan tekstin koko; kilpikuvake ja kulmamerkki skaalautuvat automaattisesti sen mukana."
+
+#: admin/class-eggl-settings.php:348 admin/class-eggl-settings.php:403
+msgid "Shortcode:"
+msgstr "Lyhytkoodi:"
+
+#: admin/class-eggl-settings.php:349
+msgid "Or add the \"EU Guarantee Notice\" block in the editor."
+msgstr "Tai lisää \"EU Guarantee Notice\" -lohko muokkaimeen."
+
+#: admin/class-eggl-settings.php:350
+msgid "Always available — uses the same display mode and row style settings above. Also requires \"Enable\" above to be on."
+msgstr "Aina käytettävissä — käyttää samoja yllä olevia näyttötila- ja riviTyyli-asetuksia. Vaatii myös, että \"Ota käyttöön\" on päällä yllä."
+
+#: admin/class-eggl-settings.php:355
+msgid "Where the legal-guarantee notice appears on the product page."
+msgstr "Missä lakisääteinen takuuilmoitus näkyy tuotesivulla."
+
+#: admin/class-eggl-settings.php:360
+msgid "Where the GARAN durability label appears on the product page."
+msgstr "Missä GARAN-kestävyysmerkintä näkyy tuotesivulla."
+
+#: admin/class-eggl-settings.php:366 admin/class-eggl-settings.php:381
+msgid "Width (px)"
+msgstr "Leveys (px)"
+
+#: admin/class-eggl-settings.php:368
+msgid "Sets the size of the compact GARAN badge shown in \"popup\" and \"nested\" display mode. Height adjusts automatically to keep the graphic in proportion. Does not affect \"full\" display mode, which always shows the complete graphic at its standard size."
+msgstr "Määrittää kompaktin GARAN-merkin koon, joka näkyy \"ponnahdusikkuna\"- ja \"sisäkkäinen\"-näyttötilassa. Korkeus mukautuu automaattisesti grafiikan mittasuhteiden säilyttämiseksi. Ei vaikuta \"täysi\"-näyttötilaan, joka näyttää aina koko grafiikan vakiokoossaan."
+
+#: admin/class-eggl-settings.php:373
+msgid "Show the label at checkout for products in the basket that have one"
+msgstr "Näytä merkintä kassalla ostoskorin tuotteille, joilla se on käytössä"
+
+#: admin/class-eggl-settings.php:374
+msgid "Article 8(2) of the Consumer Rights Directive names the durability label among the information that must be shown directly before the consumer places the order."
+msgstr "Kuluttajansuojadirektiivin 8 artiklan 2 kohdassa kestävyysmerkintä mainitaan tietona, joka on näytettävä juuri ennen kuin kuluttaja tekee tilauksen."
+
+#: admin/class-eggl-settings.php:375
+msgid "Works on the classic checkout and the block checkout. Also shows on the classic Cart page, under each qualifying item's thumbnail image."
+msgstr "Toimii sekä klassisella kassalla että lohkopohjaisella kassalla. Näkyy myös klassisella ostoskorisivulla kunkin kelpoisen tuotteen pikkukuvan alla."
+
+#: admin/class-eggl-settings.php:383
+msgid "Sets the size of the compact GARAN badge shown at checkout and on the Cart page. Kept separate from the main \"Badge width\" above, since checkout/cart item rows are usually much narrower."
+msgstr "Määrittää kassalla ja ostoskorisivulla näkyvän kompaktin GARAN-merkin koon. Pidetään erillään yllä olevasta pääasiallisesta \"Merkin leveys\" -asetuksesta, sillä kassan/ostoskorin tuoteriit ovat yleensä paljon kapeampia."
+
+#: admin/class-eggl-settings.php:388
+msgid "Add the GARAN durability label to WooCommerce order confirmation emails"
+msgstr "Lisää GARAN-kestävyysmerkintä WooCommercen tilausvahvistussähköposteihin"
+
+#: admin/class-eggl-settings.php:389
+msgid "Shown to the customer only (never in the admin's copy), once per qualifying product in the order, on the processing, on-hold, and completed order emails, and on the customer invoice email."
+msgstr "Näytetään vain asiakkaalle (ei koskaan ylläpitäjän kopiossa), kerran kutakin tilauksen kelpoista tuotetta kohden, käsittelyssä olevan, odottavan ja valmiin tilauksen sähköposteissa sekä asiakkaan laskusähköpostissa."
+
+#: admin/class-eggl-settings.php:395
+msgid "Short text line per product with a link that opens the label graphic"
+msgstr "Lyhyt tekstirivi tuotetta kohden, jossa on linkki merkinnän grafiikkaan"
+
+#: admin/class-eggl-settings.php:396
+msgid "Full label graphic (embedded per product)"
+msgstr "Täysi merkinnän grafiikka (upotettu tuotekohtaisesti)"
+
+#: admin/class-eggl-settings.php:397
+msgid "Short text line per product, with the label graphic sent as a file attachment"
+msgstr "Lyhyt tekstirivi tuotetta kohden, merkinnän grafiikka lähetetään liitetiedostona"
+
+#: admin/class-eggl-settings.php:399
+msgid "\"Short text line\" keeps the email compact: product name and guarantee duration, with a link that opens that product's actual GARAN badge (brand/model/years) as a standalone image. \"Full label graphic\" renders that same badge as a real image directly in the email for every qualifying product — this adds real height with multiple products. \"Attachment\" keeps the same short text line but attaches each qualifying product's label graphic as a PNG file to the email instead of embedding or linking it. Rendered with the bundled font and template graphic (no server configuration needed); if that ever isn't possible it automatically falls back to the same short text line instead of showing nothing."
+msgstr "\"Lyhyt tekstirivi\" pitää sähköpostin kompaktina: tuotenimi ja takuun kesto sekä linkki, joka avaa kyseisen tuotteen todellisen GARAN-merkin (merkki/malli/vuodet) itsenäisenä kuvana. \"Täysi merkinnän grafiikka\" näyttää saman merkin todellisena kuvana suoraan sähköpostissa jokaiselle kelpoiselle tuotteelle — tämä lisää huomattavasti korkeutta useamman tuotteen kohdalla. \"Liitetiedosto\" säilyttää saman lyhyen tekstirivin, mutta liittää kunkin kelpoisen tuotteen merkinnän grafiikan sähköpostiin PNG-tiedostona sen upottamisen tai linkittämisen sijaan. Renderöidään mukana tulevalla fontilla ja mallipohjagrafiikalla (ei vaadi palvelinmääritystä); jos tämä ei jossain vaiheessa onnistu, palataan automaattisesti samaan lyhyeen tekstiriviin sen sijaan, että mitään ei näytettäisi."
+
+#: admin/class-eggl-settings.php:404
+msgid "Placed on a single product page with no attributes, it pulls the duration/brand/model straight from that product's saved EU Guarantee data (Product data → EU Guarantee) and only shows if that product actually qualifies."
+msgstr "Kun sijoitettu yksittäiselle tuotesivulle ilman attribuutteja, se hakee keston/merkin/mallin suoraan kyseisen tuotteen tallennetuista EU Guarantee -tiedoista (Tuotetiedot → EU Guarantee) ja näkyy vain, jos tuote todella täyttää ehdot."
+
+#: admin/class-eggl-settings.php:405
+msgid "Or add the \"GARAN label\" block, which defaults to the same \"use saved product data\" behaviour, or fills in the same three fields with a live preview when turned off."
+msgstr "Tai lisää \"GARAN label\" -lohko, joka käyttää oletuksena samaa \"käytä tallennettuja tuotetietoja\" -toimintaa tai täyttää samat kolme kenttää reaaliaikaisella esikatselulla, kun asetus on pois päältä."
+
+#: admin/class-eggl-settings.php:406
+msgid "Give it years/brand/model explicitly — e.g. [eu_garan years=\"5\" brand=\"Acme\" model=\"AC-1200\"] — to override the saved product data and render unconditionally wherever placed, skipping the eligibility check. Uses the same display mode setting above either way. Also requires \"Enable\" above to be on."
+msgstr "Anna vuodet/merkki/malli suoraan — esim. [eu_garan years=\"5\" brand=\"Acme\" model=\"AC-1200\"] — ohittaaksesi tallennetut tuotetiedot ja renderöidäksesi ehdoitta riippumatta sijoituspaikasta, ohittaen kelpoisuustarkistuksen. Käyttää joka tapauksessa samaa yllä olevaa näyttötila-asetusta. Vaatii myös, että \"Ota käyttöön\" on päällä yllä."
+
+#: admin/class-eggl-settings.php:411
+msgid "Show the EU legal-guarantee notice on product pages"
+msgstr "Näytä EU:n lakisääteinen takuuilmoitus tuotesivuilla"
+
+#: admin/class-eggl-settings.php:412
+msgid "Site-wide switch. Turn off to hide the notice everywhere, regardless of per-product settings."
+msgstr "Koko sivuston kytkin. Poista käytöstä piilottaaksesi ilmoituksen kaikkialta tuotekohtaisista asetuksista riippumatta."
+
+#: admin/class-eggl-settings.php:417
+msgid "Show the GARAN durability label for qualifying products"
+msgstr "Näytä GARAN-kestävyysmerkintä kelpoisille tuotteille"
+
+#: admin/class-eggl-settings.php:418
+msgid "Site-wide switch. Turn off to hide the GARAN label everywhere, even for products set up to show it. Set the manufacturer guarantee per product under Product data → EU Guarantee."
+msgstr "Koko sivuston kytkin. Poista käytöstä piilottaaksesi GARAN-merkinnän kaikkialta, myös tuotteilta, jotka on määritetty näyttämään se. Aseta valmistajan takuu tuotekohtaisesti kohdassa Tuotetiedot → EU Guarantee."
+
+#: admin/class-eggl-settings.php:423
+msgid "Show a \"Your legal guarantee rights\" sentence in the site header, on every page"
+msgstr "Näytä \"Lakisääteiset takuuoikeutesi\" -lause sivuston ylätunnisteessa jokaisella sivulla"
+
+#: admin/class-eggl-settings.php:424
+msgid "Automatically added as a menu item next to Home / Cart / Checkout — in the desktop, tablet, and mobile navigation alike. The harmonised legal-guarantee notice appears in a small preview on mouse roll-over, and in full on click or tap. Falls back to a standalone banner if no navigation menu can be resolved."
+msgstr "Lisätään automaattisesti valikkokohteeksi Etusivu / Ostoskori / Kassa -kohtien viereen — sekä työpöytä-, tabletti- että mobiilinavigaatiossa. Yhdenmukaistettu lakisääteinen takuuilmoitus näkyy pienenä esikatseluna hiiren viedessä kohteen päälle ja kokonaan napsautettaessa tai kosketettaessa. Jos navigaatiovalikkoa ei löydy, käytetään erillistä banneria."
+
+#: admin/class-eggl-settings.php:429
+msgid "Show the legal-guarantee notice on the Checkout page, under the \"Checkout\" heading"
+msgstr "Näytä lakisääteinen takuuilmoitus kassasivulla \"Kassa\"-otsikon alla"
+
+#: admin/class-eggl-settings.php:430
+msgid "Works with both the classic checkout shortcode and the block-based Checkout page."
+msgstr "Toimii sekä klassisen kassan lyhytkoodin että lohkopohjaisen kassasivun kanssa."
+
+#: admin/class-eggl-settings.php:435
+msgid "Add the notice to WooCommerce order confirmation emails"
+msgstr "Lisää ilmoitus WooCommercen tilausvahvistussähköposteihin"
+
+#: admin/class-eggl-settings.php:436
+msgid "Shown to the customer only (never in the admin's copy) on the processing, on-hold, and completed order emails, and on the customer invoice email."
+msgstr "Näytetään vain asiakkaalle (ei koskaan ylläpitäjän kopiossa) käsittelyssä olevan, odottavan ja valmiin tilauksen sähköposteissa sekä asiakkaan laskusähköpostissa."
+
+#: admin/class-eggl-settings.php:442
+msgid "Full notice graphic (embedded image)"
+msgstr "Täysi ilmoitusgrafiikka (upotettu kuva)"
+
+#: admin/class-eggl-settings.php:443
+msgid "Short text line with a link that opens the notice graphic"
+msgstr "Lyhyt tekstirivi, jossa on linkki ilmoituksen grafiikkaan"
+
+#: admin/class-eggl-settings.php:444
+msgid "Short text line, with the notice graphic sent as a file attachment"
+msgstr "Lyhyt tekstirivi, ilmoituksen grafiikka lähetetään liitetiedostona"
+
+#: admin/class-eggl-settings.php:446
+msgid "\"Full notice graphic\" is embedded directly in the email so it still shows if the recipient's mail client blocks remote images by default. \"Short text line\" keeps the email compact — the link opens the same official notice graphic in a new tab instead. \"Attachment\" keeps that same short text line but attaches the official notice graphic to the email as a file instead of linking or embedding it."
+msgstr "\"Täysi ilmoitusgrafiikka\" upotetaan suoraan sähköpostiin, joten se näkyy myös silloin, kun vastaanottajan sähköpostiohjelma estää etäkuvat oletuksena. \"Lyhyt tekstirivi\" pitää sähköpostin kompaktina — linkki avaa saman virallisen ilmoitusgrafiikan uudessa välilehdessä. \"Liitetiedosto\" säilyttää saman lyhyen tekstirivin, mutta liittää virallisen ilmoitusgrafiikan sähköpostiin tiedostona sen linkittämisen tai upottamisen sijaan."
+
+#: admin/class-eggl-settings.php:451
+msgid "Show a small \"Powered by GARAN Labs\" credit under the notice"
+msgstr "Näytä pieni \"GARAN Labsin tuottama\" -kredit ilmoituksen alla"
+
+#: admin/class-eggl-settings.php:452
+msgid "Off by default. Turn on only if you want to display the credit on your site."
+msgstr "Pois päältä oletuksena. Ota käyttöön vain, jos haluat näyttää kreditin sivustollasi."
+
+#: admin/class-eggl-settings.php:457
+msgid "Also delete all settings when the plugin is deleted"
+msgstr "Poista myös kaikki asetukset, kun lisäosa poistetaan"
+
+#: admin/class-eggl-settings.php:458
+msgid "Off by default — settings survive a delete/reinstall. Tick only for a clean removal."
+msgstr "Pois päältä oletuksena — asetukset säilyvät poiston/uudelleenasennuksen jälkeen. Ota käyttöön vain, jos haluat täysin puhtaan poiston."
+
+#: admin/class-eggl-vendor-uploads.php:20
+#: admin/class-eggl-vendor-uploads.php:21
+#: admin/views/eggl-vendor-uploads-page.php:11
+msgid "Vendor GARAN Labels"
+msgstr "Toimittajan GARAN-merkinnät"
+
+#: admin/class-eggl-vendor-uploads.php:43
+msgid "Select or upload the vendor GARAN label image"
+msgstr "Valitse tai lataa toimittajan GARAN-merkinnän kuva"
+
+#: admin/class-eggl-vendor-uploads.php:44
+msgid "Use this image"
+msgstr "Käytä tätä kuvaa"
+
+#: admin/class-eggl-product-fields.php:16
+msgid "EU Guarantee"
+msgstr "EU Guarantee"
+
+#: admin/class-eggl-product-fields.php:61
+msgid "EU guarantee applies"
+msgstr "EU-takuu koskee tätä tuotetta"
+
+#: admin/class-eggl-product-fields.php:62
+msgid "On for physical goods (B2C). Turn off for out-of-scope items (e.g. food)."
+msgstr "Käytössä fyysisille tuotteille (B2C). Poista käytöstä soveltamisalan ulkopuolisilta tuotteilta (esim. elintarvikkeet)."
+
+#: admin/class-eggl-product-fields.php:73
+msgid "Show GARAN label for this product"
+msgstr "Näytä GARAN-merkintä tälle tuotteelle"
+
+#: admin/class-eggl-product-fields.php:77
+msgid "Guarantee duration (whole years)"
+msgstr "Takuun kesto (kokonaisia vuosia)"
+
+#: admin/class-eggl-product-fields.php:80
+msgid "Only durations of more than 2 years qualify — enter 3 or more."
+msgstr "Vain yli 2 vuoden kestot kelpaavat — syötä 3 tai enemmän."
+
+#: admin/class-eggl-product-fields.php:84
+msgid "Brand/Trademark (producer)"
+msgstr "Merkki/tavaramerkki (valmistaja)"
+
+#: admin/class-eggl-product-fields.php:93
+msgid "Model identifier"
+msgstr "Mallitunniste"
+
+#: admin/class-eggl-product-fields.php:103
+msgid "I confirm that the producer offers this durability guarantee free of charge, that it covers the entire good, and that this information is available to me."
+msgstr "Vahvistan, että valmistaja tarjoaa tämän kestävyystakuun maksutta, että se kattaa koko tuotteen ja että tämä tieto on saatavillani."
+
+#: admin/class-eggl-product-fields.php:106
+msgid "Saved with this product’s Update/Publish button."
+msgstr "Tallentuu tämän tuotteen Päivitä/Julkaise-painikkeella."
+
+#: admin/class-eggl-product-fields.php:110
+msgid "Preview"
+msgstr "Esikatselu"
+
+#: admin/class-eggl-product-fields.php:118 public/class-eggl-frontend.php:1301
+msgid "GARAN durability label preview"
+msgstr "GARAN-kestävyysmerkinnän esikatselu"
+
+#: admin/class-eggl-product-fields.php:122
+msgid "This is exactly how the label will render in your storefront."
+msgstr "Näin merkintä näkyy tarkalleen verkkokaupassasi."
+
+#: admin/class-eggl-product-fields.php:123
+msgid "This label will not show on the frontend while \"Show GARAN label\" is off."
+msgstr "Tämä merkintä ei näy käyttöliittymässä, kun \"Näytä GARAN-merkintä\" on pois päältä."
+
+#: admin/views/eggl-settings-page.php:9
+msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
+msgstr "EU:n lakisääteinen takuuilmoitus ja GARAN-kestävyysmerkintä WooCommercelle"
+
+#: admin/views/eggl-settings-page.php:10
+msgid "Display the harmonised EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label on your product pages, in 24 languages. This plugin is a display helper and does not provide legal advice or guarantee compliance."
+msgstr "Näytä yhdenmukaistettu EU:n lakisääteinen takuuilmoitus (asetus (EU) 2025/1960) ja GARAN-kestävyysmerkintä tuotesivuillasi 24 kielellä. Tämä lisäosa on näyttöapuväline eikä anna oikeudellista neuvontaa tai takaa vaatimustenmukaisuutta."
+
+#: admin/views/eggl-settings-page.php:16
+msgid "Display"
+msgstr "Näyttö"
+
+#: admin/views/eggl-settings-page.php:69
+msgid "Save changes"
+msgstr "Tallenna muutokset"
+
+#: admin/views/eggl-vendor-uploads-page.php:12
+msgid "If a manufacturer or vendor already supplies you with a ready-made GARAN durability label image for a product, upload it here — it then replaces this plugin's own generated label everywhere it would normally show for that product (product page, checkout, cart, and order-confirmation emails). Leave products without one alone; they keep using the label generated from their Brand/Model/Duration fields."
+msgstr "Jos valmistaja tai toimittaja on jo toimittanut sinulle valmiin GARAN-kestävyysmerkinnän kuvan tuotteelle, lataa se tänne — se korvaa sen jälkeen tämän lisäosan itse luoman merkinnän kaikkialla, missä se normaalisti näkyisi kyseiselle tuotteelle (tuotesivu, kassa, ostoskori ja tilausvahvistussähköpostit). Jätä tuotteet, joilla ei ole kuvaa, ennalleen; ne käyttävät edelleen niiden merkki-/malli-/kestotietojen perusteella luotua merkintää."
+
+#: admin/views/eggl-vendor-uploads-page.php:16
+msgid "Vendor GARAN label image saved."
+msgstr "Toimittajan GARAN-merkinnän kuva tallennettu."
+
+#: admin/views/eggl-vendor-uploads-page.php:18
+msgid "Vendor GARAN label image removed — this product now uses the generated label again."
+msgstr "Toimittajan GARAN-merkinnän kuva poistettu — tämä tuote käyttää jälleen luotua merkintää."
+
+#: admin/views/eggl-vendor-uploads-page.php:20
+msgid "Could not save — choose both a product and an image."
+msgstr "Tallennus epäonnistui — valitse sekä tuote että kuva."
+
+#: admin/views/eggl-vendor-uploads-page.php:24
+msgid "If a product has both a vendor image here and its own Brand/Model/Duration filled in under Product data → EU Guarantee, the vendor image wins: it always shows in place of the generated label graphic, wherever the label would normally appear. The compact preview badge (before a shopper clicks to expand it) still shows the duration you entered there, if any — only the full label graphic is replaced."
+msgstr "Jos tuotteella on sekä toimittajan kuva tässä että omat merkki/malli/kesto-tiedot täytettynä kohdassa Tuotetiedot → EU Guarantee, toimittajan kuva voittaa: se näkyy aina luodun merkintägrafiikan sijaan, missä tahansa merkintä normaalisti näkyisi. Kompakti esikatselumerkki (ennen kuin ostaja napsauttaa laajentaakseen sen) näyttää edelleen sinne syöttämäsi keston, jos sellainen on — vain täysi merkinnän grafiikka korvataan."
+
+#: admin/views/eggl-vendor-uploads-page.php:29
+msgid "Upload a vendor label for a product"
+msgstr "Lataa toimittajan merkintä tuotteelle"
+
+#: admin/views/eggl-vendor-uploads-page.php:37
+#: admin/views/eggl-vendor-uploads-page.php:83
+msgid "Product"
+msgstr "Tuote"
+
+#: admin/views/eggl-vendor-uploads-page.php:40
+msgid "Search for a product…"
+msgstr "Hae tuotetta…"
+
+#: admin/views/eggl-vendor-uploads-page.php:46
+msgid "Label image"
+msgstr "Merkinnän kuva"
+
+#: admin/views/eggl-vendor-uploads-page.php:50
+msgid "Select or upload image"
+msgstr "Valitse tai lataa kuva"
+
+#: admin/views/eggl-vendor-uploads-page.php:51
+#: admin/views/eggl-vendor-uploads-page.php:105
+msgid "Remove"
+msgstr "Poista"
+
+#: admin/views/eggl-vendor-uploads-page.php:52
+msgid "Any image file from your Media Library. It will be shown as-is — full size in \"Full\" display mode, and inside the popup/nested panel in the other modes — in place of the generated label."
+msgstr "Mikä tahansa kuvatiedosto mediakirjastostasi. Se näytetään sellaisenaan — täydessä koossa \"Täysi\"-näyttötilassa ja ponnahdusikkuna-/sisäkkäispaneelissa muissa tiloissa — luodun merkinnän sijaan."
+
+#: admin/views/eggl-vendor-uploads-page.php:57
+msgid "Duration (years)"
+msgstr "Kesto (vuosina)"
+
+#: admin/views/eggl-vendor-uploads-page.php:62
+msgid "Optional — only used for the compact preview badge shown before a shopper clicks to see the full image (e.g. \"5 | GARAN\"). Doesn't require also filling in this product's own Duration/confirmation fields under Product data → EU Guarantee. Leave blank to leave that number off the badge."
+msgstr "Valinnainen — käytetään vain kompaktissa esikatselumerkissä, joka näkyy ennen kuin ostaja napsauttaa nähdäkseen koko kuvan (esim. \"5 | GARAN\"). Ei vaadi myös tämän tuotteen omien Kesto/vahvistus-kenttien täyttämistä kohdassa Tuotetiedot → EU Guarantee. Jätä tyhjäksi, jos et halua näyttää lukua merkissä."
+
+#: admin/views/eggl-vendor-uploads-page.php:66
+msgid "Save vendor label for this product"
+msgstr "Tallenna toimittajan merkintä tälle tuotteelle"
+
+#: admin/views/eggl-vendor-uploads-page.php:73
+msgid "Products currently using a vendor label"
+msgstr "Tuotteet, joilla on tällä hetkellä toimittajan merkintä"
+
+#: admin/views/eggl-vendor-uploads-page.php:77
+msgid "None yet."
+msgstr "Ei vielä yhtään."
+
+#: admin/views/eggl-vendor-uploads-page.php:82
+msgid "Image"
+msgstr "Kuva"
+
+#: admin/views/eggl-vendor-uploads-page.php:84
+msgid "Badge duration"
+msgstr "Merkin kesto"
+
+#: admin/views/eggl-vendor-uploads-page.php:104
+msgid "Remove this vendor label? The product will go back to the generated label."
+msgstr "Poistetaanko tämä toimittajan merkintä? Tuote palaa käyttämään luotua merkintää."
+
+#: admin/views/eggl-vendor-uploads-page.php:121
+msgid "&laquo; Previous"
+msgstr "&laquo; Edellinen"
+
+#: admin/views/eggl-vendor-uploads-page.php:122
+msgid "Next &raquo;"
+msgstr "Seuraava &raquo;"
+
+#: blocks/notice/edit.js:20
+msgid "EU Guarantee Notice (rendered on the front end)"
+msgstr "EU Guarantee Notice (näkyy käyttöliittymässä)"
+
+#: blocks/garan/edit.js:70
+msgid "Use this product's saved EU Guarantee data"
+msgstr "Käytä tämän tuotteen tallennettuja EU Guarantee -tietoja"
+
+#: blocks/garan/edit.js:86
+msgid "Duration, brand, and model are pulled from this product's saved EU Guarantee data (Product data → EU Guarantee tab) when this block renders on that product. Only shows if the product qualifies. No preview here — check the front end after publishing, or turn this off to set your own values with a live preview."
+msgstr "Kesto, merkki ja malli haetaan tämän tuotteen tallennetuista EU Guarantee -tiedoista (Tuotetiedot → EU Guarantee -välilehti), kun tämä lohko renderöityy kyseisellä tuotteella. Näkyy vain, jos tuote täyttää ehdot. Ei esikatselua tässä — tarkista käyttöliittymästä julkaisun jälkeen, tai poista tämä käytöstä syöttääksesi omat arvosi reaaliaikaisella esikatselulla."
+
+#: blocks/garan/edit.js:104
+msgid "Guarantee duration (years)"
+msgstr "Takuun kesto (vuosina)"
+
+#: blocks/garan/edit.js:113
+msgid "Brand/Trademark"
+msgstr "Merkki/tavaramerkki"
+
