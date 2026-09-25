@@ -52,7 +52,6 @@
 #eggl_guarantee_data .eggl-field label{font-weight:600}
 #eggl_guarantee_data .eggl-field .description{margin:4px 0 0 !important;color:#666;display:block;clear:both}
 #eggl_guarantee_data .eggl-field--checkbox{display:flex;align-items:flex-start;gap:0;font-weight:400}
-#eggl_guarantee_data .eggl-field--confirm{max-width:420px}
 
 #eggl_guarantee_data .eggl-field__input-wrap{position:relative;max-width:380px}
 #eggl_guarantee_data .eggl-field__input-wrap input{padding-right:52px}
@@ -61,3 +60,12 @@
 #eggl_guarantee_data .eggl-garan-preview{border:1px solid #ccd0d4;border-radius:8px;overflow:hidden;background:#fff;transition:opacity .15s ease}
 #eggl_guarantee_data .eggl-garan-preview.is-off{opacity:.45}
 #eggl_guarantee_data .eggl-garan-preview svg{display:block;width:100%;height:auto}
+
+/* Per-variation GARAN fields + preview (Variations tab). */
+.eggl-variation-fields{clear:both;border-top:1px solid #eee;margin-top:8px;padding-top:4px}
+.eggl-variation-fields .eggl-variation-preview{max-width:280px}
+.eggl-variation-fields .eggl-garan-editor__preview-title{font-weight:600;margin:0 0 6px}
+.eggl-variation-fields .eggl-garan-editor__preview-note{color:#b32d2e;font-size:12px;margin:4px 0 0}
+.eggl-variation-fields .eggl-garan-preview{border:1px solid #ccd0d4;border-radius:8px;overflow:hidden;background:#fff;transition:opacity .15s ease}
+.eggl-variation-fields .eggl-garan-preview.is-off{opacity:.45}
+.eggl-variation-fields .eggl-garan-preview svg{display:block;width:100%;height:auto}

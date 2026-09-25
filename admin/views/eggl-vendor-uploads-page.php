@@ -59,7 +59,7 @@ if (!defined('ABSPATH')) exit;
             <label class="eggl-dim-field">
               <input type="number" name="eggl_vendor_years" id="eggl_vendor_years" min="1" step="1">
             </label>
-            <p class="description"><?php echo esc_html__('Optional — only used for the compact preview badge shown before a shopper clicks to see the full image (e.g. "5 | GARAN"). Doesn\'t require also filling in this product\'s own Duration/confirmation fields under Product data → EU Guarantee. Leave blank to leave that number off the badge.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
+            <p class="description"><?php echo esc_html__('Optional — only used for the compact preview badge shown before a shopper clicks to see the full image (e.g. "5 | GARAN"). Doesn\'t require also filling in this product\'s own Duration field under Product data → EU Guarantee. Leave blank to leave that number off the badge.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
           </div>
         </div>
 
@@ -98,7 +98,7 @@ if (!defined('ABSPATH')) exit;
               ?>
               <tr>
                 <td><?php echo $eggl_thumb ? $eggl_thumb : '—'; ?></td>
-                <td><a href="<?php echo esc_url(get_edit_post_link($eggl_p->ID)); ?>"><?php echo esc_html(get_the_title($eggl_p)); ?></a></td>
+                <td><a href="<?php echo esc_url(get_edit_post_link($eggl_p->post_type === 'product_variation' ? $eggl_p->post_parent : $eggl_p->ID)); ?>"><?php echo esc_html(get_the_title($eggl_p)); ?></a></td>
                 <td><?php echo $eggl_badge_years ? esc_html($eggl_badge_years) : '—'; ?></td>
                 <td><a href="<?php echo esc_url($eggl_remove_url); ?>" class="eggl-vendor-image-remove"
                        onclick="return confirm('<?php echo esc_js(__('Remove this vendor label? The product will go back to the generated label.', 'garanlabs-eu-guarantee-notice-durability-labels')); ?>');">

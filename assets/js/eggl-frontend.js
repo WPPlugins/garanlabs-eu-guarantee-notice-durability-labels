@@ -72,6 +72,31 @@
     }
   });
 
+  // Variable products: swap the GARAN label to the chosen variation's (see
+  // EGGL_Frontend::render_garan()). WooCommerce fires these as jQuery events.
+  function showGaran(form, variationId) {
+    var scope = (form.closest && form.closest('.product')) || document;
+    var wrap = scope.querySelector('[data-eggl-garan-variations]') || document.querySelector('[data-eggl-garan-variations]');
+    if (!wrap) return;
+    var current = wrap.querySelector('[data-eggl-garan-current]');
+    var tpl = variationId
+      ? wrap.querySelector('template[data-eggl-garan-variation="' + variationId + '"]')
+      : null;
+    if (!tpl) tpl = wrap.querySelector('template[data-eggl-garan-default]');
+    if (!current || !tpl) return;
+    current.innerHTML = tpl.innerHTML;
+  }
+
+  if (window.jQuery) {
+    window.jQuery(document)
+      .on('found_variation', '.variations_form', function (e, variation) {
+        showGaran(this, variation && variation.variation_id);
+      })
+      .on('reset_data', '.variations_form', function () {
+        showGaran(this, 0);
+      });
+  }
+
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') return;
     var open = document.querySelector('[data-eggl-modal]:not([hidden])');

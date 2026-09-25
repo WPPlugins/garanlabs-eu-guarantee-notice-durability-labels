@@ -28,6 +28,8 @@ class EGGL_Core {
         $this->loader->add_action('woocommerce_product_data_panels', $fields, 'render_panel');
         $this->loader->add_action('admin_enqueue_scripts', $fields, 'enqueue_assets');
         $this->loader->add_action('woocommerce_process_product_meta', $fields, 'save');
+        $this->loader->add_action('woocommerce_product_after_variable_attributes', $fields, 'render_variation_fields', 10, 3);
+        $this->loader->add_action('woocommerce_save_product_variation', $fields, 'save_variation', 10, 2);
 
         $vendor_uploads = new EGGL_Vendor_Uploads();
         $this->loader->add_action('admin_menu', $vendor_uploads, 'register_menu');

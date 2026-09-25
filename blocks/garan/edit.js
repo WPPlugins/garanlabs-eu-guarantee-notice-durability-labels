@@ -23,9 +23,9 @@
 		if (!container.hasChildNodes()) {
 			container.innerHTML = window.EGGL_GARAN_TEMPLATE;
 			// Capture the design's own placeholders once, so clearing a field can restore them.
-			var brandEl = container.querySelector('#eggl-svg-brand');
-			var modelEl = container.querySelector('#eggl-svg-model');
-			var yearsEl = container.querySelector('#eggl-svg-years');
+			var brandEl = container.querySelector('[data-eggl-svg="brand"]');
+			var modelEl = container.querySelector('[data-eggl-svg="model"]');
+			var yearsEl = container.querySelector('[data-eggl-svg="years"]');
 			container._egglDefaults = {
 				brand: brandEl ? brandEl.innerHTML : '',
 				model: modelEl ? modelEl.innerHTML : '',
@@ -34,9 +34,9 @@
 		}
 
 		var defaults = container._egglDefaults || { brand: '', model: '', years: '' };
-		var brandEl = container.querySelector('#eggl-svg-brand');
-		var modelEl = container.querySelector('#eggl-svg-model');
-		var yearsEl = container.querySelector('#eggl-svg-years');
+		var brandEl = container.querySelector('[data-eggl-svg="brand"]');
+		var modelEl = container.querySelector('[data-eggl-svg="model"]');
+		var yearsEl = container.querySelector('[data-eggl-svg="years"]');
 
 		if (brandEl) {
 			if (attributes.brand) brandEl.textContent = attributes.brand;

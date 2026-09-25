@@ -56,7 +56,7 @@ class EGGL_Vendor_Uploads {
             $attachment_id = isset($_POST['eggl_vendor_image_id']) ? absint($_POST['eggl_vendor_image_id']) : 0;
             $years         = isset($_POST['eggl_vendor_years']) ? absint($_POST['eggl_vendor_years']) : 0;
 
-            if ($product_id && $attachment_id && get_post_type($product_id) === 'product'
+            if ($product_id && $attachment_id && in_array(get_post_type($product_id), ['product', 'product_variation'], true)
                 && wp_attachment_is_image($attachment_id)) {
                 update_post_meta($product_id, self::META_KEY, $attachment_id);
 
@@ -98,7 +98,7 @@ class EGGL_Vendor_Uploads {
         $eggl_paged = isset($_GET['eggl_paged']) ? max(1, absint($_GET['eggl_paged'])) : 1;
 
         $eggl_query = new WP_Query([
-            'post_type'      => 'product',
+            'post_type'      => ['product', 'product_variation'],
             'post_status'    => 'any',
             'posts_per_page' => self::PER_PAGE,
             'paged'          => $eggl_paged,

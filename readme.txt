@@ -1,10 +1,10 @@
 === EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce ===
 Contributors: garanlabs
-Tags: legal guarantee, consumer rights, garan, durability label, guarantee notice
+Tags: legal guarantee, warranty, garan, durability label, guarantee notice
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.9.2
+Stable tag: 1.9.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -38,6 +38,7 @@ EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce is an indepen
 **GARAN Durability Label (Annex II)**
 
 * Appears automatically for any product with a manufacturer guarantee of **3 years or more**, configured in a dedicated **"EU Guarantee" product data tab** (duration in whole years, Brand/Trademark, Model identifier) — with inline help text on the eligibility threshold and a live label preview as you type.
+* **Variable product support**: each variation can override the GARAN label from its own panel on the Variations tab (show/hide, duration, Brand/Trademark, Model identifier), with its own live preview — any field left blank uses the parent product's value. On the product page the label switches as the shopper picks a variation, and cart, checkout, and order emails show each ordered variation's own label.
 * **Artwork-fit safeguards** so long Brand/Trademark or Model text never breaks the label design: a 40-character cap enforced both in the editor (with a live counter) and on save, plus automatic font-shrinking with ellipsis truncation when the compact label graphic is rendered for order emails.
 * Rendered from **vector SVG** artwork, so it stays sharp at any size, with a site-wide adjustable badge width.
 * Same three display modes (Popup / Full / Nested) and the same 7 position choices as the notice, set independently per widget.
@@ -46,7 +47,7 @@ EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce is an indepen
 * Manual placement via the `[eu_garan]` shortcode (optionally overriding years/brand/model explicitly, e.g. `[eu_garan years="5" brand="Acme" model="AC-1200"]`, which skips the eligibility check) or the "GARAN Label" Gutenberg block, with its own live preview in the editor.
 * Links through to the official **Your Europe** commercial-durability-guarantee information page.
 * Site-wide enable/disable toggle independent of per-product settings.
-* **Vendor GARAN label image upload**: if a manufacturer or vendor already supplies you with a ready-made GARAN durability label image for a product, upload it on the dedicated **"Vendor GARAN Labels"** admin page (under EU Guarantee & GARAN) — it then replaces the generated label everywhere it would normally show for that product: product page, checkout, cart, shortcode/block, and order-confirmation emails (link, embedded, and attachment formats alike). Qualifies the product on its own, with no need to also fill in its Duration/Brand/Model/confirmation fields — an optional "Duration (years)" field on the same page fills in just the compact preview badge's number.
+* **Vendor GARAN label image upload**: if a manufacturer or vendor already supplies you with a ready-made GARAN durability label image for a product, upload it on the dedicated **"Vendor GARAN Labels"** admin page (under EU Guarantee & GARAN) — it then replaces the generated label everywhere it would normally show for that product: product page, checkout, cart, shortcode/block, and order-confirmation emails (link, embedded, and attachment formats alike). Qualifies the product on its own, with no need to also fill in its Duration/Brand/Model fields — an optional "Duration (years)" field on the same page fills in just the compact preview badge's number.
 
 **Under the hood**
 
@@ -112,6 +113,13 @@ Yes. If a manufacturer or vendor already supplies a ready-made GARAN label graph
 5. Upload a vendor label for a product
 
 == Changelog ==
+
+= 1.9.3 =
+* Added GARAN label support for product variations: per-variation show/hide, duration, Brand/Trademark and Model identifier fields with a live preview, inheriting the parent product's values when left blank.
+* The product-page label now switches to the selected variation's label.
+* Fixed the GARAN label missing from order emails (and their label links) for variation items; cart and checkout now use each variation's own label.
+* Vendor GARAN label images can now be assigned to individual variations, and a parent product's image applies to its variations.
+* Removed the producer-confirmation checkbox from the EU Guarantee tab — a product now qualifies with "Show GARAN label" on and a duration of 3 years or more.
 
 = 1.9.2 =
 * Automatic translation added

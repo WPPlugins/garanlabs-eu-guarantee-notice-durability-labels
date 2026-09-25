@@ -2,7 +2,7 @@
 /**
  * Plugin Name: EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce
  * Description: Add the official EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label to WooCommerce — product pages, checkout, and order emails, in 24 EU languages.
- * Version: 1.9.2
+ * Version: 1.9.3
  * Author: GARAN Labs
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -15,7 +15,7 @@
 
 if (!defined('ABSPATH')) exit;
 
-define('EGGL_VERSION', '1.9.2');
+define('EGGL_VERSION', '1.9.3');
 define('EGGL_FILE', __FILE__);
 define('EGGL_PATH', plugin_dir_path(__FILE__));
 define('EGGL_URL', plugin_dir_url(__FILE__));

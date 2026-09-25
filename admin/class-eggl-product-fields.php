@@ -45,13 +45,6 @@ class EGGL_Product_Fields {
         $brand      = $pid ? (string) get_post_meta($pid, '_eggl_brand', true) : '';
         $model      = $pid ? (string) get_post_meta($pid, '_eggl_model', true) : '';
 
-        $confirmed = $pid ? get_post_meta($pid, '_eggl_confirmed', true) : '';
-        if ($confirmed === '' && $pid) {
-            // Back-compat: pre-1.1 installs recorded this as two separate checkboxes.
-            $confirmed = (get_post_meta($pid, '_eggl_manufacturer_free', true) === 'yes'
-                && get_post_meta($pid, '_eggl_covers_whole', true) === 'yes') ? 'yes' : '';
-        }
-
         ?>
         <div id="<?php echo esc_attr(self::PANEL_ID); ?>" class="panel woocommerce_options_panel">
             <div class="options_group">
@@ -65,7 +58,7 @@ class EGGL_Product_Fields {
                 ?>
             </div>
 
-            <div class="eggl-garan-editor" data-eggl-editor>
+            <div class="eggl-garan-editor" data-eggl-editor data-eggl-parent-editor>
                 <div class="eggl-garan-editor__form">
                     <label class="eggl-field eggl-field--checkbox">
                         <input type="checkbox" name="_eggl_show_garan" value="yes" data-eggl-input="show_garan"
@@ -97,11 +90,6 @@ class EGGL_Product_Fields {
                             <span class="eggl-field__count" data-eggl-count="model"><?php echo esc_html(mb_strlen($model)); ?>/40</span>
                         </div>
                     </div>
-
-                    <label class="eggl-field eggl-field--checkbox eggl-field--confirm">
-                        <input type="checkbox" name="_eggl_confirmed" value="yes" data-eggl-input="confirmed" <?php checked($confirmed, 'yes'); ?>>
-                        <?php esc_html_e('I confirm that the producer offers this durability guarantee free of charge, that it covers the entire good, and that this information is available to me.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?>
-                    </label>
 
                     <p class="eggl-garan-editor__hint"><?php esc_html_e('Saved with this product’s Update/Publish button.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
                 </div>
@@ -144,39 +132,163 @@ class EGGL_Product_Fields {
         $model = isset($_POST['_eggl_model']) ? sanitize_text_field(wp_unslash($_POST['_eggl_model'])) : '';
         update_post_meta($post_id, '_eggl_model', mb_substr($model, 0, 40));
 
-        update_post_meta($post_id, '_eggl_confirmed', isset($_POST['_eggl_confirmed']) ? 'yes' : 'no');
+    }
+
+    /**
+     * Per-variation overrides, shown inside each variation's panel on the Variations tab.
+     * Every field is optional: left blank (or "Same as parent product"), the variation
+     * inherits the parent product's EU Guarantee tab value — see meta().
+     */
+    public function render_variation_fields($loop, $variation_data, $variation) {
+        $vid = is_object($variation) ? (int) $variation->ID : 0;
+
+        $show_garan = $vid ? (string) get_post_meta($vid, '_eggl_show_garan', true) : '';
+        $months     = $vid ? intval(get_post_meta($vid, '_eggl_manufacturer_months', true)) : 0;
+        $years      = $months > 0 ? (int) round($months / 12) : '';
+        $brand      = $vid ? (string) get_post_meta($vid, '_eggl_brand', true) : '';
+        $model      = $vid ? (string) get_post_meta($vid, '_eggl_model', true) : '';
+        $inherit    = __('Inherited from the parent product when blank', 'garanlabs-eu-guarantee-notice-durability-labels');
+        ?>
+        <div class="eggl-variation-fields" data-eggl-editor data-eggl-variation>
+            <p class="form-row form-row-full"><strong><?php esc_html_e('EU Guarantee — GARAN label', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></strong></p>
+            <?php
+            woocommerce_wp_select([
+                'id'            => "_eggl_variation_show_garan_{$loop}",
+                'name'          => "_eggl_variation_show_garan[{$loop}]",
+                'label'         => __('GARAN label', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                'value'         => in_array($show_garan, ['yes', 'no'], true) ? $show_garan : '',
+                'options'       => [
+                    ''    => __('Same as parent product', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                    'yes' => __('Show for this variation', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                    'no'  => __('Hide for this variation', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                ],
+                'custom_attributes' => ['data-eggl-input' => 'show_garan'],
+                'wrapper_class' => 'form-row form-row-first',
+            ]);
+            woocommerce_wp_text_input([
+                'id'                => "_eggl_variation_years_{$loop}",
+                'name'              => "_eggl_variation_years[{$loop}]",
+                'label'             => __('Guarantee duration (whole years)', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                'type'              => 'number',
+                'value'             => $years,
+                'placeholder'       => $inherit,
+                'custom_attributes' => ['min' => 3, 'step' => 1, 'data-eggl-input' => 'years'],
+                'wrapper_class'     => 'form-row form-row-last',
+            ]);
+            woocommerce_wp_text_input([
+                'id'                => "_eggl_variation_brand_{$loop}",
+                'name'              => "_eggl_variation_brand[{$loop}]",
+                'label'             => __('Brand/Trademark (producer)', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                'value'             => $brand,
+                'placeholder'       => $inherit,
+                'custom_attributes' => ['maxlength' => 40, 'data-eggl-input' => 'brand'],
+                'wrapper_class'     => 'form-row form-row-first',
+            ]);
+            woocommerce_wp_text_input([
+                'id'                => "_eggl_variation_model_{$loop}",
+                'name'              => "_eggl_variation_model[{$loop}]",
+                'label'             => __('Model identifier', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                'value'             => $model,
+                'placeholder'       => $inherit,
+                'custom_attributes' => ['maxlength' => 40, 'data-eggl-input' => 'model'],
+                'wrapper_class'     => 'form-row form-row-last',
+            ]);
+            ?>
+            <div class="form-row form-row-full eggl-variation-preview">
+                <p class="eggl-garan-editor__preview-title"><?php esc_html_e('Preview', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
+                <div class="eggl-garan-preview" data-eggl-preview>
+                    <?php
+                    // Placeholders only — eggl-admin-product.js fills in this variation's values,
+                    // falling back to the parent's (live) EU Guarantee tab fields when blank.
+                    echo EGGL_Frontend::garan_svg_markup('', '', '', true, __('GARAN durability label preview', 'garanlabs-eu-guarantee-notice-durability-labels'));
+                    ?>
+                </div>
+                <p class="eggl-garan-editor__preview-note" data-eggl-hidden-note hidden><?php esc_html_e('This label will not show on the frontend for this variation.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
+            </div>
+        </div>
+        <?php
+    }
+
+    /** Saves render_variation_fields(). Blank values delete the variation's own meta so it falls back to the parent's. */
+    public function save_variation($variation_id, $i) {
+        // Nonce already verified by WooCommerce's save_variations AJAX handler / product save.
+        // phpcs:disable WordPress.Security.NonceVerification.Missing
+        $show = isset($_POST['_eggl_variation_show_garan'][$i]) ? sanitize_key(wp_unslash($_POST['_eggl_variation_show_garan'][$i])) : '';
+        $this->update_or_delete($variation_id, '_eggl_show_garan', in_array($show, ['yes', 'no'], true) ? $show : '');
+
+        $years = isset($_POST['_eggl_variation_years'][$i]) ? max(0, intval(wp_unslash($_POST['_eggl_variation_years'][$i]))) : 0;
+        $this->update_or_delete($variation_id, '_eggl_manufacturer_months', $years > 0 ? $years * 12 : '');
+
+        $brand = isset($_POST['_eggl_variation_brand'][$i]) ? sanitize_text_field(wp_unslash($_POST['_eggl_variation_brand'][$i])) : '';
+        $this->update_or_delete($variation_id, '_eggl_brand', mb_substr($brand, 0, 40));
+
+        $model = isset($_POST['_eggl_variation_model'][$i]) ? sanitize_text_field(wp_unslash($_POST['_eggl_variation_model'][$i])) : '';
+        $this->update_or_delete($variation_id, '_eggl_model', mb_substr($model, 0, 40));
+
+        // phpcs:enable WordPress.Security.NonceVerification.Missing
+    }
+
+    private function update_or_delete($post_id, $key, $value) {
+        if ($value === '') {
+            delete_post_meta($post_id, $key);
+        } else {
+            update_post_meta($post_id, $key, $value);
+        }
+    }
+
+    /**
+     * Reads $key for $product — for a variation, its own value if set, otherwise the
+     * parent product's, so variations without their own overrides behave exactly like
+     * their parent (EU Guarantee tab data, vendor label image, etc.).
+     */
+    private static function meta($product, $key) {
+        $pid   = is_object($product) ? $product->get_id() : intval($product);
+        $value = get_post_meta($pid, $key, true);
+        if ($value === '' || $value === false) {
+            $parent_id = self::parent_id($pid);
+            if ($parent_id) $value = get_post_meta($parent_id, $key, true);
+        }
+        return $value;
+    }
+
+    /** Parent product id when $pid is a variation, otherwise 0. */
+    private static function parent_id($pid) {
+        if (!$pid || get_post_type($pid) !== 'product_variation') return 0;
+        return (int) wp_get_post_parent_id($pid);
     }
 
     /** EU guarantee applies everywhere unless excluded per-product. */
     public static function applies($product) {
-        $pid = is_object($product) ? $product->get_id() : intval($product);
-        return get_post_meta($pid, '_eggl_applies', true) !== 'no';
+        return self::meta($product, '_eggl_applies') !== 'no';
     }
 
-    /** Qualified for GARAN = shown, confirmed, > 24 months (> 2 years). Returns months or 0. */
+    /** Qualified for GARAN = shown and > 24 months (> 2 years). Returns months or 0. */
     public static function qualified_months($product) {
         $pid = is_object($product) ? $product->get_id() : intval($product);
 
-        if (get_post_meta($pid, '_eggl_show_garan', true) === 'no') return 0;
+        if (self::meta($pid, '_eggl_show_garan') === 'no') return 0;
 
-        $confirmed_meta = get_post_meta($pid, '_eggl_confirmed', true);
-        if ($confirmed_meta === '') {
-            // Back-compat: pre-1.1 installs recorded this as two separate checkboxes.
-            $confirmed = get_post_meta($pid, '_eggl_manufacturer_free', true) === 'yes'
-                && get_post_meta($pid, '_eggl_covers_whole', true) === 'yes';
-        } else {
-            $confirmed = $confirmed_meta === 'yes';
-        }
-        if (!$confirmed) return 0;
-
-        $months = intval(get_post_meta($pid, '_eggl_manufacturer_months', true));
+        $months = intval(self::meta($pid, '_eggl_manufacturer_months'));
         return ($months > 24) ? $months : 0;
+    }
+
+    /** Brand/Trademark shown on $product's label: its own (or, for a variation, its parent's) field, else the "brand" attribute, else the site name. */
+    public static function brand($product) {
+        $product = is_object($product) ? $product : wc_get_product(intval($product));
+        if (!$product) return get_bloginfo('name');
+        return self::meta($product, '_eggl_brand') ?: ($product->get_attribute('brand') ?: get_bloginfo('name'));
+    }
+
+    /** Model identifier shown on $product's label: its own (or, for a variation, its parent's) field, else the product name. */
+    public static function model($product) {
+        $product = is_object($product) ? $product : wc_get_product(intval($product));
+        if (!$product) return '';
+        return self::meta($product, '_eggl_model') ?: $product->get_name();
     }
 
     /** Vendor-supplied GARAN label image attachment id for $product (from the "Vendor GARAN Labels" admin page), or 0 if none has been uploaded. */
     public static function vendor_image_id($product) {
-        $pid = is_object($product) ? $product->get_id() : intval($product);
-        return (int) get_post_meta($pid, '_eggl_vendor_garan_image_id', true);
+        return (int) self::meta($product, '_eggl_vendor_garan_image_id');
     }
 
     /** Vendor-supplied GARAN label image URL for $product, or '' if none is set/the attachment no longer exists. When set, this replaces the plugin's own generated label graphic for that product everywhere it would otherwise render. */
@@ -197,12 +309,11 @@ class EGGL_Product_Fields {
 
     /**
      * Whole-years duration set directly on the "Vendor GARAN Labels" admin page, for the
-     * compact trigger badge only — independent of this product's own Duration/confirmation
-     * fields (qualified_months()), so a vendor image can be used without also completing that
+     * compact trigger badge only — independent of this product's own Duration
+     * field (qualified_months()), so a vendor image can be used without also completing that
      * separate workflow. Returns 0 if unset.
      */
     public static function vendor_years($product) {
-        $pid = is_object($product) ? $product->get_id() : intval($product);
-        return (int) get_post_meta($pid, '_eggl_vendor_garan_years', true);
+        return (int) self::meta($product, '_eggl_vendor_garan_years');
     }
 }

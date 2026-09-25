@@ -75,8 +75,10 @@ class EGGL_Frontend {
      * assets/official/garan-full.svg — if that file's text elements change,
      * update the anchor strings below to match.
      *
-     * @param bool $with_ids Add ids to the three editable text elements so the
-     *                       product-edit admin preview can update them live via JS.
+     * @param bool $with_ids Mark the three editable text elements (data-eggl-svg="brand|model|years")
+     *                       so the admin/block-editor previews can update them live via JS. Data
+     *                       attributes rather than ids, since a variable product's edit screen
+     *                       shows one preview per variation.
      */
     public static function garan_svg_markup($brand = '', $model = '', $years = '', $with_ids = false, $aria_label = '') {
         static $template = null;
@@ -97,7 +99,7 @@ class EGGL_Frontend {
 
         $svg = str_replace(
             '<text class="cls-5" transform="translate(6.32 74.52)">',
-            '<text class="cls-5" transform="translate(6.32 74.52)"' . ($with_ids ? ' id="eggl-svg-brand"' : '') . '>',
+            '<text class="cls-5" transform="translate(6.32 74.52)"' . ($with_ids ? ' data-eggl-svg="brand"' : '') . '>',
             $svg
         );
         if ($brand !== '') {
@@ -110,7 +112,7 @@ class EGGL_Frontend {
 
         $svg = str_replace(
             '<text class="cls-5" transform="translate(196.75 74.52)">',
-            '<text class="cls-5" transform="translate(196.75 74.52)"' . ($with_ids ? ' id="eggl-svg-model"' : '') . '>',
+            '<text class="cls-5" transform="translate(196.75 74.52)"' . ($with_ids ? ' data-eggl-svg="model"' : '') . '>',
             $svg
         );
         if ($model !== '') {
@@ -119,7 +121,7 @@ class EGGL_Frontend {
 
         $svg = str_replace(
             '<text class="cls-3" transform="translate(5.07 150.57)">',
-            '<text class="cls-3" transform="translate(5.07 150.57)"' . ($with_ids ? ' id="eggl-svg-years"' : '') . '>',
+            '<text class="cls-3" transform="translate(5.07 150.57)"' . ($with_ids ? ' data-eggl-svg="years"' : '') . '>',
             $svg
         );
         // See the matching comment in garan_nested_svg_markup(): never leave the template's
@@ -424,8 +426,8 @@ class EGGL_Frontend {
 
             $items[$product_id] = [
                 'years'              => $months ? max(1, (int) round($months / 12)) : (EGGL_Product_Fields::vendor_years($product) ?: ''),
-                'brand'              => get_post_meta($product_id, '_eggl_brand', true) ?: ($product->get_attribute('brand') ?: get_bloginfo('name')),
-                'model'              => get_post_meta($product_id, '_eggl_model', true) ?: $product->get_name(),
+                'brand'              => EGGL_Product_Fields::brand($product),
+                'model'              => EGGL_Product_Fields::model($product),
                 'vendor_image_src'   => $vendor_image_src,
                 'vendor_image_path'  => EGGL_Product_Fields::vendor_image_path($product),
             ];
@@ -816,8 +818,8 @@ class EGGL_Frontend {
 
         $width = isset($_GET['w']) ? max(40, min(1000, absint($_GET['w']))) : 160;
         $years = max(1, (int) round($months / 12));
-        $brand = get_post_meta($product_id, '_eggl_brand', true) ?: ($product->get_attribute('brand') ?: get_bloginfo('name'));
-        $model = get_post_meta($product_id, '_eggl_model', true) ?: $product->get_name();
+        $brand = EGGL_Product_Fields::brand($product);
+        $model = EGGL_Product_Fields::model($product);
 
         $rendered = $this->garan_render_email_png($brand, $model, $years, $width);
         if ($rendered === false) {
@@ -865,8 +867,8 @@ class EGGL_Frontend {
         }
 
         $years = max(1, (int) round($months / 12));
-        $brand = get_post_meta($product_id, '_eggl_brand', true) ?: ($product->get_attribute('brand') ?: get_bloginfo('name'));
-        $model = get_post_meta($product_id, '_eggl_model', true) ?: $product->get_name();
+        $brand = EGGL_Product_Fields::brand($product);
+        $model = EGGL_Product_Fields::model($product);
         $aria  = EGGL_I18N::t('s_label_aria_full');
 
         $svg = self::garan_svg_markup($brand, $model, $years, false, $aria);
@@ -1134,23 +1136,58 @@ class EGGL_Frontend {
     public function render_garan() {
         global $product;
         if (!$product) return;
-        if (!EGGL_Product_Fields::applies($product)) return; // out of scope (e.g. food)
         if (get_option('eggl_enable_garan', 'yes') !== 'yes') return; // site-wide switch
+
+        if (!$product->is_type('variable')) {
+            $html = $this->product_garan_html($product, $product->get_id());
+            if ($html === '') return;
+            echo $html; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in eggl-garan.php
+            $this->maybe_render_credit();
+            return;
+        }
+
+        // Variable product: the parent's label shows until a variation is chosen, then
+        // assets/js/eggl-frontend.js swaps in that variation's pre-rendered label (its own
+        // overrides, falling back to the parent's EU Guarantee data — see
+        // EGGL_Product_Fields::meta()), or hides it if the variation doesn't qualify.
+        $default    = $this->product_garan_html($product, $product->get_id());
+        $variations = [];
+        foreach ($product->get_children() as $variation_id) {
+            $variation = wc_get_product($variation_id);
+            if (!$variation || !$variation->variation_is_visible()) continue;
+            $variations[(int) $variation_id] = $this->product_garan_html($variation, (int) $variation_id);
+        }
+        if ($default === '' && !array_filter($variations, 'strlen')) return;
+
+        echo '<div class="eggl-garan-variations" data-eggl-garan-variations>';
+        echo '<div data-eggl-garan-current>' . $default . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+        echo '<template data-eggl-garan-default>' . $default . '</template>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+        foreach ($variations as $variation_id => $html) {
+            echo '<template data-eggl-garan-variation="' . esc_attr($variation_id) . '">' . $html . '</template>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+        }
+        echo '</div>';
+        $this->maybe_render_credit();
+    }
+
+    /** Product-page GARAN label HTML for $product (a simple product, variable parent or variation), or '' if it doesn't qualify. */
+    private function product_garan_html($product, $uid) {
+        if (!EGGL_Product_Fields::applies($product)) return ''; // out of scope (e.g. food)
 
         $eggl_vendor_image_src = EGGL_Product_Fields::vendor_image_src($product);
         $months = EGGL_Product_Fields::qualified_months($product);
         // A vendor-supplied label image is sufficient on its own — it doesn't also require the
-        // years/brand/model/confirmed fields on this product's EU Guarantee tab to be filled in.
-        if (!$months && $eggl_vendor_image_src === '') return;
+        // years/brand/model fields on this product's EU Guarantee tab to be filled in.
+        if (!$months && $eggl_vendor_image_src === '') return '';
 
-        $eggl_uid   = $product->get_id();
+        $eggl_uid   = $uid;
         $eggl_mode  = $this->garan_mode();
         $eggl_years = $months ? max(1, (int) round($months / 12)) : (EGGL_Product_Fields::vendor_years($product) ?: '');
-        $eggl_brand = get_post_meta($product->get_id(), '_eggl_brand', true) ?: ($product->get_attribute('brand') ?: get_bloginfo('name'));
-        $eggl_model = get_post_meta($product->get_id(), '_eggl_model', true) ?: $product->get_name();
+        $eggl_brand = EGGL_Product_Fields::brand($product);
+        $eggl_model = EGGL_Product_Fields::model($product);
 
+        ob_start();
         include EGGL_PATH . 'public/views/eggl-garan.php';
-        $this->maybe_render_credit();
+        return ob_get_clean();
     }
 
     /**
@@ -1171,7 +1208,7 @@ class EGGL_Frontend {
             $width = max(40, (int) get_option('eggl_garan_checkout_width', 96));
 
             foreach (WC()->cart->get_cart() as $cart_item) {
-                $product_id = is_array($cart_item) && isset($cart_item['product_id']) ? (int) $cart_item['product_id'] : 0;
+                $product_id = $this->cart_item_label_id($cart_item);
                 if ($product_id <= 0 || isset($labels[$product_id])) continue;
                 if (!EGGL_Product_Fields::applies($product_id)) continue;
 
@@ -1187,8 +1224,8 @@ class EGGL_Frontend {
                 $eggl_uid   = $this->next_manual_uid();
                 $eggl_mode  = 'popup';
                 $eggl_years = $months ? max(1, (int) round($months / 12)) : (EGGL_Product_Fields::vendor_years($product_id) ?: '');
-                $eggl_brand = get_post_meta($product_id, '_eggl_brand', true) ?: ($product->get_attribute('brand') ?: get_bloginfo('name'));
-                $eggl_model = get_post_meta($product_id, '_eggl_model', true) ?: $product->get_name();
+                $eggl_brand = EGGL_Product_Fields::brand($product);
+                $eggl_model = EGGL_Product_Fields::model($product);
 
                 ob_start();
                 include EGGL_PATH . 'public/views/eggl-garan.php';
@@ -1205,12 +1242,19 @@ class EGGL_Frontend {
         return $this->checkout_garan_labels_cache = $labels;
     }
 
+    /** The id a cart item's label is keyed by — the variation's own id for a variable product (so per-variation overrides apply), otherwise the product id. */
+    private function cart_item_label_id($cart_item) {
+        if (!is_array($cart_item)) return 0;
+        if (!empty($cart_item['variation_id'])) return (int) $cart_item['variation_id'];
+        return isset($cart_item['product_id']) ? (int) $cart_item['product_id'] : 0;
+    }
+
     /** Classic checkout: appends the label under each qualifying cart-item row's quantity. */
     public function render_checkout_garan_cart_item($html, $cart_item, $cart_item_key) {
         if (get_option('eggl_enable_garan', 'yes') !== 'yes') return $html;
         if (get_option('eggl_garan_checkout_enable', 'yes') !== 'yes') return $html;
 
-        $product_id = is_array($cart_item) && isset($cart_item['product_id']) ? (int) $cart_item['product_id'] : 0;
+        $product_id = $this->cart_item_label_id($cart_item);
         if ($product_id <= 0) return $html;
 
         $labels = $this->checkout_garan_cart_labels();
@@ -1232,7 +1276,7 @@ class EGGL_Frontend {
         if (get_option('eggl_enable_garan', 'yes') !== 'yes') return;
         if (get_option('eggl_garan_checkout_enable', 'yes') !== 'yes') return;
 
-        $product_id = is_array($cart_item) && isset($cart_item['product_id']) ? (int) $cart_item['product_id'] : 0;
+        $product_id = $this->cart_item_label_id($cart_item);
         if ($product_id <= 0) return;
 
         $labels = $this->checkout_garan_cart_labels();
@@ -1344,7 +1388,7 @@ class EGGL_Frontend {
      * current product's own saved GARAN data — the same _eggl_brand/_eggl_model/
      * _eggl_manufacturer_months meta the automatic per-product placement uses — and respects
      * that product's eligibility (EGGL_Product_Fields::qualified_months()), so it renders
-     * nothing for a product that isn't confirmed/qualified. Requires a product context
+     * nothing for a product that doesn't qualify. Requires a product context
      * (e.g. placed on a single product page).
      *
      * Passing years/brand/model explicitly (e.g. [eu_garan years="5" brand="Acme"
@@ -1378,8 +1422,8 @@ class EGGL_Frontend {
             if (!$months && $eggl_vendor_image_src === '') return '';
 
             $eggl_years = $months ? max(1, (int) round($months / 12)) : (EGGL_Product_Fields::vendor_years($product) ?: '');
-            $eggl_brand = get_post_meta($product->get_id(), '_eggl_brand', true) ?: ($product->get_attribute('brand') ?: get_bloginfo('name'));
-            $eggl_model = get_post_meta($product->get_id(), '_eggl_model', true) ?: $product->get_name();
+            $eggl_brand = EGGL_Product_Fields::brand($product);
+            $eggl_model = EGGL_Product_Fields::model($product);
         }
 
         $eggl_uid  = $this->next_manual_uid();

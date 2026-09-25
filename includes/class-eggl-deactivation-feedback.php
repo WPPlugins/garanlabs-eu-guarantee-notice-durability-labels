@@ -39,9 +39,6 @@ class EGGL_Deactivation_Feedback {
                 </div>
 
                 <div style="padding:14px 24px 18px;border-top:1px solid #f0f0f0;display:flex;align-items:center;justify-content:flex-end;gap:10px;background:#fafafa;">
-                    <button id="eggl-skip-deactivate" style="background:#fff;border:1px solid #d1d5db;border-radius:6px;padding:8px 18px;cursor:pointer;color:#6b7280;font-size:13px;font-family:inherit;transition:border-color .15s;">
-                        <?php esc_html_e('Skip & Deactivate', 'garanlabs-eu-guarantee-notice-durability-labels'); ?>
-                    </button>
                     <button id="eggl-submit-deactivate" disabled style="background:#99d3cc;color:#fff;border:none;border-radius:6px;padding:8px 22px;cursor:not-allowed;font-size:13px;font-family:inherit;font-weight:600;transition:background .15s;">
                         <?php esc_html_e('Submit & Deactivate', 'garanlabs-eu-guarantee-notice-durability-labels'); ?>
                     </button>
@@ -78,11 +75,6 @@ class EGGL_Deactivation_Feedback {
                     background: hasText ? '#0f766e' : '#99d3cc',
                     cursor:     hasText ? 'pointer'  : 'not-allowed'
                 });
-            });
-
-            /* Skip & Deactivate — no feedback submitted. */
-            $('#eggl-skip-deactivate').on('click', function(){
-                window.location.href = deactivateUrl;
             });
 
             /* Submit & Deactivate — send feedback then redirect. */
