@@ -69,3 +69,9 @@
 .eggl-variation-fields .eggl-garan-preview{border:1px solid #ccd0d4;border-radius:8px;overflow:hidden;background:#fff;transition:opacity .15s ease}
 .eggl-variation-fields .eggl-garan-preview.is-off{opacity:.45}
 .eggl-variation-fields .eggl-garan-preview svg{display:block;width:100%;height:auto}
+
+/* Live "text too long for the label" warning under each preview. */
+.eggl-garan-editor__fit-warning{margin:6px 0 0 !important;padding:6px 10px 6px 26px !important;list-style:disc;
+    background:#fcf9e8;border-left:3px solid #dba617;color:#50575e;font-size:12px;line-height:1.45}
+.eggl-garan-editor__fit-warning[hidden]{display:none}
+.eggl-garan-editor__fit-warning li{margin:0 0 2px}

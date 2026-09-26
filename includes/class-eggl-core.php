@@ -30,11 +30,24 @@ class EGGL_Core {
         $this->loader->add_action('woocommerce_process_product_meta', $fields, 'save');
         $this->loader->add_action('woocommerce_product_after_variable_attributes', $fields, 'render_variation_fields', 10, 3);
         $this->loader->add_action('woocommerce_save_product_variation', $fields, 'save_variation', 10, 2);
+        $this->loader->add_action('admin_notices', $fields, 'fit_notice');
 
         $vendor_uploads = new EGGL_Vendor_Uploads();
         $this->loader->add_action('admin_menu', $vendor_uploads, 'register_menu');
         $this->loader->add_action('admin_init', $vendor_uploads, 'maybe_handle_request');
         $this->loader->add_action('admin_enqueue_scripts', $vendor_uploads, 'enqueue_assets');
+
+        $health = new EGGL_Health();
+        $this->loader->add_filter('site_status_tests', $health, 'register_tests');
+
+        $admin_notices = new EGGL_Admin_Notices();
+        $this->loader->add_action('admin_init', $admin_notices, 'stamp_install_time');
+        $this->loader->add_action('admin_notices', $admin_notices, 'render');
+        $this->loader->add_action('admin_post_' . EGGL_Admin_Notices::ACTION, $admin_notices, 'handle_dismiss');
+
+        $raster = new EGGL_Garan_Raster();
+        $this->loader->add_action('admin_enqueue_scripts', $raster, 'enqueue');
+        $this->loader->add_action('wp_ajax_' . EGGL_Garan_Raster::AJAX_ACTION, $raster, 'ajax_store');
 
         $deactivation_feedback = new EGGL_Deactivation_Feedback();
         $this->loader->add_action('admin_footer-plugins.php', $deactivation_feedback, 'render_modal');

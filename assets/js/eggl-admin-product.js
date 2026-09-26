@@ -11,12 +11,48 @@
     var parentEditor = null;
     var variationUpdaters = [];
 
-    function setSvgText(el, defaultHtml, value) {
+    var fit = window.egglFit || null;
+
+    /** Rendered width of text in SVG units — mirrors EGGL_Garan_Fit::width(). */
+    function textWidth(text, weight, size, trackingEm) {
+        if (!fit || !text) return 0;
+        var upm = fit.metrics.units_per_em || 2048;
+        var table = fit.metrics[weight] || {};
+        var chars = Array.from(text);
+        var units = 0;
+        chars.forEach(function (ch) {
+            var adv = table[String(ch.codePointAt(0))];
+            units += (adv === undefined) ? 0.6 * upm : adv;
+        });
+        return units / upm * size + (chars.length - 1) * (trackingEm || 0) * size;
+    }
+
+    function widthOf(name, value) {
+        if (!fit) return 0;
+        return name === 'years'
+            ? textWidth(value, '800', fit.sizes.years, fit.sizes.yearsTracking)
+            : textWidth(value, '400', fit.sizes.field, 0);
+    }
+
+    /** True if value is too wide for its field on the label. */
+    function tooWide(name, value) {
+        return !!(fit && value && widthOf(name, value) > fit.widths[name] + (fit.tolerance || 0));
+    }
+
+    function setSvgText(el, defaultHtml, value, name) {
         if (!el) return;
         if (value) {
             el.textContent = value;
         } else {
             el.innerHTML = defaultHtml;
+        }
+        // Compress over-long text exactly as the storefront does (EGGL_Garan_Fit::squeeze_attrs()).
+        if (value && tooWide(name, value)) {
+            el.setAttribute('textLength', fit.widths[name]);
+            el.setAttribute('lengthAdjust', 'spacingAndGlyphs');
+        } else {
+            el.removeAttribute('textLength');
+            el.removeAttribute('lengthAdjust');
         }
     }
 
@@ -42,6 +78,7 @@
         var isVariation = editor.hasAttribute('data-eggl-variation');
         var preview = editor.querySelector('[data-eggl-preview]');
         var hiddenNote = editor.querySelector('[data-eggl-hidden-note]');
+        var fitWarning = editor.querySelector('[data-eggl-fit-warning]');
 
         var svgBrand = editor.querySelector('[data-eggl-svg="brand"]');
         var svgModel = editor.querySelector('[data-eggl-svg="model"]');
@@ -76,11 +113,28 @@
         }
 
         function updatePreview() {
-            setSvgText(svgBrand, defaults.brand, value('brand'));
-            setSvgText(svgModel, defaults.model, value('model'));
-
+            var brand = value('brand');
+            var model = value('model');
             var years = parseInt(value('years'), 10);
-            setSvgText(svgYears, defaults.years, years > 0 ? String(years) : '');
+            var yearsText = years > 0 ? String(years) : '';
+
+            setSvgText(svgBrand, defaults.brand, brand, 'brand');
+            setSvgText(svgModel, defaults.model, model, 'model');
+            setSvgText(svgYears, defaults.years, yearsText, 'years');
+
+            if (fitWarning) {
+                var messages = [];
+                if (tooWide('brand', brand)) messages.push(fit.i18n.brand);
+                if (tooWide('model', model)) messages.push(fit.i18n.model);
+                if (tooWide('years', yearsText)) messages.push(fit.i18n.years);
+                fitWarning.innerHTML = '';
+                messages.forEach(function (msg) {
+                    var li = document.createElement('li');
+                    li.textContent = msg;
+                    fitWarning.appendChild(li);
+                });
+                fitWarning.hidden = !messages.length;
+            }
 
             updateCount('brand');
             updateCount('model');

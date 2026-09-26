@@ -105,7 +105,8 @@ class EGGL_Frontend {
         if ($brand !== '') {
             $svg = str_replace(
                 '<tspan x="0" y="0">Brand/</tspan><tspan class="cls-19" x="28.34" y="0">T</tspan><tspan class="cls-22" x="33.61" y="0">rademark</tspan>',
-                '<tspan x="0" y="0">' . esc_html($brand) . '</tspan>',
+                // Compressed (never overflowing into the model column) if too wide — see EGGL_Garan_Fit.
+                '<tspan x="0" y="0"' . EGGL_Garan_Fit::squeeze_attrs(EGGL_Garan_Fit::brand_width($brand), EGGL_Garan_Fit::BRAND_WIDTH) . '>' . esc_html($brand) . '</tspan>',
                 $svg
             );
         }
@@ -116,7 +117,8 @@ class EGGL_Frontend {
             $svg
         );
         if ($model !== '') {
-            $svg = str_replace('<tspan x="0" y="0">Model identifier</tspan>', '<tspan x="0" y="0">' . esc_html($model) . '</tspan>', $svg);
+            $svg = str_replace('<tspan x="0" y="0">Model identifier</tspan>',
+                '<tspan x="0" y="0"' . EGGL_Garan_Fit::squeeze_attrs(EGGL_Garan_Fit::model_width($model), EGGL_Garan_Fit::MODEL_WIDTH) . '>' . esc_html($model) . '</tspan>', $svg);
         }
 
         $svg = str_replace(
@@ -127,7 +129,8 @@ class EGGL_Frontend {
         // See the matching comment in garan_nested_svg_markup(): never leave the template's
         // own "XX" placeholder showing — blank it out rather than skipping the replacement.
         $years_display = ($years !== '' && (int) $years !== 0) ? (string) $years : '';
-        $svg = str_replace('<tspan x="0" y="0">XX</tspan>', '<tspan x="0" y="0">' . esc_html($years_display) . '</tspan>', $svg);
+        $svg = str_replace('<tspan x="0" y="0">XX</tspan>',
+            '<tspan x="0" y="0"' . EGGL_Garan_Fit::squeeze_attrs(EGGL_Garan_Fit::years_width($years_display), EGGL_Garan_Fit::YEARS_WIDTH) . '>' . esc_html($years_display) . '</tspan>', $svg);
 
         if ($aria_label !== '') {
             $svg = str_replace(
@@ -176,7 +179,8 @@ class EGGL_Frontend {
         // the replacement) when there's no real duration to show, e.g. a vendor-supplied label
         // image was set without also filling in this product's own Duration field.
         $years_display = ($years !== '' && (int) $years !== 0) ? (string) $years : '';
-        $svg = str_replace('<tspan x="0" y="0">XX</tspan>', '<tspan x="0" y="0">' . esc_html($years_display) . '</tspan>', $svg);
+        $svg = str_replace('<tspan x="0" y="0">XX</tspan>',
+            '<tspan x="0" y="0"' . EGGL_Garan_Fit::squeeze_attrs(EGGL_Garan_Fit::years_width($years_display), EGGL_Garan_Fit::YEARS_WIDTH) . '>' . esc_html($years_display) . '</tspan>', $svg);
 
         if ($aria_label !== '') {
             $svg = str_replace(
@@ -216,24 +220,25 @@ class EGGL_Frontend {
         wp_enqueue_style('eggl-frontend', EGGL_URL . 'assets/css/eggl-frontend.css', [], eggl_asset_version('assets/css/eggl-frontend.css'));
         wp_enqueue_script('eggl-frontend', EGGL_URL . 'assets/js/eggl-frontend.js', [], eggl_asset_version('assets/js/eggl-frontend.js'), true);
 
-        $width = max(40, (int) get_option('eggl_garan_width', 220));
-        wp_add_inline_style('eggl-frontend', ':root{--eggl-garan-width:' . $width . 'px}');
+        $width        = max(40, (int) get_option('eggl_garan_width', 220));
+        $notice_width = max(200, min(1200, (int) get_option('eggl_notice_width', 460)));
+        wp_add_inline_style('eggl-frontend', ':root{--eggl-garan-width:' . $width . 'px;--eggl-notice-width:' . $notice_width . 'px}');
     }
 
     /** Normalizes a stored display-mode value, falling back to "popup". */
     private function normalize_mode($mode) {
-        return in_array($mode, ['full', 'nested'], true) ? $mode : 'popup';
+        return in_array($mode, ['popup', 'full'], true) ? $mode : 'nested';
     }
 
     private function notice_mode() {
         // Falls back to the old shared eggl_display_mode option so sites that
         // set it before the notice/label modes were split keep their choice.
-        $default = get_option('eggl_display_mode', 'popup');
+        $default = get_option('eggl_display_mode', 'nested');
         return $this->normalize_mode(get_option('eggl_notice_display_mode', $default));
     }
 
     private function garan_mode() {
-        $default = get_option('eggl_display_mode', 'popup');
+        $default = get_option('eggl_display_mode', 'nested');
         return $this->normalize_mode(get_option('eggl_garan_display_mode', $default));
     }
 
@@ -243,13 +248,13 @@ class EGGL_Frontend {
         return in_array($val, ['classic', 'custom'], true) ? $val : 'minimal';
     }
 
-    /** Merchant-entered trigger text for the "custom" notice style, falling back to the notice title when empty. */
+    /** Merchant-entered trigger text for the notice row (every row style), falling back to "Your legal guarantee rights" (in the store's language) when empty. */
     private function notice_custom_text() {
         $text = trim((string) get_option('eggl_notice_custom_text', ''));
-        return $text !== '' ? $text : EGGL_I18N::t('s_notice_title');
+        return $text !== '' ? $text : EGGL_I18N::t('s_header_notice');
     }
 
-    /** Font size (px) of the "custom" notice style's trigger text; the icon and chevron scale with it. */
+    /** Font size (px) of the notice row's trigger text, every row style; with the "custom" style the icon and chevron scale with it. */
     private function notice_custom_size() {
         return max(10, (int) get_option('eggl_notice_custom_size', 14));
     }
@@ -406,9 +411,15 @@ class EGGL_Frontend {
         );
     }
 
-    /** Qualifying order items as product_id => ['years' => int, 'brand' => string, 'model' => string], deduplicated by product id. Shared by render_email_garan() and add_email_attachments(). */
+    /** Identity of a rendered GARAN label: the vendor image if one is used, otherwise its years/brand/model. */
+    private static function garan_signature($vendor_image_src, $years, $brand, $model) {
+        return $vendor_image_src !== '' ? 'img:' . $vendor_image_src : 'gen:' . $years . "\n" . $brand . "\n" . $model;
+    }
+
+    /** Qualifying order items as product_id => ['years' => int, 'brand' => string, 'model' => string], one per distinct label. Shared by render_email_garan() and add_email_attachments(). */
     private function garan_email_items($order) {
         $items = [];
+        $seen_signatures = [];
         foreach ($order->get_items() as $item) {
             if (!is_object($item) || !method_exists($item, 'get_product')) continue;
             $product = $item->get_product();
@@ -424,13 +435,20 @@ class EGGL_Frontend {
             // matching comment in render_garan().
             if (!$months && $vendor_image_src === '') continue;
 
-            $items[$product_id] = [
+            $data = [
                 'years'              => $months ? max(1, (int) round($months / 12)) : (EGGL_Product_Fields::vendor_years($product) ?: ''),
                 'brand'              => EGGL_Product_Fields::brand($product),
                 'model'              => EGGL_Product_Fields::model($product),
                 'vendor_image_src'   => $vendor_image_src,
                 'vendor_image_path'  => EGGL_Product_Fields::vendor_image_path($product),
             ];
+
+            // Several order items with an identical label get it once, not once each.
+            $signature = self::garan_signature($data['vendor_image_src'], $data['years'], $data['brand'], $data['model']);
+            if (isset($seen_signatures[$signature])) continue;
+            $seen_signatures[$signature] = true;
+
+            $items[$product_id] = $data;
         }
         return $items;
     }
@@ -671,7 +689,8 @@ class EGGL_Frontend {
      * bundled assets aren't usable — callers must handle the false case, not assume success.
      */
     private function garan_render_email_png($brand, $model, $years, $width) {
-        if (!function_exists('imagecreatefrompng') || !function_exists('imagettftext')) return false;
+        // No GD/FreeType on this server: use the copy the admin's browser drew, if there is one yet.
+        if (!EGGL_Garan_Raster::server_can_draw()) return EGGL_Garan_Raster::cached_render($brand, $model, $years, $width);
 
         $template_path = EGGL_PATH . 'assets/official/email/garan-template.png';
         $regular_font   = EGGL_PATH . 'assets/fonts/Inter-Regular.ttf';
@@ -1207,9 +1226,12 @@ class EGGL_Frontend {
         if (function_exists('WC') && WC()->cart) {
             $width = max(40, (int) get_option('eggl_garan_checkout_width', 96));
 
+            $seen_ids = [];
+            $seen_signatures = [];
             foreach (WC()->cart->get_cart() as $cart_item) {
                 $product_id = $this->cart_item_label_id($cart_item);
-                if ($product_id <= 0 || isset($labels[$product_id])) continue;
+                if ($product_id <= 0 || isset($seen_ids[$product_id])) continue;
+                $seen_ids[$product_id] = true;
                 if (!EGGL_Product_Fields::applies($product_id)) continue;
 
                 $eggl_vendor_image_src = EGGL_Product_Fields::vendor_image_src($product_id);
@@ -1226,6 +1248,11 @@ class EGGL_Frontend {
                 $eggl_years = $months ? max(1, (int) round($months / 12)) : (EGGL_Product_Fields::vendor_years($product_id) ?: '');
                 $eggl_brand = EGGL_Product_Fields::brand($product);
                 $eggl_model = EGGL_Product_Fields::model($product);
+
+                // Items carrying an identical label share one: only the first such row shows it.
+                $signature = self::garan_signature($eggl_vendor_image_src, $eggl_years, $eggl_brand, $eggl_model);
+                if (isset($seen_signatures[$signature])) continue;
+                $seen_signatures[$signature] = true;
 
                 ob_start();
                 include EGGL_PATH . 'public/views/eggl-garan.php';

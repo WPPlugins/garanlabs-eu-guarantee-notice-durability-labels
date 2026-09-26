@@ -1,12 +1,11 @@
 <?php
 /**
  * Plugin Name: EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce
- * Description: Add the official EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label to WooCommerce — product pages, checkout, and order emails, in 24 EU languages.
- * Version: 1.9.3
+ * Description: Add the official EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label to WooCommerce — product pages, checkout, and order emails, in 24 EU languages. Also works without WooCommerce via shortcodes and blocks.
+ * Version: 1.9.4
  * Author: GARAN Labs
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
- * Requires Plugins: woocommerce
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Text Domain: garanlabs-eu-guarantee-notice-durability-labels
@@ -15,7 +14,7 @@
 
 if (!defined('ABSPATH')) exit;
 
-define('EGGL_VERSION', '1.9.3');
+define('EGGL_VERSION', '1.9.4');
 define('EGGL_FILE', __FILE__);
 define('EGGL_PATH', plugin_dir_path(__FILE__));
 define('EGGL_URL', plugin_dir_url(__FILE__));
@@ -34,12 +33,16 @@ function eggl_asset_version($relative_path) {
 
 require_once EGGL_PATH . 'includes/class-eggl-loader.php';
 require_once EGGL_PATH . 'includes/class-eggl-i18n.php';
+require_once EGGL_PATH . 'includes/class-eggl-garan-fit.php';
 require_once EGGL_PATH . 'includes/class-eggl-activator.php';
 require_once EGGL_PATH . 'includes/class-eggl-deactivation-feedback.php';
 require_once EGGL_PATH . 'includes/class-eggl-core.php';
 require_once EGGL_PATH . 'admin/class-eggl-settings.php';
 require_once EGGL_PATH . 'admin/class-eggl-product-fields.php';
 require_once EGGL_PATH . 'admin/class-eggl-vendor-uploads.php';
+require_once EGGL_PATH . 'admin/class-eggl-health.php';
+require_once EGGL_PATH . 'admin/class-eggl-admin-notices.php';
+require_once EGGL_PATH . 'admin/class-eggl-garan-raster.php';
 require_once EGGL_PATH . 'public/class-eggl-frontend.php';
 
 register_activation_hook(__FILE__, ['EGGL_Activator', 'activate']);
@@ -53,14 +56,8 @@ add_action('init', function () {
 });
 
 add_action('plugins_loaded', function () {
-    if (!class_exists('WooCommerce')) {
-        add_action('admin_notices', function () {
-            echo '<div class="notice notice-error"><p>' .
-                 esc_html__('EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce requires WooCommerce.', 'garanlabs-eu-guarantee-notice-durability-labels') .
-                 '</p></div>';
-        });
-        return;
-    }
+    // Runs with or without WooCommerce: without it, the notice and label are placed with the
+    // shortcodes/blocks and the header notice, and every WooCommerce-only hook simply never fires.
     $plugin = new EGGL_Core();
     $plugin->run();
 });

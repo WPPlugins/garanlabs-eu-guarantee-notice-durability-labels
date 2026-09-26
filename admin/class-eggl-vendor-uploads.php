@@ -15,11 +15,14 @@ class EGGL_Vendor_Uploads {
     const YEARS_META_KEY = '_eggl_vendor_garan_years';
 
     public function register_menu() {
+        // Assigns images to WooCommerce products, and uses WooCommerce's product search.
+        if (!class_exists('WooCommerce')) return;
+
         add_submenu_page(
             EGGL_Settings::PAGE_SLUG,
             __('Vendor GARAN Labels', 'garanlabs-eu-guarantee-notice-durability-labels'),
             __('Vendor GARAN Labels', 'garanlabs-eu-guarantee-notice-durability-labels'),
-            'manage_woocommerce',
+            EGGL_Settings::capability(),
             self::PAGE_SLUG,
             [$this, 'render']
         );
@@ -49,24 +52,19 @@ class EGGL_Vendor_Uploads {
     public function maybe_handle_request() {
         // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only page check, verified below before any state change.
         if (!isset($_GET['page']) || sanitize_key(wp_unslash($_GET['page'])) !== self::PAGE_SLUG) return;
-        if (!current_user_can('manage_woocommerce')) return;
+        if (!current_user_can(EGGL_Settings::capability())) return;
 
         if (isset($_POST['eggl_vendor_save']) && check_admin_referer('eggl_save_vendor_garan_image')) {
             $product_id    = isset($_POST['eggl_vendor_product_id']) ? absint($_POST['eggl_vendor_product_id']) : 0;
             $attachment_id = isset($_POST['eggl_vendor_image_id']) ? absint($_POST['eggl_vendor_image_id']) : 0;
             $years         = isset($_POST['eggl_vendor_years']) ? absint($_POST['eggl_vendor_years']) : 0;
 
-            if ($product_id && $attachment_id && in_array(get_post_type($product_id), ['product', 'product_variation'], true)
+            // Duration is required — it fills the compact trigger badge (see EGGL_Product_Fields::vendor_years()).
+            if ($product_id && $attachment_id && $years > 0
+                && in_array(get_post_type($product_id), ['product', 'product_variation'], true)
                 && wp_attachment_is_image($attachment_id)) {
                 update_post_meta($product_id, self::META_KEY, $attachment_id);
-
-                // Optional — only for the compact trigger badge (see EGGL_Product_Fields::vendor_years());
-                // leaving it blank just clears any previously saved value rather than erroring out.
-                if ($years > 0) {
-                    update_post_meta($product_id, self::YEARS_META_KEY, $years);
-                } else {
-                    delete_post_meta($product_id, self::YEARS_META_KEY);
-                }
+                update_post_meta($product_id, self::YEARS_META_KEY, $years);
 
                 $this->redirect(['eggl_saved' => $product_id]);
             }
@@ -92,7 +90,7 @@ class EGGL_Vendor_Uploads {
     const PER_PAGE = 10;
 
     public function render() {
-        if (!current_user_can('manage_woocommerce')) return;
+        if (!current_user_can(EGGL_Settings::capability())) return;
 
         // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only pagination, no state change.
         $eggl_paged = isset($_GET['eggl_paged']) ? max(1, absint($_GET['eggl_paged'])) : 1;

@@ -4,14 +4,15 @@
  * @var int    $eggl_uid
  * @var string $eggl_mode        'popup' | 'full' | 'nested'
  * @var string $eggl_style       'minimal' | 'classic' | 'custom', row style (unused in "full" mode)
- * @var string $eggl_custom_text Merchant-entered trigger text, used only when $eggl_style is 'custom'
- * @var int    $eggl_custom_size Font size (px) of the custom trigger; icon/chevron scale with it
+ * @var string $eggl_custom_text Merchant-entered trigger text, used by every row style (falls back to "Your legal guarantee rights")
+ * @var int    $eggl_custom_size Font size (px) of the trigger text, every row style; the custom style's icon/chevron scale with it
  * @var string $eggl_notice_src
  * @var string $eggl_notice_alt
  */
 $eggl_modal_id  = 'eggl-modal-notice-' . (int) $eggl_uid;
 $eggl_panel_id  = 'eggl-nested-notice-' . (int) $eggl_uid;
 $eggl_is_custom = isset($eggl_style) && $eggl_style === 'custom';
+$eggl_row_text  = (isset($eggl_custom_text) && $eggl_custom_text !== '') ? $eggl_custom_text : EGGL_I18N::t('s_header_notice');
 $eggl_row_class = (isset($eggl_style) && $eggl_style === 'classic') ? ' eggl-widget--classic' : '';
 // Plain shield icon shown at both ends of the "custom" trigger text; currentColor so it
 // always matches the surrounding text (the custom trigger carries no color/decoration of its own).
@@ -40,7 +41,7 @@ $eggl_custom_style = 'font-size:' . (int) (isset($eggl_custom_size) ? $eggl_cust
       </svg>
     </span>
     <span class="eggl-row__text">
-      <strong><?php echo esc_html(EGGL_I18N::t('s_notice_title')); ?></strong>
+      <strong style="<?php echo esc_attr($eggl_custom_style); ?>"><?php echo esc_html($eggl_row_text); ?></strong>
     </span>
     <span class="eggl-row__btn" aria-hidden="true"><span class="eggl-sr-only"><?php echo esc_html(EGGL_I18N::t('s_view')); ?></span></span>
   </button>
@@ -71,7 +72,7 @@ $eggl_custom_style = 'font-size:' . (int) (isset($eggl_custom_size) ? $eggl_cust
       </svg>
     </span>
     <span class="eggl-row__text">
-      <strong><?php echo esc_html(EGGL_I18N::t('s_notice_title')); ?></strong>
+      <strong style="<?php echo esc_attr($eggl_custom_style); ?>"><?php echo esc_html($eggl_row_text); ?></strong>
     </span>
     <button type="button" class="eggl-row__btn" data-eggl-open="<?php echo esc_attr($eggl_modal_id); ?>" data-eggl-tab="notice">
       <span class="eggl-sr-only"><?php echo esc_html(EGGL_I18N::t('s_view')); ?></span>

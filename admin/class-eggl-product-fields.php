@@ -31,7 +31,24 @@ class EGGL_Product_Fields {
         wp_add_inline_style('eggl-product-tab-icon', '.eggl_options_tab a::before{font-family:dashicons;content:"\f332" !important;}');
 
         wp_enqueue_style('eggl-admin-product', EGGL_URL . 'assets/css/eggl-admin-product.css', [], EGGL_VERSION);
-        wp_enqueue_script('eggl-admin-product', EGGL_URL . 'assets/js/eggl-admin-product.js', [], EGGL_VERSION, true);
+        wp_enqueue_script('eggl-admin-product', EGGL_URL . 'assets/js/eggl-admin-product.js', [], eggl_asset_version('assets/js/eggl-admin-product.js'), true);
+        // Same font metrics and field widths EGGL_Garan_Fit checks against, so the live
+        // preview can warn about over-long text before the product is even saved.
+        wp_add_inline_script('eggl-admin-product', 'window.egglFit = ' . wp_json_encode([
+            'metrics' => EGGL_Garan_Fit::metrics(),
+            'widths'  => [
+                'brand' => EGGL_Garan_Fit::BRAND_WIDTH,
+                'model' => EGGL_Garan_Fit::MODEL_WIDTH,
+                'years' => EGGL_Garan_Fit::YEARS_WIDTH,
+            ],
+            'tolerance' => EGGL_Garan_Fit::TOLERANCE,
+            'sizes'   => ['field' => EGGL_Garan_Fit::FIELD_SIZE, 'years' => EGGL_Garan_Fit::YEARS_SIZE, 'yearsTracking' => EGGL_Garan_Fit::YEARS_TRACKING],
+            'i18n'    => [
+                'brand' => __('Brand/Trademark is too wide for the label and will be squeezed to fit — shorten it if you can.', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                'model' => __('Model identifier is too wide for the label and will be squeezed to fit — shorten it if you can.', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                'years' => __('Duration has too many digits for the label.', 'garanlabs-eu-guarantee-notice-durability-labels'),
+            ],
+        ]) . ';', 'before');
     }
 
     public function render_panel() {
@@ -109,6 +126,7 @@ class EGGL_Product_Fields {
 
                     <p class="eggl-garan-editor__preview-caption"><?php esc_html_e('This is exactly how the label will render in your storefront.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
                     <p class="eggl-garan-editor__preview-note" data-eggl-hidden-note hidden><?php esc_html_e('This label will not show on the frontend while "Show GARAN label" is off.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
+                    <ul class="eggl-garan-editor__fit-warning" data-eggl-fit-warning hidden></ul>
                 </div>
             </div>
         </div>
@@ -204,6 +222,7 @@ class EGGL_Product_Fields {
                     ?>
                 </div>
                 <p class="eggl-garan-editor__preview-note" data-eggl-hidden-note hidden><?php esc_html_e('This label will not show on the frontend for this variation.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
+                <ul class="eggl-garan-editor__fit-warning" data-eggl-fit-warning hidden></ul>
             </div>
         </div>
         <?php
@@ -255,6 +274,48 @@ class EGGL_Product_Fields {
     private static function parent_id($pid) {
         if (!$pid || get_post_type($pid) !== 'product_variation') return 0;
         return (int) wp_get_post_parent_id($pid);
+    }
+
+    /**
+     * Fit problems (EGGL_Garan_Fit::problems()) for the generated label $product would
+     * show, or [] if it shows none, uses a vendor-supplied image instead, or fits.
+     */
+    public static function fit_problems($product) {
+        if (!self::applies($product) || self::vendor_image_src($product) !== '') return [];
+        $months = self::qualified_months($product);
+        if (!$months) return [];
+
+        $model_from_name = (string) self::meta($product, '_eggl_model') === '';
+        return EGGL_Garan_Fit::problems(self::brand($product), self::model($product),
+            (string) max(1, (int) round($months / 12)), $model_from_name);
+    }
+
+    /** Product edit screen: lists any label text that won't fit, for the product and each of its variations. */
+    public function fit_notice() {
+        $screen = function_exists('get_current_screen') ? get_current_screen() : null;
+        if (!$screen || $screen->id !== 'product' || !function_exists('wc_get_product')) return;
+
+        global $post;
+        $product = ($post instanceof WP_Post) ? wc_get_product($post->ID) : null;
+        if (!$product) return;
+
+        $items = [];
+        foreach (self::fit_problems($product) as $problem) $items[] = $problem;
+        if ($product->is_type('variable')) {
+            foreach ($product->get_children() as $variation_id) {
+                $variation = wc_get_product($variation_id);
+                if (!$variation) continue;
+                foreach (self::fit_problems($variation) as $problem) {
+                    /* translators: 1: variation name, 2: the problem */
+                    $items[] = sprintf(__('%1$s: %2$s', 'garanlabs-eu-guarantee-notice-durability-labels'), $variation->get_name(), $problem);
+                }
+            }
+        }
+        if (!$items) return;
+
+        echo '<div class="notice notice-warning"><p><strong>' . esc_html__('GARAN label: some text is too long for the official label.', 'garanlabs-eu-guarantee-notice-durability-labels') . '</strong></p><ul style="list-style:disc;margin-left:1.5em;">';
+        foreach ($items as $item) echo '<li>' . esc_html($item) . '</li>';
+        echo '</ul></div>';
     }
 
     /** EU guarantee applies everywhere unless excluded per-product. */

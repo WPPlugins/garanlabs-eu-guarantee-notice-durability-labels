@@ -1,6 +1,7 @@
 /* EU Guarantee Notice & GARAN Labels — brand: teal #0f766e, ink #0b3b36 */
 
 .eggl-widget{margin:.8rem 0;max-width:460px;font-family:inherit}
+.eggl-widget--notice{max-width:var(--eggl-notice-width,460px)}
 .eggl-row{display:flex;align-items:center;gap:12px;width:100%;box-sizing:border-box;
   background:#f8f9fb;border:1px solid #e2e5eb;border-radius:12px;padding:12px 16px;margin-bottom:8px;
   transition:border-color .15s ease}

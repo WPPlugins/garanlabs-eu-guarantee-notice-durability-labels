@@ -19,8 +19,23 @@ $eggl_options = [
     'eggl_locale',
     'eggl_show_credit',
     'eggl_delete_on_uninstall',
+    'eggl_notice_width',
+    'eggl_installed_at',
+    'eggl_show_welcome',
+    'eggl_review_state',
+    'eggl_review_snoozed_until',
 ];
 
 foreach ($eggl_options as $eggl_opt) {
     delete_option($eggl_opt);
+}
+
+// Browser-drawn GARAN email images (EGGL_Garan_Raster), if any were ever created.
+$eggl_uploads = wp_upload_dir(null, false);
+$eggl_cache   = trailingslashit($eggl_uploads['basedir']) . 'eggl-garan/';
+if (is_dir($eggl_cache)) {
+    foreach ((array) glob($eggl_cache . '*.png') as $eggl_file) {
+        wp_delete_file($eggl_file);
+    }
+    @rmdir($eggl_cache); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged, WordPress.WP.AlternativeFunctions.file_system_operations_rmdir
 }

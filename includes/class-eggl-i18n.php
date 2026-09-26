@@ -38,9 +38,10 @@ class EGGL_I18N {
     }
 
     /**
-     * Best-guess "Display language" for the "Automatic" option: the WordPress
-     * site's own configured language (get_locale()) if it's one of the 24
-     * languages this plugin supports, else English.
+     * Best-guess "Display language" for the "Automatic" option: the language the
+     * visitor is reading (current_locale() — the page's language on a Polylang/WPML
+     * site, otherwise the site's own) if it's one of the 24 languages this plugin
+     * supports, else English.
      *
      * Returns one of languages()'s own keys — "en" (bare) or a hyphenated
      * "xx-XX" like "it-IT" — since that's the actual format eggl_locale is
@@ -49,7 +50,7 @@ class EGGL_I18N {
      * <option value> attributes are, so selected() there still matches correctly.
      */
     public static function detect_site_lang() {
-        $wp_locale = (string) get_locale(); // e.g. "de_DE", "it_IT", "en_US"
+        $wp_locale = self::current_locale(); // e.g. "de_DE", "it_IT", "en_US" (or a bare "de" from WPML)
         $languages = self::languages();
 
         $hyphenated = str_replace('_', '-', $wp_locale);
@@ -63,6 +64,24 @@ class EGGL_I18N {
         }
 
         return 'en';
+    }
+
+    /**
+     * The language the current visitor is reading. On a Polylang or WPML site that's the
+     * page's own language, asked of the multilingual plugin directly — its locale filter
+     * doesn't reach every request (e.g. some AJAX/REST calls). Otherwise the site locale.
+     * The admin screens keep the site locale, so "Automatic" there describes the site default.
+     */
+    private static function current_locale() {
+        if (!is_admin() || wp_doing_ajax()) {
+            if (function_exists('pll_current_language')) {
+                $pll = pll_current_language('locale');
+                if (is_string($pll) && $pll !== '') return $pll;
+            }
+            $wpml = apply_filters('wpml_current_language', null);
+            if (is_string($wpml) && $wpml !== '' && $wpml !== 'all') return $wpml;
+        }
+        return (string) get_locale();
     }
 
     public static function admin_lang() {

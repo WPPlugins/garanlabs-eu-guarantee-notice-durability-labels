@@ -12,6 +12,8 @@ $eggl_page     = ($tab === 'advanced') ? 'eggl-tab-advanced' : 'eggl-tab-display
 
   <?php settings_errors(); ?>
 
+  <?php (new EGGL_Health())->render_panel(); ?>
+
   <div class="eggl-tabs">
     <a href="<?php echo esc_url($eggl_base_url); ?>" class="eggl-tabs__item <?php echo $tab === 'display' ? 'is-active' : ''; ?>"><?php echo esc_html__('Display', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></a>
     <a href="<?php echo esc_url(add_query_arg('tab', 'advanced', $eggl_base_url)); ?>" class="eggl-tabs__item <?php echo $tab === 'advanced' ? 'is-active' : ''; ?>"><?php echo esc_html__('Advanced', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></a>

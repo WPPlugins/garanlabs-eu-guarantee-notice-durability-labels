@@ -16,11 +16,16 @@ class EGGL_Settings {
     const OPTION_GROUP_ADVANCED = 'eggl_options_advanced';
     const PAGE_SLUG             = 'eggl-guarantee-settings';
 
+    /** Capability for the plugin's admin screens: shop managers with WooCommerce, administrators without it (manage_woocommerce doesn't exist then). */
+    public static function capability() {
+        return class_exists('WooCommerce') ? 'manage_woocommerce' : 'manage_options';
+    }
+
     public function register_menu() {
         add_menu_page(
             __('EU Guarantee & GARAN', 'garanlabs-eu-guarantee-notice-durability-labels'),
             __('EU Guarantee & GARAN', 'garanlabs-eu-guarantee-notice-durability-labels'),
-            'manage_woocommerce',
+            self::capability(),
             self::PAGE_SLUG,
             [$this, 'render'],
             'dashicons-shield',
@@ -50,7 +55,7 @@ class EGGL_Settings {
         ]);
         register_setting(self::OPTION_GROUP_DISPLAY, 'eggl_notice_display_mode', [
             'sanitize_callback' => [$this, 'sanitize_display_mode'],
-            'default' => 'popup',
+            'default' => 'nested',
         ]);
         register_setting(self::OPTION_GROUP_DISPLAY, 'eggl_notice_style', [
             'sanitize_callback' => [$this, 'sanitize_notice_style'],
@@ -64,9 +69,13 @@ class EGGL_Settings {
             'sanitize_callback' => [$this, 'sanitize_notice_custom_size'],
             'default' => 14,
         ]);
+        register_setting(self::OPTION_GROUP_DISPLAY, 'eggl_notice_width', [
+            'sanitize_callback' => [$this, 'sanitize_notice_width'],
+            'default' => 460,
+        ]);
         register_setting(self::OPTION_GROUP_DISPLAY, 'eggl_garan_display_mode', [
             'sanitize_callback' => [$this, 'sanitize_display_mode'],
-            'default' => 'popup',
+            'default' => 'nested',
         ]);
         register_setting(self::OPTION_GROUP_DISPLAY, 'eggl_notice_position', [
             'sanitize_callback' => [$this, 'sanitize_position'],
@@ -138,10 +147,12 @@ class EGGL_Settings {
             [$this, 'field_notice_display_mode'], 'eggl-tab-display', 'eggl_section_notice');
         add_settings_field('eggl_notice_style', __('Row style', 'garanlabs-eu-guarantee-notice-durability-labels'),
             [$this, 'field_notice_style'], 'eggl-tab-display', 'eggl_section_notice');
-        add_settings_field('eggl_notice_custom_text', __('Custom trigger text', 'garanlabs-eu-guarantee-notice-durability-labels'),
-            [$this, 'field_notice_custom_text'], 'eggl-tab-display', 'eggl_section_notice', ['class' => 'eggl-row--conditional', 'data-eggl-show-when' => 'eggl_notice_style:custom']);
-        add_settings_field('eggl_notice_custom_size', __('Custom trigger size', 'garanlabs-eu-guarantee-notice-durability-labels'),
-            [$this, 'field_notice_custom_size'], 'eggl-tab-display', 'eggl_section_notice', ['class' => 'eggl-row--conditional', 'data-eggl-show-when' => 'eggl_notice_style:custom']);
+        add_settings_field('eggl_notice_custom_text', __('Trigger text', 'garanlabs-eu-guarantee-notice-durability-labels'),
+            [$this, 'field_notice_custom_text'], 'eggl-tab-display', 'eggl_section_notice');
+        add_settings_field('eggl_notice_custom_size', __('Trigger text size', 'garanlabs-eu-guarantee-notice-durability-labels'),
+            [$this, 'field_notice_custom_size'], 'eggl-tab-display', 'eggl_section_notice');
+        add_settings_field('eggl_notice_width', __('Notice width', 'garanlabs-eu-guarantee-notice-durability-labels'),
+            [$this, 'field_notice_width'], 'eggl-tab-display', 'eggl_section_notice');
         add_settings_field('eggl_notice_position', __('Product page position', 'garanlabs-eu-guarantee-notice-durability-labels'),
             [$this, 'field_notice_position'], 'eggl-tab-display', 'eggl_section_notice');
         add_settings_field('eggl_header_notice_enable', __('Header notice', 'garanlabs-eu-guarantee-notice-durability-labels'),
@@ -227,7 +238,7 @@ class EGGL_Settings {
     }
 
     public function sanitize_display_mode($value) {
-        return in_array($value, ['full', 'nested'], true) ? $value : 'popup';
+        return in_array($value, ['popup', 'full'], true) ? $value : 'nested';
     }
 
     public function sanitize_email_format($value) {
@@ -248,6 +259,13 @@ class EGGL_Settings {
         $value = (int) $value;
         if ($value < 40) return 220;
         return min($value, 1000);
+    }
+
+    /** Maximum notice width in px: 200-1200, falling back to the default (460) if empty/invalid. */
+    public function sanitize_notice_width($value) {
+        $value = (int) $value;
+        if ($value < 200) return 460;
+        return min($value, 1200);
     }
 
     /** Checkout/cart GARAN badge width in px: 40-300 (small item rows/columns), falling back to the default (96) if empty/invalid. */
@@ -307,14 +325,14 @@ class EGGL_Settings {
         echo '<select name="' . esc_attr($name) . '" id="' . esc_attr($name) . '">';
         printf('<option value="popup"%s>%s</option>', selected($value, 'popup', false), esc_html__('Popup — compact summary that opens the full graphic in a dialog', 'garanlabs-eu-guarantee-notice-durability-labels'));
         printf('<option value="full"%s>%s</option>', selected($value, 'full', false), esc_html__('Full — display the full graphic directly on the page', 'garanlabs-eu-guarantee-notice-durability-labels'));
-        printf('<option value="nested"%s>%s</option>', selected($value, 'nested', false), esc_html__('Nested — compact trigger that expands the full graphic in place when clicked', 'garanlabs-eu-guarantee-notice-durability-labels'));
+        printf('<option value="nested"%s>%s</option>', selected($value, 'nested', false), esc_html__('Nested — compact trigger that expands the full graphic in place when clicked (default)', 'garanlabs-eu-guarantee-notice-durability-labels'));
         echo '</select>';
     }
 
     public function field_notice_display_mode() {
         // Falls back to the old shared eggl_display_mode option so sites that
         // set it before the notice/label modes were split keep their choice.
-        $default = get_option('eggl_display_mode', 'popup');
+        $default = get_option('eggl_display_mode', 'nested');
         $val = get_option('eggl_notice_display_mode', $default);
         $this->render_display_mode_select('eggl_notice_display_mode', $val);
         echo '<p class="description">' . esc_html__('How the legal-guarantee notice displays on the product page.', 'garanlabs-eu-guarantee-notice-durability-labels') . '</p>';
@@ -323,7 +341,7 @@ class EGGL_Settings {
     public function field_garan_display_mode() {
         // Falls back to the old shared eggl_display_mode option so sites that
         // set it before the notice/label modes were split keep their choice.
-        $default = get_option('eggl_display_mode', 'popup');
+        $default = get_option('eggl_display_mode', 'nested');
         $val = get_option('eggl_garan_display_mode', $default);
         $this->render_display_mode_select('eggl_garan_display_mode', $val);
         echo '<p class="description">' . esc_html__('How the GARAN durability label displays on the product page.', 'garanlabs-eu-guarantee-notice-durability-labels') . '</p>';
@@ -341,8 +359,8 @@ class EGGL_Settings {
 
     public function field_notice_custom_text() {
         $text = get_option('eggl_notice_custom_text', '');
-        echo '<input type="text" class="regular-text" name="eggl_notice_custom_text" id="eggl_notice_custom_text" value="' . esc_attr($text) . '" placeholder="' . esc_attr__('e.g. Click here to see your legal guarantee rights', 'garanlabs-eu-guarantee-notice-durability-labels') . '">';
-        echo '<p class="description">' . esc_html__('Shown on the front end as a plain clickable text — click opens the same legal-guarantee notice. Only used when Row style is set to "Custom"; falls back to the notice title if left empty.', 'garanlabs-eu-guarantee-notice-durability-labels') . '</p>';
+        echo '<input type="text" class="regular-text" name="eggl_notice_custom_text" id="eggl_notice_custom_text" value="' . esc_attr($text) . '" placeholder="' . esc_attr(EGGL_I18N::t('s_header_notice')) . '">';
+        echo '<p class="description">' . esc_html__('Text shown on the compact notice row for every Row style — click opens the legal-guarantee notice. Leave empty to use the default, "Your legal guarantee rights", in your store\'s language.', 'garanlabs-eu-guarantee-notice-durability-labels') . '</p>';
     }
 
     public function field_notice_custom_size() {
@@ -350,7 +368,7 @@ class EGGL_Settings {
 
         echo '<label class="eggl-dim-field">' . esc_html__('Font size (px)', 'garanlabs-eu-guarantee-notice-durability-labels')
             . '<input type="number" name="eggl_notice_custom_size" id="eggl_notice_custom_size" min="10" max="48" step="1" value="' . esc_attr($size) . '"></label>';
-        echo '<p class="description">' . esc_html__('Text size of the custom trigger; the shield icon and chevron scale with it automatically.', 'garanlabs-eu-guarantee-notice-durability-labels') . '</p>';
+        echo '<p class="description">' . esc_html__('Text size of the notice row for every Row style (default 14). With the Custom style, the shield icon and chevron scale with it automatically.', 'garanlabs-eu-guarantee-notice-durability-labels') . '</p>';
     }
 
     public function field_notice_manual_placement() {
@@ -367,6 +385,14 @@ class EGGL_Settings {
     public function field_garan_position() {
         $this->render_position_select('eggl_garan_position', get_option('eggl_garan_position', 'after_excerpt'));
         echo '<p class="description">' . esc_html__('Where the GARAN durability label appears on the product page.', 'garanlabs-eu-guarantee-notice-durability-labels') . '</p>';
+    }
+
+    public function field_notice_width() {
+        $width = (int) get_option('eggl_notice_width', 460);
+
+        echo '<label class="eggl-dim-field">' . esc_html__('Maximum width (px)', 'garanlabs-eu-guarantee-notice-durability-labels')
+            . '<input type="number" name="eggl_notice_width" id="eggl_notice_width" min="200" max="1200" step="1" value="' . esc_attr($width) . '"></label>';
+        echo '<p class="description">' . esc_html__('How wide the notice can grow on the product page — the compact row, the expanded graphic in "nested" mode, and the graphic in "full" mode. It never exceeds the space available, and the graphic keeps its proportions. Default 460.', 'garanlabs-eu-guarantee-notice-durability-labels') . '</p>';
     }
 
     public function field_garan_width() {
@@ -468,7 +494,7 @@ class EGGL_Settings {
     }
 
     public function render() {
-        if (!current_user_can('manage_woocommerce')) return;
+        if (!current_user_can(self::capability())) return;
         // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only tab switch, no state change.
         $tab = (isset($_GET['tab']) && sanitize_key(wp_unslash($_GET['tab'])) === 'advanced') ? 'advanced' : 'display';
         include EGGL_PATH . 'admin/views/eggl-settings-page.php';

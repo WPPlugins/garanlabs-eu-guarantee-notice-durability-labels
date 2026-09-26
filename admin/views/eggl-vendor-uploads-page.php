@@ -17,7 +17,7 @@ if (!defined('ABSPATH')) exit;
   <?php elseif (isset($_GET['eggl_removed'])): ?>
     <div class="notice notice-success is-dismissible"><p><?php echo esc_html__('Vendor GARAN label image removed — this product now uses the generated label again.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p></div>
   <?php elseif (isset($_GET['eggl_error'])): ?>
-    <div class="notice notice-error is-dismissible"><p><?php echo esc_html__('Could not save — choose both a product and an image.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p></div>
+    <div class="notice notice-error is-dismissible"><p><?php echo esc_html__('Could not save — choose a product and an image, and enter the duration in years.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p></div>
   <?php endif; ?>
 
   <div class="notice notice-warning inline">
@@ -54,12 +54,12 @@ if (!defined('ABSPATH')) exit;
         </div>
 
         <div class="eggl-row">
-          <div class="eggl-row__label"><label for="eggl_vendor_years"><?php echo esc_html__('Duration (years)', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></label></div>
+          <div class="eggl-row__label"><label for="eggl_vendor_years"><?php echo esc_html__('Duration (years)', 'garanlabs-eu-guarantee-notice-durability-labels'); ?> <span class="required" style="color:#b32d2e" aria-hidden="true">*</span></label></div>
           <div class="eggl-row__control">
             <label class="eggl-dim-field">
-              <input type="number" name="eggl_vendor_years" id="eggl_vendor_years" min="1" step="1">
+              <input type="number" name="eggl_vendor_years" id="eggl_vendor_years" min="1" step="1" required aria-required="true">
             </label>
-            <p class="description"><?php echo esc_html__('Optional — only used for the compact preview badge shown before a shopper clicks to see the full image (e.g. "5 | GARAN"). Doesn\'t require also filling in this product\'s own Duration field under Product data → EU Guarantee. Leave blank to leave that number off the badge.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
+            <p class="description"><?php echo esc_html__('Required — shown on the compact preview badge before a shopper clicks to see the full image (e.g. "5 | GARAN"). Doesn\'t require also filling in this product\'s own Duration field under Product data → EU Guarantee.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
           </div>
         </div>
 
