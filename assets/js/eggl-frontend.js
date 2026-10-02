@@ -53,6 +53,7 @@
 
     var opener = e.target.closest && e.target.closest('[data-eggl-open]');
     if (opener) {
+      if (opener.tagName === 'A') e.preventDefault(); // menu-link variant: don't jump to the #anchor
       var modal = document.getElementById(opener.getAttribute('data-eggl-open'));
       lastTrigger = opener;
       openModal(modal, opener.getAttribute('data-eggl-tab'));

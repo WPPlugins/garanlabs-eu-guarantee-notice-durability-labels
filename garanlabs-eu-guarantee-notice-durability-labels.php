@@ -1,11 +1,11 @@
 <?php
 /**
- * Plugin Name: EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce
- * Description: Add the official EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label to WooCommerce — product pages, checkout, and order emails, in 24 EU languages. Also works without WooCommerce via shortcodes and blocks.
- * Version: 1.9.4
+ * Plugin Name: EU Consumer Rights for WooCommerce – Guarantee Notice, GARAN Label & Withdrawal Button
+ * Description: Add the official EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label to WooCommerce — product pages, checkout, and order emails, in 24 EU languages — plus an EU order withdrawal button (Directive (EU) 2023/2673). Also works without WooCommerce via shortcodes and blocks.
+ * Version: 2.0.0
  * Author: GARAN Labs
- * License: GPLv2 or later
- * License URI: https://www.gnu.org/licenses/gpl-2.0.html
+ * License: GPLv3 or later
+ * License URI: https://www.gnu.org/licenses/gpl-3.0.html
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Text Domain: garanlabs-eu-guarantee-notice-durability-labels
@@ -14,7 +14,7 @@
 
 if (!defined('ABSPATH')) exit;
 
-define('EGGL_VERSION', '1.9.4');
+define('EGGL_VERSION', '2.0.0');
 define('EGGL_FILE', __FILE__);
 define('EGGL_PATH', plugin_dir_path(__FILE__));
 define('EGGL_URL', plugin_dir_url(__FILE__));
@@ -44,6 +44,7 @@ require_once EGGL_PATH . 'admin/class-eggl-health.php';
 require_once EGGL_PATH . 'admin/class-eggl-admin-notices.php';
 require_once EGGL_PATH . 'admin/class-eggl-garan-raster.php';
 require_once EGGL_PATH . 'public/class-eggl-frontend.php';
+require_once EGGL_PATH . 'withdrawal/bootstrap.php';
 
 register_activation_hook(__FILE__, ['EGGL_Activator', 'activate']);
 
@@ -61,3 +62,6 @@ add_action('plugins_loaded', function () {
     $plugin = new EGGL_Core();
     $plugin->run();
 });
+
+// EU order withdrawal button (WooCommerce only); independent of the standalone withdrawal plugin.
+add_action('plugins_loaded', ['EGGL_Withdrawal_Module', 'boot'], 20);

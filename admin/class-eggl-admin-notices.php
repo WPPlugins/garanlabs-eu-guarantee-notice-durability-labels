@@ -2,10 +2,11 @@
 if (!defined('ABSPATH')) exit;
 
 /**
- * Two dismissible admin notices: a one-time welcome after first activation
- * pointing to the settings page, and a review request once the plugin has
- * been in use for a day. Both are dismissed through admin-post.php with a
- * nonce, and only shown to users who can manage the plugin's settings.
+ * Dismissible admin notices: a one-time welcome after first activation
+ * pointing to the settings page, a one-time announcement of the order
+ * withdrawal feature (2.0), and a review request once the plugin has been in
+ * use for a day. All are dismissed through admin-post.php with a nonce, and
+ * only shown to users who can manage the plugin's settings.
  */
 class EGGL_Admin_Notices {
 
@@ -34,13 +35,48 @@ class EGGL_Admin_Notices {
                 delete_option('eggl_show_welcome');
             } else {
                 $this->render_welcome();
-                return; // never stack the review request on top of the welcome
             }
         }
 
-        // Review request: only on the dashboard, the plugins list and this plugin's own screens.
-        if ($screen_id !== 'dashboard' && $screen_id !== 'plugins' && !$on_settings) return;
+        // Withdrawal feature announcement: done once the merchant has opened the Withdrawals screen.
+        $on_withdrawals = strpos($screen_id, 'eggl-withdrawals') !== false;
+        if ($on_withdrawals && $this->withdrawal_notice_due()) {
+            update_option('eggl_wd_feature_notice', 'dismissed', false);
+        }
+
+        if ($this->withdrawal_notice_due()) {
+            // Feature announcement: only on the dashboard, the plugins list and this plugin's own screens.
+            $on_plugin_screen = $on_settings || strpos($screen_id, EGGL_Vendor_Uploads::PAGE_SLUG) !== false;
+            if ($screen_id === 'dashboard' || $screen_id === 'plugins' || $on_plugin_screen) {
+                $this->render_withdrawal_feature();
+            }
+        }
+
+        // Review request: on every admin screen.
         if ($this->review_due()) $this->render_review();
+    }
+
+    private function withdrawal_notice_due() {
+        return class_exists('\\EGGL\\Withdrawal\\Package', false)
+            && get_option('eggl_wd_feature_notice') !== 'dismissed';
+    }
+
+    private function render_withdrawal_feature() {
+        $settings_url = admin_url('admin.php?page=eggl-withdrawals');
+        $is_live      = function_exists('eggl_wd_has_public_withdrawal_page') && eggl_wd_has_public_withdrawal_page();
+        ?>
+        <div class="notice notice-info eggl-admin-notice eggl-admin-notice--withdrawal">
+            <p><strong><?php esc_html_e('New: EU order withdrawal button', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></strong></p>
+            <p><?php esc_html_e('From 19 June 2026, online shops selling to consumers in the EU must offer an easy way to withdraw from a contract online (Directive (EU) 2023/2673). This plugin now adds a withdrawal form, a "Withdraw from contract" button in the footer and header menu, and a Withdraw button in My account, with confirmation emails and a list of requests to confirm or reject.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
+            <p><?php echo esc_html($is_live
+                ? __('Your withdrawal page is live. Review the settings and manage incoming requests under EU Guarantee & GARAN → Withdrawals.', 'garanlabs-eu-guarantee-notice-durability-labels')
+                : __('A "Withdraw from contract" page has been created as a draft, so nothing has changed on your shop yet. Review the settings, then publish the page to switch it on.', 'garanlabs-eu-guarantee-notice-durability-labels')); ?></p>
+            <p>
+                <a class="button button-primary" href="<?php echo esc_url($settings_url); ?>"><?php esc_html_e('Set up withdrawals', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></a>
+                <a class="button-link" style="margin-left:8px" href="<?php echo esc_url($this->dismiss_url('withdrawal_feature')); ?>"><?php esc_html_e('Dismiss', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></a>
+            </p>
+        </div>
+        <?php
     }
 
     private function review_due() {
@@ -96,6 +132,9 @@ class EGGL_Admin_Notices {
         switch ($which) {
             case 'welcome':
                 delete_option('eggl_show_welcome');
+                break;
+            case 'withdrawal_feature':
+                update_option('eggl_wd_feature_notice', 'dismissed', false);
                 break;
             case 'review_done':
                 update_option('eggl_review_state', 'done');

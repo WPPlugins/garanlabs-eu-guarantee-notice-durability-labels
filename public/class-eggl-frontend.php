@@ -973,7 +973,7 @@ class EGGL_Frontend {
      * "list all pages" fallback WordPress shows (e.g. Home / Cart / Checkout)
      * when no menu has been created yet.
      */
-    private function resolve_menu_locations() {
+    public static function resolve_menu_locations() {
         $registered = get_registered_nav_menus();
         if (!$registered) return [];
 

@@ -103,6 +103,10 @@ button.eggl-row--trigger{appearance:none;-webkit-appearance:none;font:inherit;te
 
 /* Nav-menu-item placement: inherit the theme's own menu-link look, like Home / Cart / Checkout */
 li.eggl-header-notice-menu-item{list-style:none}
+/* Classic menus: the item is a theme-styled <a class="menu-link"> directly in the <li>; the hover preview hangs off the <li>. */
+li.eggl-header-notice-menu-item:not(.wp-block-navigation-item){position:relative}
+li.eggl-header-notice-menu-item:hover > .eggl-header-notice__popover,
+li.eggl-header-notice-menu-item:focus-within > .eggl-header-notice__popover{display:block}
 .eggl-header-notice-menu-item .eggl-header-notice__wrap{display:inline-flex;align-items:center}
 .eggl-header-notice-menu-item .eggl-header-notice__link{color:inherit;font-size:inherit;text-decoration:none}
 .eggl-header-notice-menu-item .eggl-header-notice__link:hover,

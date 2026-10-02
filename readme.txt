@@ -1,12 +1,12 @@
-=== EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce ===
+=== EU Consumer Rights for WooCommerce – Guarantee Notice, GARAN Label & Withdrawal Button ===
 Contributors: garanlabs
 Tags: legal guarantee, warranty, garan, durability label, guarantee notice
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.9.4
-License: GPLv2 or later
-License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Stable tag: 2.0.0
+License: GPLv3 or later
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
 Add the official EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label to WooCommerce — product pages, checkout, and order emails, in 24 EU languages.
 
@@ -57,6 +57,21 @@ EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce is an indepen
 * Site-wide enable/disable toggle independent of per-product settings.
 * **Vendor GARAN label image upload**: if a manufacturer or vendor already supplies you with a ready-made GARAN durability label image for a product, upload it on the dedicated **"Vendor GARAN Labels"** admin page (under EU Guarantee & GARAN) — it then replaces the generated label everywhere it would normally show for that product: product page, checkout, cart, shortcode/block, and order-confirmation emails (link, embedded, and attachment formats alike). Qualifies the product on its own, with no need to also fill in its Duration/Brand/Model fields — a required "Duration (years)" field on the same page fills in the compact preview badge's number.
 
+**EU Order Withdrawal Button (Directive (EU) 2023/2673)** — requires WooCommerce
+
+* A withdrawal form page ("Withdraw from contract") is created as a draft with the `[eggl_wd_order_withdrawal_request_form]` shortcode — publish it to switch the withdrawal feature on.
+* Optional **withdrawal button in the footer** (shop pages only, or every page), and an optional **"Withdraw from contract" link in the header menu** (desktop and mobile, classic and block themes). Place the button anywhere else with `[eggl_wd_order_withdrawal_button]`. The button wording can be changed under Withdrawals → Settings → Button text.
+* **My account integration**: a "Withdraw" button next to each order that can still be withdrawn, in My account → Orders and on the order's own page.
+* **Partial withdrawals**: customers choose which items (and how many) to withdraw. Guests get a "Choose items" link in their confirmation email once their email matches the order.
+* **Guest validation** levels (none, order number or email, order must exist, order and email must match), plus built-in spam protection (honeypot field, submit-time check, IP limits).
+* Configurable withdrawal period (days from completion), non-refundable product types (virtual by default), mandatory form fields, and an optional "additional information" field.
+* Five emails: request received (customer), new request (admin), request confirmed, request rejected with reason (customer), and request deleted (admin) — all editable under WooCommerce → Settings → Emails.
+* **Manage requests** under EU Guarantee & GARAN → Withdrawals → Requests: confirm, reject or delete individually or in bulk, search, filter by status, preview. Requests also show on the WooCommerce order screen, with "Pending withdrawal" and "Withdrawn" order statuses.
+* Refunds on a confirmed withdrawal are linked to it automatically; withdrawn quantities are shown to the customer on their order.
+* Privacy tools: withdrawal data is included in WordPress personal-data export and erasure.
+* Independent of the standalone "EU Order Withdrawal Button for WooCommerce" plugin: it keeps its own requests, statuses, emails and settings, so both can be active at once. Theme template overrides go in `woocommerce/eggl-withdrawal/`.
+* Based on "EU Order Withdrawal Button for WooCommerce" by vendidero (GPLv3).
+
 **Under the hood**
 
 * **Site Health checks**: Tools → Site Health (and a status panel at the top of the settings page) tells you in plain words when the notice or the label is not actually being shown, and what to change.
@@ -70,7 +85,7 @@ EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce is an indepen
 * Fully translatable admin interface, with a dedicated text domain.
 * Clean removal: settings are kept on delete/reinstall by default, or fully wiped via an opt-in "delete all settings on uninstall" toggle.
 
-**Keywords:** EU legal guarantee notice, Gewährleistung, Gewährleistungshinweis, garantie légale de conformité, garantía legal de conformidad, garanzia legale di conformità, wettelijke garantie, guarantee of conformity, GARAN durability label, durability label, Regulation (EU) 2025/1960, Consumer Rights Directive, WooCommerce warranty, WooCommerce guarantee plugin, consumer rights notice, product guarantee label, EU consumer protection, warranty notice WooCommerce.
+**Keywords:** EU legal guarantee notice, EU withdrawal button, Widerrufsbutton, right of withdrawal, Directive (EU) 2023/2673, Gewährleistung, Gewährleistungshinweis, garantie légale de conformité, garantía legal de conformidad, garanzia legale di conformità, wettelijke garantie, guarantee of conformity, GARAN durability label, durability label, Regulation (EU) 2025/1960, Consumer Rights Directive, WooCommerce warranty, WooCommerce guarantee plugin, consumer rights notice, product guarantee label, EU consumer protection, warranty notice WooCommerce.
 
 == Installation ==
 
@@ -121,6 +136,9 @@ Each field is measured against the space the official label leaves for it, using
 = Can I use my own label image instead of the generated one? =
 Yes. If a manufacturer or vendor already supplies a ready-made GARAN label graphic for a product, upload it on the "Vendor GARAN Labels" admin page (search for the product, pick the image). It then replaces the generated label everywhere for that product — product page, checkout, cart, and order emails — until you remove it.
 
+= Does it include an order withdrawal button (Directive (EU) 2023/2673)? =
+Yes, with WooCommerce. A "Withdraw from contract" page (slug `contract-withdrawal`) with the `[eggl_wd_order_withdrawal_request_form]` shortcode is created as a draft; once published, a withdrawal button appears in the shop footer (or place it with `[eggl_wd_order_withdrawal_button]`). Manage requests and settings under EU Guarantee & GARAN → Withdrawals. It is independent of the standalone "EU Order Withdrawal Button for WooCommerce" plugin (own requests, statuses, emails and settings), so both can be active at once. This module is based on that plugin by vendidero (GPLv3). Theme template overrides go in `woocommerce/eggl-withdrawal/`.
+
 == Screenshots ==
 
 1. Legal Guarantee Notice (Annex I) settings.
@@ -131,8 +149,27 @@ Yes. If a manufacturer or vendor already supplies a ready-made GARAN label graph
 6. Site preview1
 7. Site preview 2
 8. Site preview 3
+9. Withdrawal admin Settings
+10. Withdrawal customers facing form
+11. Withdrawal requests handling area
 
 == Changelog ==
+
+= 2.0.0 =
+* New: EU order withdrawal button (Directive (EU) 2023/2673) for WooCommerce stores, managed under EU Guarantee & GARAN → Withdrawals (Settings and Requests tabs).
+* New: withdrawal form page and shortcodes `[eggl_wd_order_withdrawal_request_form]` and `[eggl_wd_order_withdrawal_button]`.
+* New: optional withdrawal button in the footer and optional "Withdraw from contract" link in the header menu.
+* New: "Button text" setting to change the wording of the withdrawal button and header link (defaults to "Withdraw from contract" in each visitor's language).
+* New: "Withdraw" button in My account for orders that can still be withdrawn.
+* New: partial withdrawals — customers and verified guests choose the items to withdraw.
+* The order list on the withdrawal form only shows orders that can still be withdrawn (within the withdrawal period, with items left).
+* New: five withdrawal emails, "Pending withdrawal" and "Withdrawn" order statuses, and withdrawal details on the order screen.
+* New: withdrawal requests list with confirm, reject, delete, bulk actions and search. Rejecting opens a popup for the reason that is sent to the customer.
+* New: withdrawal data in WordPress personal-data export and erasure.
+* New: a one-time admin notice introducing the withdrawal feature, with a link to its settings.
+* The withdrawal module runs independently of the standalone "EU Order Withdrawal Button for WooCommerce" plugin; both can be active at the same time.
+* Declared compatibility with WooCommerce High-Performance Order Storage and the block-based cart and checkout.
+* License is now GPLv3 or later, as the withdrawal module is based on GPLv3 code.
 
 = 1.9.4 =
 * "Duration (years)" is now required when saving a vendor GARAN label image.
@@ -206,3 +243,8 @@ Yes. If a manufacturer or vendor already supplies a ready-made GARAN label graph
 
 = 1.0.0 =
 * Initial release: EU legal-guarantee notice (Annex I) in 24 languages and the GARAN durability label (Annex II), with a tabbed-modal product-page widget and a dedicated product data tab for guarantee fields.
+
+== Upgrade Notice ==
+
+= 2.0.0 =
+Adds an EU order withdrawal button for WooCommerce. Nothing changes on your store until you publish the new "Withdraw from contract" draft page under Pages.

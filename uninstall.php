@@ -30,6 +30,13 @@ foreach ($eggl_options as $eggl_opt) {
     delete_option($eggl_opt);
 }
 
+// Withdrawal module settings (eggl_wd_*). Withdrawal requests themselves are kept — they are
+// records of customers exercising a legal right and may need to be retained.
+global $wpdb;
+// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- uninstall cleanup.
+$wpdb->query($wpdb->prepare("DELETE FROM {$wpdb->options} WHERE option_name LIKE %s", $wpdb->esc_like('eggl_wd_') . '%'));
+wp_cache_flush();
+
 // Browser-drawn GARAN email images (EGGL_Garan_Raster), if any were ever created.
 $eggl_uploads = wp_upload_dir(null, false);
 $eggl_cache   = trailingslashit($eggl_uploads['basedir']) . 'eggl-garan/';

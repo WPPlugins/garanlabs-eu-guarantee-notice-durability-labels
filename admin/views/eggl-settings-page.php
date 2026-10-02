@@ -6,7 +6,7 @@ $eggl_page     = ($tab === 'advanced') ? 'eggl-tab-advanced' : 'eggl-tab-display
 ?>
 <div class="wrap eggl-settings">
   <div class="eggl-page-header">
-    <h1><?php echo esc_html__('EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></h1>
+    <h1><?php echo esc_html__('EU Consumer Rights for WooCommerce – Guarantee Notice, GARAN Label & Withdrawal Button', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></h1>
     <p class="eggl-lede"><?php echo esc_html__('Display the harmonised EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label on your product pages, in 24 languages. This plugin is a display helper and does not provide legal advice or guarantee compliance.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
   </div>
 
