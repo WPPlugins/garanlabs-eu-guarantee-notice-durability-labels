@@ -90,6 +90,9 @@ class EGGL_Core {
         $this->loader->add_action('woocommerce_after_cart_item_name', $frontend, 'render_cart_garan_name', 10, 2);
         $this->loader->add_action('wp_enqueue_scripts', $frontend, 'enqueue_checkout_garan_block_assets', 20);
 
+        // Fix each order line's legal guarantee period at purchase (per-product override, EU Guarantee tab).
+        add_action('woocommerce_checkout_create_order_line_item', ['EGGL_Product_Fields', 'snapshot_legal_months'], 10, 4);
+
         $this->loader->add_action('init', $frontend, 'register_manual_placement');
         $this->loader->add_action('enqueue_block_editor_assets', $frontend, 'enqueue_block_editor_assets');
     }

@@ -1,17 +1,19 @@
 # Translation of garanlabs-eu-guarantee-notice-durability-labels in Latviesu
 msgid ""
 msgstr ""
-"Project-Id-Version: EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce 2.0.0\n"
+"Project-Id-Version: EU Legal-Guarantee Notice & GARAN Durability Label for "
+"WooCommerce 2.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-30 17:19+0530\n"
-"PO-Revision-Date: 2026-10-01 04:32+0000\n"
+"POT-Creation-Date: 2026-10-05 17:30+0530\n"
+"PO-Revision-Date: 2026-10-05 12:09+0000\n"
 "Last-Translator: GARAN Labs <support@garanlabs.eu>\n"
 "Language-Team: Latviesu <LL@li.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
 "X-Generator: manual\n"
 
 #: admin/class-eggl-admin-notices.php:69
@@ -19,16 +21,37 @@ msgid "New: EU order withdrawal button"
 msgstr "Jaunums: ES pasūtījuma atteikuma poga"
 
 #: admin/class-eggl-admin-notices.php:70
-msgid "From 19 June 2026, online shops selling to consumers in the EU must offer an easy way to withdraw from a contract online (Directive (EU) 2023/2673). This plugin now adds a withdrawal form, a \"Withdraw from contract\" button in the footer and header menu, and a Withdraw button in My account, with confirmation emails and a list of requests to confirm or reject."
-msgstr "No 2026. gada 19. jūnija interneta veikaliem, kas pārdod patērētājiem ES, ir jānodrošina vienkāršs veids, kā tiešsaistē atteikties no līguma (Direktīva (ES) 2023/2673). Šis spraudnis tagad pievieno atteikuma veidlapu, pogu \"Atteikties no līguma\" kājenes un galvenes izvēlnē un pogu \"Atteikties\" sadaļā Mans konts, kā arī apstiprinājuma e-pastus un pieprasījumu sarakstu apstiprināšanai vai noraidīšanai."
+msgid ""
+"From 19 June 2026, online shops selling to consumers in the EU must offer an "
+"easy way to withdraw from a contract online (Directive (EU) 2023/2673). This "
+"plugin now adds a withdrawal form, a \"Withdraw from contract\" button in "
+"the footer and header menu, and a Withdraw button in My account, with "
+"confirmation emails and a list of requests to confirm or reject."
+msgstr ""
+"No 2026. gada 19. jūnija interneta veikaliem, kas pārdod patērētājiem ES, ir "
+"jānodrošina vienkāršs veids, kā tiešsaistē atteikties no līguma (Direktīva "
+"(ES) 2023/2673). Šis spraudnis tagad pievieno atteikuma veidlapu, pogu "
+"\"Atteikties no līguma\" kājenes un galvenes izvēlnē un pogu \"Atteikties\" "
+"sadaļā Mans konts, kā arī apstiprinājuma e-pastus un pieprasījumu sarakstu "
+"apstiprināšanai vai noraidīšanai."
 
 #: admin/class-eggl-admin-notices.php:72
-msgid "Your withdrawal page is live. Review the settings and manage incoming requests under EU Guarantee & GARAN → Withdrawals."
-msgstr "Jūsu atteikuma lapa ir publicēta. Pārskatiet iestatījumus un pārvaldiet ienākošos pieprasījumus sadaļā ES garantija un GARAN → Atteikumi."
+msgid ""
+"Your withdrawal page is live. Review the settings and manage incoming "
+"requests under EU Guarantee & GARAN → Withdrawals."
+msgstr ""
+"Jūsu atteikuma lapa ir publicēta. Pārskatiet iestatījumus un pārvaldiet "
+"ienākošos pieprasījumus sadaļā ES garantija un GARAN → Atteikumi."
 
 #: admin/class-eggl-admin-notices.php:73
-msgid "A \"Withdraw from contract\" page has been created as a draft, so nothing has changed on your shop yet. Review the settings, then publish the page to switch it on."
-msgstr "Lapa \"Atteikties no līguma\" ir izveidota kā melnraksts, tāpēc jūsu veikalā vēl nekas nav mainījies. Pārskatiet iestatījumus un pēc tam publicējiet lapu, lai to ieslēgtu."
+msgid ""
+"A \"Withdraw from contract\" page has been created as a draft, so nothing "
+"has changed on your shop yet. Review the settings, then publish the page to "
+"switch it on."
+msgstr ""
+"Lapa \"Atteikties no līguma\" ir izveidota kā melnraksts, tāpēc jūsu veikalā "
+"vēl nekas nav mainījies. Pārskatiet iestatījumus un pēc tam publicējiet "
+"lapu, lai to ieslēgtu."
 
 #: admin/class-eggl-admin-notices.php:75
 msgid "Set up withdrawals"
@@ -40,23 +63,42 @@ msgstr "Nerādīt"
 
 #: admin/class-eggl-admin-notices.php:100
 msgid "EU Legal-Guarantee Notice & GARAN Durability Label is active."
-msgstr "ES juridiskās garantijas paziņojums un GARAN izturības etiķete ir aktīvi."
+msgstr ""
+"ES juridiskās garantijas paziņojums un GARAN izturības etiķete ir aktīvi."
 
 #: admin/class-eggl-admin-notices.php:102
-msgid "The legal-guarantee notice is already showing on your product pages. Choose its language, placement and look, and switch on checkout and email copies, in the settings."
-msgstr "Juridiskās garantijas paziņojums jau tiek rādīts jūsu produktu lapās. Iestatījumos izvēlieties tā valodu, izvietojumu un izskatu un ieslēdziet tā kopijas norēķinos un e-pastos."
+msgid ""
+"The legal-guarantee notice is already showing on your product pages. Choose "
+"its language, placement and look, and switch on checkout and email copies, "
+"in the settings."
+msgstr ""
+"Juridiskās garantijas paziņojums jau tiek rādīts jūsu produktu lapās. "
+"Iestatījumos izvēlieties tā valodu, izvietojumu un izskatu un ieslēdziet tā "
+"kopijas norēķinos un e-pastos."
 
 #: admin/class-eggl-admin-notices.php:103
-msgid "WooCommerce is not active, so place the notice yourself with the [eu_guarantee_notice] shortcode or the \"EU Guarantee Notice\" block. Choose its language and look in the settings."
-msgstr "WooCommerce nav aktīvs, tāpēc izvietojiet paziņojumu paši ar īso kodu [eu_guarantee_notice] vai bloku \"ES garantijas paziņojums\". Iestatījumos izvēlieties tā valodu un izskatu."
+msgid ""
+"WooCommerce is not active, so place the notice yourself with the "
+"[eu_guarantee_notice] shortcode or the \"EU Guarantee Notice\" block. Choose "
+"its language and look in the settings."
+msgstr ""
+"WooCommerce nav aktīvs, tāpēc izvietojiet paziņojumu paši ar īso kodu "
+"[eu_guarantee_notice] vai bloku \"ES garantijas paziņojums\". Iestatījumos "
+"izvēlieties tā valodu un izskatu."
 
 #: admin/class-eggl-admin-notices.php:105
 msgid "Open settings"
 msgstr "Atvērt iestatījumus"
 
 #: admin/class-eggl-admin-notices.php:115
-msgid "Is the EU Guarantee Notice & GARAN Label plugin helping your shop get ready for the new EU rules? A short review on WordPress.org helps other shop owners find it — it takes a minute."
-msgstr "Vai spraudnis EU Guarantee Notice & GARAN Label palīdz jūsu veikalam sagatavoties jaunajiem ES noteikumiem? Īsa atsauksme vietnē WordPress.org palīdz citiem veikalu īpašniekiem to atrast — tas aizņem tikai minūti."
+msgid ""
+"Is the EU Guarantee Notice & GARAN Label plugin helping your shop get ready "
+"for the new EU rules? A short review on WordPress.org helps other shop "
+"owners find it — it takes a minute."
+msgstr ""
+"Vai spraudnis EU Guarantee Notice & GARAN Label palīdz jūsu veikalam "
+"sagatavoties jaunajiem ES noteikumiem? Īsa atsauksme vietnē WordPress.org "
+"palīdz citiem veikalu īpašniekiem to atrast — tas aizņem tikai minūti."
 
 #: admin/class-eggl-admin-notices.php:118
 msgid "Leave a review"
@@ -91,16 +133,26 @@ msgid "The legal-guarantee notice is switched off"
 msgstr "Juridiskās garantijas paziņojums ir izslēgts"
 
 #: admin/class-eggl-health.php:65
-msgid "The notice is turned off in the plugin settings, so it is not shown anywhere. Every trader selling goods to EU consumers must display it — turn \"Enable\" back on."
-msgstr "Paziņojums ir izslēgts spraudņa iestatījumos, tāpēc tas netiek rādīts nekur. Ikvienam tirgotājam, kas pārdod preces ES patērētājiem, tas ir jārāda — atkal ieslēdziet \"Iespējot\"."
+msgid ""
+"The notice is turned off in the plugin settings, so it is not shown "
+"anywhere. Every trader selling goods to EU consumers must display it — turn "
+"\"Enable\" back on."
+msgstr ""
+"Paziņojums ir izslēgts spraudņa iestatījumos, tāpēc tas netiek rādīts nekur. "
+"Ikvienam tirgotājam, kas pārdod preces ES patērētājiem, tas ir jārāda — "
+"atkal ieslēdziet \"Iespējot\"."
 
 #: admin/class-eggl-health.php:74
 msgid "The legal-guarantee notice artwork is missing"
 msgstr "Trūkst juridiskās garantijas paziņojuma attēla"
 
 #: admin/class-eggl-health.php:75
-msgid "The official notice image files are missing from the plugin folder, so the notice cannot be shown anywhere. Reinstall the plugin to restore them."
-msgstr "Spraudņa mapē trūkst oficiālā paziņojuma attēlu failu, tāpēc paziņojumu nevar parādīt nekur. Pārinstalējiet spraudni, lai tos atjaunotu."
+msgid ""
+"The official notice image files are missing from the plugin folder, so the "
+"notice cannot be shown anywhere. Reinstall the plugin to restore them."
+msgstr ""
+"Spraudņa mapē trūkst oficiālā paziņojuma attēlu failu, tāpēc paziņojumu "
+"nevar parādīt nekur. Pārinstalējiet spraudni, lai tos atjaunotu."
 
 #: admin/class-eggl-health.php:80
 msgid "The notice is shown in English instead of your language"
@@ -109,16 +161,30 @@ msgstr "Paziņojums tiek rādīts angļu valodā, nevis jūsu valodā"
 #. translators: %s: language code, e.g. "de"
 #: admin/class-eggl-health.php:82
 #, php-format
-msgid "The official notice for your display language (%s) is missing from the plugin folder, so the English version is shown instead. Reinstall the plugin to restore it."
-msgstr "Spraudņa mapē trūkst oficiālā paziņojuma jūsu attēlošanas valodai (%s), tāpēc tā vietā tiek rādīta angļu versija. Pārinstalējiet spraudni, lai to atjaunotu."
+msgid ""
+"The official notice for your display language (%s) is missing from the "
+"plugin folder, so the English version is shown instead. Reinstall the plugin "
+"to restore it."
+msgstr ""
+"Spraudņa mapē trūkst oficiālā paziņojuma jūsu attēlošanas valodai (%s), "
+"tāpēc tā vietā tiek rādīta angļu versija. Pārinstalējiet spraudni, lai to "
+"atjaunotu."
 
 #: admin/class-eggl-health.php:89
 msgid "The legal-guarantee notice is not placed automatically"
 msgstr "Juridiskās garantijas paziņojums netiek izvietots automātiski"
 
 #: admin/class-eggl-health.php:90
-msgid "Automatic placement on product pages, the checkout and order emails needs WooCommerce. Without it, add the [eu_guarantee_notice] shortcode or the \"EU Guarantee Notice\" block to your pages yourself — this plugin cannot see where you put it, so it cannot check that for you."
-msgstr "Automātiskai izvietošanai produktu lapās, norēķinos un pasūtījumu e-pastos ir nepieciešams WooCommerce. Bez tā pievienojiet savām lapām īso kodu [eu_guarantee_notice] vai bloku \"ES garantijas paziņojums\" paši — šis spraudnis neredz, kur jūs to ievietojat, tāpēc nevar to pārbaudīt jūsu vietā."
+msgid ""
+"Automatic placement on product pages, the checkout and order emails needs "
+"WooCommerce. Without it, add the [eu_guarantee_notice] shortcode or the \"EU "
+"Guarantee Notice\" block to your pages yourself — this plugin cannot see "
+"where you put it, so it cannot check that for you."
+msgstr ""
+"Automātiskai izvietošanai produktu lapās, norēķinos un pasūtījumu e-pastos "
+"ir nepieciešams WooCommerce. Bez tā pievienojiet savām lapām īso kodu "
+"[eu_guarantee_notice] vai bloku \"ES garantijas paziņojums\" paši — šis "
+"spraudnis neredz, kur jūs to ievietojat, tāpēc nevar to pārbaudīt jūsu vietā."
 
 #: admin/class-eggl-health.php:95
 msgid "product pages"
@@ -151,16 +217,26 @@ msgid "The GARAN label is placed manually"
 msgstr "GARAN etiķete tiek izvietota manuāli"
 
 #: admin/class-eggl-health.php:116
-msgid "Without WooCommerce, add the [eu_garan years=\"…\" brand=\"…\" model=\"…\"] shortcode or the \"GARAN Label\" block wherever a product carries a qualifying durability guarantee."
-msgstr "Bez WooCommerce pievienojiet īso kodu [eu_garan years=\"…\" brand=\"…\" model=\"…\"] vai bloku \"GARAN etiķete\" visur, kur produktam ir atbilstoša izturības garantija."
+msgid ""
+"Without WooCommerce, add the [eu_garan years=\"…\" brand=\"…\" model=\"…\"] "
+"shortcode or the \"GARAN Label\" block wherever a product carries a "
+"qualifying durability guarantee."
+msgstr ""
+"Bez WooCommerce pievienojiet īso kodu [eu_garan years=\"…\" brand=\"…\" "
+"model=\"…\"] vai bloku \"GARAN etiķete\" visur, kur produktam ir atbilstoša "
+"izturības garantija."
 
 #: admin/class-eggl-health.php:126
 msgid "The GARAN label is switched off"
 msgstr "GARAN etiķete ir izslēgta"
 
 #: admin/class-eggl-health.php:127
-msgid "No product has a qualifying durability guarantee filled in, so nothing is missing."
-msgstr "Nevienam produktam nav aizpildīta atbilstoša izturības garantija, tāpēc nekas netrūkst."
+msgid ""
+"No product has a qualifying durability guarantee filled in, so nothing is "
+"missing."
+msgstr ""
+"Nevienam produktam nav aizpildīta atbilstoša izturības garantija, tāpēc "
+"nekas netrūkst."
 
 #: admin/class-eggl-health.php:132
 msgid "The GARAN label is switched off, but products qualify for it"
@@ -169,19 +245,36 @@ msgstr "GARAN etiķete ir izslēgta, taču produkti tai atbilst"
 #. translators: %d: number of products
 #: admin/class-eggl-health.php:134
 #, php-format
-msgid "%d product has a qualifying durability guarantee, but the GARAN label is turned off site-wide, so it is not shown."
-msgid_plural "%d products have a qualifying durability guarantee, but the GARAN label is turned off site-wide, so it is not shown."
-msgstr[0] "%d produktam ir atbilstoša izturības garantija, taču GARAN etiķete ir izslēgta visā vietnē, tāpēc tā netiek rādīta."
-msgstr[1] "%d produktiem ir atbilstoša izturības garantija, taču GARAN etiķete ir izslēgta visā vietnē, tāpēc tā netiek rādīta."
-msgstr[2] "%d produktiem ir atbilstoša izturības garantija, taču GARAN etiķete ir izslēgta visā vietnē, tāpēc tā netiek rādīta."
+msgid ""
+"%d product has a qualifying durability guarantee, but the GARAN label is "
+"turned off site-wide, so it is not shown."
+msgid_plural ""
+"%d products have a qualifying durability guarantee, but the GARAN label is "
+"turned off site-wide, so it is not shown."
+msgstr[0] ""
+"%d produktam ir atbilstoša izturības garantija, taču GARAN etiķete ir "
+"izslēgta visā vietnē, tāpēc tā netiek rādīta."
+msgstr[1] ""
+"%d produktiem ir atbilstoša izturības garantija, taču GARAN etiķete ir "
+"izslēgta visā vietnē, tāpēc tā netiek rādīta."
+msgstr[2] ""
+"%d produktiem ir atbilstoša izturības garantija, taču GARAN etiķete ir "
+"izslēgta visā vietnē, tāpēc tā netiek rādīta."
 
 #: admin/class-eggl-health.php:141
 msgid "No product carries a GARAN label yet"
 msgstr "Nevienam produktam vēl nav GARAN etiķetes"
 
 #: admin/class-eggl-health.php:142
-msgid "The label only applies where the producer offers a free, whole-product durability guarantee of more than 2 years. Fill in the EU Guarantee tab on those products (or upload a vendor label) and it appears automatically."
-msgstr "Etiķete attiecas tikai uz gadījumiem, kad ražotājs piedāvā bezmaksas izturības garantiju visam produktam ilgāk par 2 gadiem. Aizpildiet šiem produktiem cilni \"ES garantija\" (vai augšupielādējiet piegādātāja etiķeti), un tā parādīsies automātiski."
+msgid ""
+"The label only applies where the producer offers a free, whole-product "
+"durability guarantee of more than 2 years. Fill in the EU Guarantee tab on "
+"those products (or upload a vendor label) and it appears automatically."
+msgstr ""
+"Etiķete attiecas tikai uz gadījumiem, kad ražotājs piedāvā bezmaksas "
+"izturības garantiju visam produktam ilgāk par 2 gadiem. Aizpildiet šiem "
+"produktiem cilni \"ES garantija\" (vai augšupielādējiet piegādātāja "
+"etiķeti), un tā parādīsies automātiski."
 
 #: admin/class-eggl-health.php:148
 msgid "The GARAN label is shown automatically"
@@ -203,36 +296,64 @@ msgstr "Dažām GARAN etiķetēm ir pārāk garš teksts"
 #. translators: %s: list of product names
 #: admin/class-eggl-health.php:163
 #, php-format
-msgid "The brand, model or duration is too wide for the official label on: %s. It is squeezed to fit — shorten it on the product's EU Guarantee tab."
-msgstr "Zīmols, modelis vai ilgums ir pārāk plats oficiālajai etiķetei šādiem produktiem: %s. Teksts tiek saspiests, lai ietilptu — saīsiniet to produkta cilnē \"ES garantija\"."
+msgid ""
+"The brand, model or duration is too wide for the official label on: %s. It "
+"is squeezed to fit — shorten it on the product's EU Guarantee tab."
+msgstr ""
+"Zīmols, modelis vai ilgums ir pārāk plats oficiālajai etiķetei šādiem "
+"produktiem: %s. Teksts tiek saspiests, lai ietilptu — saīsiniet to produkta "
+"cilnē \"ES garantija\"."
 
 #: admin/class-eggl-health.php:170
 msgid "The GARAN label is not shown at checkout"
 msgstr "GARAN etiķete netiek rādīta norēķinos"
 
 #: admin/class-eggl-health.php:171
-msgid "Article 8(2) of the Consumer Rights Directive names the durability label among the information to show directly before the order is placed. Turn on \"Checkout page\" in the GARAN settings."
-msgstr "Patērētāju tiesību direktīvas 8. panta 2. punktā izturības etiķete ir minēta starp informāciju, kas jāparāda tieši pirms pasūtījuma veikšanas. GARAN iestatījumos ieslēdziet \"Norēķinu lapa\"."
+msgid ""
+"Article 8(2) of the Consumer Rights Directive names the durability label "
+"among the information to show directly before the order is placed. Turn on "
+"\"Checkout page\" in the GARAN settings."
+msgstr ""
+"Patērētāju tiesību direktīvas 8. panta 2. punktā izturības etiķete ir minēta "
+"starp informāciju, kas jāparāda tieši pirms pasūtījuma veikšanas. GARAN "
+"iestatījumos ieslēdziet \"Norēķinu lapa\"."
 
 #: admin/class-eggl-health.php:180
 msgid "Your server cannot draw GARAN label images for emails"
 msgstr "Jūsu serveris nevar izveidot GARAN etiķešu attēlus e-pastiem"
 
 #: admin/class-eggl-health.php:181
-msgid "PHP's GD image extension (with FreeType) is missing, so label images for emails are drawn in your browser instead whenever you open a product in the editor. Until a product has been opened once, its emails carry a text line with a link. Ask your host to enable GD for fully automatic images."
-msgstr "Trūkst PHP attēlu paplašinājuma GD (ar FreeType), tāpēc etiķešu attēli e-pastiem tiek izveidoti jūsu pārlūkprogrammā ikreiz, kad atverat produktu redaktorā. Kamēr produkts nav atvērts vismaz reizi, tā e-pastos ir teksta rinda ar saiti. Lūdziet savam mitināšanas pakalpojumu sniedzējam iespējot GD, lai attēli tiktu veidoti pilnībā automātiski."
+msgid ""
+"PHP's GD image extension (with FreeType) is missing, so label images for "
+"emails are drawn in your browser instead whenever you open a product in the "
+"editor. Until a product has been opened once, its emails carry a text line "
+"with a link. Ask your host to enable GD for fully automatic images."
+msgstr ""
+"Trūkst PHP attēlu paplašinājuma GD (ar FreeType), tāpēc etiķešu attēli e-"
+"pastiem tiek izveidoti jūsu pārlūkprogrammā ikreiz, kad atverat produktu "
+"redaktorā. Kamēr produkts nav atvērts vismaz reizi, tā e-pastos ir teksta "
+"rinda ar saiti. Lūdziet savam mitināšanas pakalpojumu sniedzējam iespējot "
+"GD, lai attēli tiktu veidoti pilnībā automātiski."
 
 #: admin/class-eggl-product-fields.php:16
 msgid "EU Guarantee"
 msgstr "ES garantija"
 
 #: admin/class-eggl-product-fields.php:47
-msgid "Brand/Trademark is too wide for the label and will be squeezed to fit — shorten it if you can."
-msgstr "Zīmols/preču zīme ir pārāk plats etiķetei un tiks saspiests, lai ietilptu — ja iespējams, saīsiniet to."
+msgid ""
+"Brand/Trademark is too wide for the label and will be squeezed to fit — "
+"shorten it if you can."
+msgstr ""
+"Zīmols/preču zīme ir pārāk plats etiķetei un tiks saspiests, lai ietilptu — "
+"ja iespējams, saīsiniet to."
 
 #: admin/class-eggl-product-fields.php:48
-msgid "Model identifier is too wide for the label and will be squeezed to fit — shorten it if you can."
-msgstr "Modeļa identifikators ir pārāk plats etiķetei un tiks saspiests, lai ietilptu — ja iespējams, saīsiniet to."
+msgid ""
+"Model identifier is too wide for the label and will be squeezed to fit — "
+"shorten it if you can."
+msgstr ""
+"Modeļa identifikators ir pārāk plats etiķetei un tiks saspiests, lai "
+"ietilptu — ja iespējams, saīsiniet to."
 
 #: admin/class-eggl-product-fields.php:49
 msgid "Duration has too many digits for the label."
@@ -243,8 +364,11 @@ msgid "EU guarantee applies"
 msgstr "ES garantija ir piemērojama"
 
 #: admin/class-eggl-product-fields.php:72
-msgid "On for physical goods (B2C). Turn off for out-of-scope items (e.g. food)."
-msgstr "Ieslēgts fiziskām precēm (B2C). Izslēdziet precēm, uz kurām tas neattiecas (piem., pārtikai)."
+msgid ""
+"On for physical goods (B2C). Turn off for out-of-scope items (e.g. food)."
+msgstr ""
+"Ieslēgts fiziskām precēm (B2C). Izslēdziet precēm, uz kurām tas neattiecas "
+"(piem., pārtikai)."
 
 #: admin/class-eggl-product-fields.php:83
 msgid "Show GARAN label for this product"
@@ -270,6 +394,7 @@ msgid "Model identifier"
 msgstr "Modeļa identifikators"
 
 #: admin/class-eggl-product-fields.php:111
+#: gpsr/includes/class-eggl-gpsr-admin.php:101
 msgid "Saved with this product’s Update/Publish button."
 msgstr "Saglabāts ar šī produkta \"Atjaunināt/Publicēt\" pogu."
 
@@ -288,8 +413,10 @@ msgid "This is exactly how the label will render in your storefront."
 msgstr "Tieši tā etiķete izskatīsies jūsu veikalā."
 
 #: admin/class-eggl-product-fields.php:128
-msgid "This label will not show on the frontend while \"Show GARAN label\" is off."
-msgstr "Šī etiķete netiks rādīta vietnē, kamēr \"Rādīt GARAN etiķeti\" ir izslēgts."
+msgid ""
+"This label will not show on the frontend while \"Show GARAN label\" is off."
+msgstr ""
+"Šī etiķete netiks rādīta vietnē, kamēr \"Rādīt GARAN etiķeti\" ir izslēgts."
 
 #: admin/class-eggl-product-fields.php:168
 msgid "Inherited from the parent product when blank"
@@ -338,6 +465,8 @@ msgid "Settings"
 msgstr "Iestatījumi"
 
 #: admin/class-eggl-settings.php:137
+#: gpsr/includes/class-eggl-gpsr-settings.php:75
+#: price-history/admin/settings.php:42
 msgid "General"
 msgstr "Vispārīgi"
 
@@ -350,6 +479,10 @@ msgid "Legal Guarantee Notice (Annex I)"
 msgstr "Juridiskās garantijas paziņojums (I pielikums)"
 
 #: admin/class-eggl-settings.php:144 admin/class-eggl-settings.php:171
+#: price-history/modules/anchor-price/admin.php:66
+#: price-history/modules/chart/admin.php:142
+#: price-history/modules/digital-price-list/admin.php:139
+#: price-history/modules/lowest-price/admin.php:60
 msgid "Enable"
 msgstr "Iespējot"
 
@@ -361,7 +494,7 @@ msgstr "Attēlošanas režīms"
 msgid "Row style"
 msgstr "Rindas stils"
 
-#: admin/class-eggl-settings.php:150
+#: admin/class-eggl-settings.php:150 price-history/modules/chart/admin.php:177
 msgid "Trigger text"
 msgstr "Aktivizētāja teksts"
 
@@ -410,6 +543,8 @@ msgid "Checkout badge size"
 msgstr "Nozīmītes izmērs norēķinos"
 
 #: admin/class-eggl-settings.php:190 admin/views/eggl-settings-page.php:19
+#: gpsr/includes/class-eggl-gpsr-settings.php:102
+#: price-history/modules/digital-price-list/admin.php:198
 msgid "Advanced"
 msgstr "Papildu"
 
@@ -418,28 +553,52 @@ msgid "Plugin credit"
 msgstr "Spraudņa atzīme"
 
 #: admin/class-eggl-settings.php:194
+#: gpsr/includes/class-eggl-gpsr-settings.php:107
 msgid "On plugin deletion"
 msgstr "Dzēšot spraudni"
 
 #: admin/class-eggl-settings.php:199
-msgid "Settings that apply site-wide, to both the legal-guarantee notice and the GARAN label."
-msgstr "Iestatījumi, kas attiecas uz visu vietni — gan juridiskās garantijas paziņojumu, gan GARAN etiķeti."
+msgid ""
+"Settings that apply site-wide, to both the legal-guarantee notice and the "
+"GARAN label."
+msgstr ""
+"Iestatījumi, kas attiecas uz visu vietni — gan juridiskās garantijas "
+"paziņojumu, gan GARAN etiķeti."
 
 #: admin/class-eggl-settings.php:203
-msgid "Everything related to the harmonised EU legal-guarantee notice: where and how it appears."
-msgstr "Viss, kas saistīts ar saskaņoto ES juridiskās garantijas paziņojumu: kur un kā tas parādās."
+msgid ""
+"Everything related to the harmonised EU legal-guarantee notice: where and "
+"how it appears."
+msgstr ""
+"Viss, kas saistīts ar saskaņoto ES juridiskās garantijas paziņojumu: kur un "
+"kā tas parādās."
 
 #: admin/class-eggl-settings.php:207
-msgid "Everything related to the GARAN commercial durability label: where and how it appears. Set the manufacturer guarantee per product under Product data → EU Guarantee."
-msgstr "Viss, kas saistīts ar komerciālo GARAN izturības etiķeti: kur un kā tā parādās. Iestatiet ražotāja garantiju katram produktam sadaļā Produkta dati → ES garantija."
+msgid ""
+"Everything related to the GARAN commercial durability label: where and how "
+"it appears. Set the manufacturer guarantee per product under Product data → "
+"EU Guarantee."
+msgstr ""
+"Viss, kas saistīts ar komerciālo GARAN izturības etiķeti: kur un kā tā "
+"parādās. Iestatiet ražotāja garantiju katram produktam sadaļā Produkta dati "
+"→ ES garantija."
 
 #: admin/class-eggl-settings.php:208
-msgid "Edit a WooCommerce product and open the \"EU Guarantee\" tab in the product data box. Fill Guarantee duration, brand and model there and the label appears on that product."
-msgstr "Rediģējiet WooCommerce produktu un atveriet cilni \"ES garantija\" produkta datu lodziņā. Aizpildiet tur garantijas ilgumu, zīmolu un modeli, un etiķete parādīsies šim produktam."
+msgid ""
+"Edit a WooCommerce product and open the \"EU Guarantee\" tab in the product "
+"data box. Fill Guarantee duration, brand and model there and the label "
+"appears on that product."
+msgstr ""
+"Rediģējiet WooCommerce produktu un atveriet cilni \"ES garantija\" produkta "
+"datu lodziņā. Aizpildiet tur garantijas ilgumu, zīmolu un modeli, un etiķete "
+"parādīsies šim produktam."
 
 #: admin/class-eggl-settings.php:212
-msgid "Housekeeping: plugin credit and what happens to your settings on removal."
-msgstr "Sakārtošana: spraudņa atzīme un kas notiek ar jūsu iestatījumiem, dzēšot spraudni."
+msgid ""
+"Housekeeping: plugin credit and what happens to your settings on removal."
+msgstr ""
+"Sakārtošana: spraudņa atzīme un kas notiek ar jūsu iestatījumiem, dzēšot "
+"spraudni."
 
 #: admin/class-eggl-settings.php:294
 #, php-format
@@ -447,8 +606,16 @@ msgid "Automatic — matches your site language (currently %s)"
 msgstr "Automātiski — atbilst jūsu vietnes valodai (pašlaik %s)"
 
 #: admin/class-eggl-settings.php:300
-msgid "Language of the official legal-guarantee notice (Annex I). \"Automatic\" follows your site's own language (Settings → General → Site Language) and updates if that ever changes; pick a specific language instead to keep the notice fixed regardless of site language."
-msgstr "Oficiālā juridiskās garantijas paziņojuma (I pielikums) valoda. \"Automātiski\" seko jūsu vietnes valodai (Iestatījumi → Vispārīgi → Vietnes valoda) un mainās, ja tā tiek mainīta; izvēlieties konkrētu valodu, lai paziņojums paliktu nemainīgs neatkarīgi no vietnes valodas."
+msgid ""
+"Language of the official legal-guarantee notice (Annex I). \"Automatic\" "
+"follows your site's own language (Settings → General → Site Language) and "
+"updates if that ever changes; pick a specific language instead to keep the "
+"notice fixed regardless of site language."
+msgstr ""
+"Oficiālā juridiskās garantijas paziņojuma (I pielikums) valoda. "
+"\"Automātiski\" seko jūsu vietnes valodai (Iestatījumi → Vispārīgi → Vietnes "
+"valoda) un mainās, ja tā tiek mainīta; izvēlieties konkrētu valodu, lai "
+"paziņojums paliktu nemainīgs neatkarīgi no vietnes valodas."
 
 #: admin/class-eggl-settings.php:306
 msgid "Before the product summary (above the title)"
@@ -480,15 +647,21 @@ msgstr "Pēc produkta kopsavilkuma (pie cilnēm)"
 
 #: admin/class-eggl-settings.php:326
 msgid "Popup — compact summary that opens the full graphic in a dialog"
-msgstr "Uznirstošais logs — kompakts kopsavilkums, kas atver pilnu attēlu dialoglodziņā"
+msgstr ""
+"Uznirstošais logs — kompakts kopsavilkums, kas atver pilnu attēlu "
+"dialoglodziņā"
 
 #: admin/class-eggl-settings.php:327
 msgid "Full — display the full graphic directly on the page"
 msgstr "Pilns — pilnā attēla rādīšana tieši lapā"
 
 #: admin/class-eggl-settings.php:328
-msgid "Nested — compact trigger that expands the full graphic in place when clicked (default)"
-msgstr "Iegultais — kompakts aktivizētājs, kas pēc klikšķa izvērš pilnu attēlu turpat (pēc noklusējuma)"
+msgid ""
+"Nested — compact trigger that expands the full graphic in place when clicked "
+"(default)"
+msgstr ""
+"Iegultais — kompakts aktivizētājs, kas pēc klikšķa izvērš pilnu attēlu "
+"turpat (pēc noklusējuma)"
 
 #: admin/class-eggl-settings.php:338
 msgid "How the legal-guarantee notice displays on the product page."
@@ -511,20 +684,35 @@ msgid "Custom — your own text, click to open the notice"
 msgstr "Pielāgots — jūsu paša teksts, klikšķis atver paziņojumu"
 
 #: admin/class-eggl-settings.php:357
-msgid "Visual style of the compact notice trigger shown in \"popup\" and \"nested\" display mode, and on the checkout page."
-msgstr "Kompaktā paziņojuma aktivizētāja vizuālais stils, kas redzams \"uznirstošā loga\" un \"iegultajā\" attēlošanas režīmā, kā arī norēķinu lapā."
+msgid ""
+"Visual style of the compact notice trigger shown in \"popup\" and \"nested\" "
+"display mode, and on the checkout page."
+msgstr ""
+"Kompaktā paziņojuma aktivizētāja vizuālais stils, kas redzams \"uznirstošā "
+"loga\" un \"iegultajā\" attēlošanas režīmā, kā arī norēķinu lapā."
 
 #: admin/class-eggl-settings.php:363
-msgid "Text shown on the compact notice row for every Row style — click opens the legal-guarantee notice. Leave empty to use the default, \"Your legal guarantee rights\", in your store's language."
-msgstr "Teksts, kas redzams kompaktajā paziņojuma rindā visiem rindas stiliem — klikšķis atver juridiskās garantijas paziņojumu. Atstājiet tukšu, lai izmantotu noklusējuma tekstu \"Jūsu juridiskās garantijas tiesības\" jūsu veikala valodā."
+msgid ""
+"Text shown on the compact notice row for every Row style — click opens the "
+"legal-guarantee notice. Leave empty to use the default, \"Your legal "
+"guarantee rights\", in your store's language."
+msgstr ""
+"Teksts, kas redzams kompaktajā paziņojuma rindā visiem rindas stiliem — "
+"klikšķis atver juridiskās garantijas paziņojumu. Atstājiet tukšu, lai "
+"izmantotu noklusējuma tekstu \"Jūsu juridiskās garantijas tiesības\" jūsu "
+"veikala valodā."
 
 #: admin/class-eggl-settings.php:369
 msgid "Font size (px)"
 msgstr "Fonta izmērs (px)"
 
 #: admin/class-eggl-settings.php:371
-msgid "Text size of the notice row for every Row style (default 14). With the Custom style, the shield icon and chevron scale with it automatically."
-msgstr "Paziņojuma rindas teksta izmērs visiem rindas stiliem (noklusējums 14). Pielāgotajā stilā vairoga ikona un ķeksītis mainās automātiski līdz ar to."
+msgid ""
+"Text size of the notice row for every Row style (default 14). With the "
+"Custom style, the shield icon and chevron scale with it automatically."
+msgstr ""
+"Paziņojuma rindas teksta izmērs visiem rindas stiliem (noklusējums 14). "
+"Pielāgotajā stilā vairoga ikona un ķeksītis mainās automātiski līdz ar to."
 
 #: admin/class-eggl-settings.php:375 admin/class-eggl-settings.php:438
 msgid "Shortcode:"
@@ -535,8 +723,13 @@ msgid "Or add the \"EU Guarantee Notice\" block in the editor."
 msgstr "Vai pievienojiet redaktorā bloku \"ES garantijas paziņojums\"."
 
 #: admin/class-eggl-settings.php:377
-msgid "Always available — uses the same display mode and row style settings above. Also requires \"Enable\" above to be on."
-msgstr "Vienmēr pieejams — izmanto tos pašus iepriekš norādītos attēlošanas režīma un rindas stila iestatījumus. Nepieciešams arī, lai iepriekš minētais \"Iespējot\" būtu ieslēgts."
+msgid ""
+"Always available — uses the same display mode and row style settings above. "
+"Also requires \"Enable\" above to be on."
+msgstr ""
+"Vienmēr pieejams — izmanto tos pašus iepriekš norādītos attēlošanas režīma "
+"un rindas stila iestatījumus. Nepieciešams arī, lai iepriekš minētais "
+"\"Iespējot\" būtu ieslēgts."
 
 #: admin/class-eggl-settings.php:382
 msgid "Where the legal-guarantee notice appears on the product page."
@@ -551,40 +744,78 @@ msgid "Maximum width (px)"
 msgstr "Maksimālais platums (px)"
 
 #: admin/class-eggl-settings.php:395
-msgid "How wide the notice can grow on the product page — the compact row, the expanded graphic in \"nested\" mode, and the graphic in \"full\" mode. It never exceeds the space available, and the graphic keeps its proportions. Default 460."
-msgstr "Cik plats paziņojums var būt produkta lapā — kompaktā rinda, izvērstais attēls režīmā \"iegultais\" un attēls režīmā \"pilns\". Tas nekad nepārsniedz pieejamo vietu, un attēls saglabā proporcijas. Noklusējums 460."
+msgid ""
+"How wide the notice can grow on the product page — the compact row, the "
+"expanded graphic in \"nested\" mode, and the graphic in \"full\" mode. It "
+"never exceeds the space available, and the graphic keeps its proportions. "
+"Default 460."
+msgstr ""
+"Cik plats paziņojums var būt produkta lapā — kompaktā rinda, izvērstais "
+"attēls režīmā \"iegultais\" un attēls režīmā \"pilns\". Tas nekad "
+"nepārsniedz pieejamo vietu, un attēls saglabā proporcijas. Noklusējums 460."
 
 #: admin/class-eggl-settings.php:401 admin/class-eggl-settings.php:416
 msgid "Width (px)"
 msgstr "Platums (px)"
 
 #: admin/class-eggl-settings.php:403
-msgid "Sets the size of the compact GARAN badge shown in \"popup\" and \"nested\" display mode. Height adjusts automatically to keep the graphic in proportion. Does not affect \"full\" display mode, which always shows the complete graphic at its standard size."
-msgstr "Iestata kompaktās GARAN nozīmītes izmēru, kas redzams \"uznirstošā loga\" un \"iegultajā\" attēlošanas režīmā. Augstums pielāgojas automātiski, lai saglabātu attēla proporcijas. Neietekmē \"pilno\" attēlošanas režīmu, kurā vienmēr tiek rādīts pilnais attēls standarta izmērā."
+msgid ""
+"Sets the size of the compact GARAN badge shown in \"popup\" and \"nested\" "
+"display mode. Height adjusts automatically to keep the graphic in "
+"proportion. Does not affect \"full\" display mode, which always shows the "
+"complete graphic at its standard size."
+msgstr ""
+"Iestata kompaktās GARAN nozīmītes izmēru, kas redzams \"uznirstošā loga\" un "
+"\"iegultajā\" attēlošanas režīmā. Augstums pielāgojas automātiski, lai "
+"saglabātu attēla proporcijas. Neietekmē \"pilno\" attēlošanas režīmu, kurā "
+"vienmēr tiek rādīts pilnais attēls standarta izmērā."
 
 #: admin/class-eggl-settings.php:408
 msgid "Show the label at checkout for products in the basket that have one"
 msgstr "Rādīt etiķeti norēķinos produktiem grozā, kuriem tā ir"
 
 #: admin/class-eggl-settings.php:409
-msgid "Article 8(2) of the Consumer Rights Directive names the durability label among the information that must be shown directly before the consumer places the order."
-msgstr "Patērētāju tiesību direktīvas 8. panta 2. punkts min izturības etiķeti kā informāciju, kas jāparāda patērētājam tieši pirms pasūtījuma veikšanas."
+msgid ""
+"Article 8(2) of the Consumer Rights Directive names the durability label "
+"among the information that must be shown directly before the consumer places "
+"the order."
+msgstr ""
+"Patērētāju tiesību direktīvas 8. panta 2. punkts min izturības etiķeti kā "
+"informāciju, kas jāparāda patērētājam tieši pirms pasūtījuma veikšanas."
 
 #: admin/class-eggl-settings.php:410
-msgid "Works on the classic checkout and the block checkout. Also shows on the classic Cart page, under each qualifying item's thumbnail image."
-msgstr "Darbojas klasiskajos un bloku norēķinos. Parādās arī klasiskajā groza lapā, zem katra atbilstošā produkta sīktēla."
+msgid ""
+"Works on the classic checkout and the block checkout. Also shows on the "
+"classic Cart page, under each qualifying item's thumbnail image."
+msgstr ""
+"Darbojas klasiskajos un bloku norēķinos. Parādās arī klasiskajā groza lapā, "
+"zem katra atbilstošā produkta sīktēla."
 
 #: admin/class-eggl-settings.php:418
-msgid "Sets the size of the compact GARAN badge shown at checkout and on the Cart page. Kept separate from the main \"Badge width\" above, since checkout/cart item rows are usually much narrower."
-msgstr "Iestata kompaktās GARAN nozīmītes izmēru, kas redzams norēķinos un groza lapā. Atsevišķi no iepriekšējā galvenā \"Nozīmītes platuma\", jo norēķinu/groza rindas parasti ir daudz šaurākas."
+msgid ""
+"Sets the size of the compact GARAN badge shown at checkout and on the Cart "
+"page. Kept separate from the main \"Badge width\" above, since checkout/cart "
+"item rows are usually much narrower."
+msgstr ""
+"Iestata kompaktās GARAN nozīmītes izmēru, kas redzams norēķinos un groza "
+"lapā. Atsevišķi no iepriekšējā galvenā \"Nozīmītes platuma\", jo norēķinu/"
+"groza rindas parasti ir daudz šaurākas."
 
 #: admin/class-eggl-settings.php:423
 msgid "Add the GARAN durability label to WooCommerce order confirmation emails"
-msgstr "Pievienot GARAN izturības etiķeti WooCommerce pasūtījuma apstiprinājuma e-pastiem"
+msgstr ""
+"Pievienot GARAN izturības etiķeti WooCommerce pasūtījuma apstiprinājuma e-"
+"pastiem"
 
 #: admin/class-eggl-settings.php:424
-msgid "Shown to the customer only (never in the admin's copy), once per qualifying product in the order, on the processing, on-hold, and completed order emails, and on the customer invoice email."
-msgstr "Redzams tikai klientam (nekad administratora kopijā), vienreiz katram atbilstošajam produktam pasūtījumā, e-pastos \"tiek apstrādāts\", \"aizturēts\" un \"pabeigts\", kā arī klienta rēķina e-pastā."
+msgid ""
+"Shown to the customer only (never in the admin's copy), once per qualifying "
+"product in the order, on the processing, on-hold, and completed order "
+"emails, and on the customer invoice email."
+msgstr ""
+"Redzams tikai klientam (nekad administratora kopijā), vienreiz katram "
+"atbilstošajam produktam pasūtījumā, e-pastos \"tiek apstrādāts\", "
+"\"aizturēts\" un \"pabeigts\", kā arī klienta rēķina e-pastā."
 
 #: admin/class-eggl-settings.php:430
 msgid "Short text line per product with a link that opens the label graphic"
@@ -595,64 +826,146 @@ msgid "Full label graphic (embedded per product)"
 msgstr "Pilns etiķetes attēls (iegults katram produktam)"
 
 #: admin/class-eggl-settings.php:432
-msgid "Short text line per product, with the label graphic sent as a file attachment"
-msgstr "Īsa teksta rinda katram produktam, ar etiķetes attēlu, kas nosūtīts kā pielikums"
+msgid ""
+"Short text line per product, with the label graphic sent as a file attachment"
+msgstr ""
+"Īsa teksta rinda katram produktam, ar etiķetes attēlu, kas nosūtīts kā "
+"pielikums"
 
 #: admin/class-eggl-settings.php:434
-msgid "\"Short text line\" keeps the email compact: product name and guarantee duration, with a link that opens that product's actual GARAN badge (brand/model/years) as a standalone image. \"Full label graphic\" renders that same badge as a real image directly in the email for every qualifying product — this adds real height with multiple products. \"Attachment\" keeps the same short text line but attaches each qualifying product's label graphic as a PNG file to the email instead of embedding or linking it. Rendered with the bundled font and template graphic (no server configuration needed); if that ever isn't possible it automatically falls back to the same short text line instead of showing nothing."
-msgstr "\"Īsa teksta rinda\" saglabā e-pastu kompaktu: produkta nosaukums un garantijas ilgums, ar saiti, kas atver šī produkta faktisko GARAN nozīmīti (zīmols/modelis/gadi) kā atsevišķu attēlu. \"Pilns etiķetes attēls\" attēlo to pašu nozīmīti kā īstu attēlu tieši e-pastā katram atbilstošajam produktam — tas palielina reālo augstumu, ja produktu ir vairāki. \"Pielikums\" saglabā to pašu īso teksta rindu, bet pievieno katra atbilstošā produkta etiķetes attēlu kā PNG failu e-pastam, nevis iegulst vai saista to. Tiek attēlots ar iekļauto fontu un veidnes attēlu (servera konfigurācija nav nepieciešama); ja tas kādreiz nav iespējams, automātiski tiek izmantota tā pati īsā teksta rinda, nevis nerādīt neko."
+msgid ""
+"\"Short text line\" keeps the email compact: product name and guarantee "
+"duration, with a link that opens that product's actual GARAN badge (brand/"
+"model/years) as a standalone image. \"Full label graphic\" renders that same "
+"badge as a real image directly in the email for every qualifying product — "
+"this adds real height with multiple products. \"Attachment\" keeps the same "
+"short text line but attaches each qualifying product's label graphic as a "
+"PNG file to the email instead of embedding or linking it. Rendered with the "
+"bundled font and template graphic (no server configuration needed); if that "
+"ever isn't possible it automatically falls back to the same short text line "
+"instead of showing nothing."
+msgstr ""
+"\"Īsa teksta rinda\" saglabā e-pastu kompaktu: produkta nosaukums un "
+"garantijas ilgums, ar saiti, kas atver šī produkta faktisko GARAN nozīmīti "
+"(zīmols/modelis/gadi) kā atsevišķu attēlu. \"Pilns etiķetes attēls\" attēlo "
+"to pašu nozīmīti kā īstu attēlu tieši e-pastā katram atbilstošajam produktam "
+"— tas palielina reālo augstumu, ja produktu ir vairāki. \"Pielikums\" "
+"saglabā to pašu īso teksta rindu, bet pievieno katra atbilstošā produkta "
+"etiķetes attēlu kā PNG failu e-pastam, nevis iegulst vai saista to. Tiek "
+"attēlots ar iekļauto fontu un veidnes attēlu (servera konfigurācija nav "
+"nepieciešama); ja tas kādreiz nav iespējams, automātiski tiek izmantota tā "
+"pati īsā teksta rinda, nevis nerādīt neko."
 
 #: admin/class-eggl-settings.php:439
-msgid "Placed on a single product page with no attributes, it pulls the duration/brand/model straight from that product's saved EU Guarantee data (Product data → EU Guarantee) and only shows if that product actually qualifies."
-msgstr "Ievietots atsevišķa produkta lapā bez atribūtiem, tas iegūst ilgumu/zīmolu/modeli tieši no šī produkta saglabātajiem ES garantijas datiem (Produkta dati → ES garantija) un parādās tikai tad, ja produkts faktiski atbilst prasībām."
+msgid ""
+"Placed on a single product page with no attributes, it pulls the duration/"
+"brand/model straight from that product's saved EU Guarantee data (Product "
+"data → EU Guarantee) and only shows if that product actually qualifies."
+msgstr ""
+"Ievietots atsevišķa produkta lapā bez atribūtiem, tas iegūst ilgumu/zīmolu/"
+"modeli tieši no šī produkta saglabātajiem ES garantijas datiem (Produkta "
+"dati → ES garantija) un parādās tikai tad, ja produkts faktiski atbilst "
+"prasībām."
 
 #: admin/class-eggl-settings.php:440
-msgid "Or add the \"GARAN label\" block, which defaults to the same \"use saved product data\" behaviour, or fills in the same three fields with a live preview when turned off."
-msgstr "Vai pievienojiet bloku \"GARAN etiķete\", kas pēc noklusējuma darbojas tāpat kā \"izmantot saglabātos produkta datus\", vai, izslēdzot šo iestatījumu, aizpilda tos pašus trīs laukus ar tiešraides priekšskatījumu."
+msgid ""
+"Or add the \"GARAN label\" block, which defaults to the same \"use saved "
+"product data\" behaviour, or fills in the same three fields with a live "
+"preview when turned off."
+msgstr ""
+"Vai pievienojiet bloku \"GARAN etiķete\", kas pēc noklusējuma darbojas tāpat "
+"kā \"izmantot saglabātos produkta datus\", vai, izslēdzot šo iestatījumu, "
+"aizpilda tos pašus trīs laukus ar tiešraides priekšskatījumu."
 
 #: admin/class-eggl-settings.php:441
-msgid "Give it years/brand/model explicitly — e.g. [eu_garan years=\"5\" brand=\"Acme\" model=\"AC-1200\"] — to override the saved product data and render unconditionally wherever placed, skipping the eligibility check. Uses the same display mode setting above either way. Also requires \"Enable\" above to be on."
-msgstr "Norādiet gadus/zīmolu/modeli tieši — piem., [eu_garan years=\"5\" brand=\"Acme\" model=\"AC-1200\"] — lai pārrakstītu saglabātos produkta datus un attēlotu bez nosacījumiem jebkurā vietā, kur tas ievietots, izlaižot atbilstības pārbaudi. Abos gadījumos izmanto to pašu iepriekš norādīto attēlošanas režīma iestatījumu. Nepieciešams arī, lai iepriekš minētais \"Iespējot\" būtu ieslēgts."
+msgid ""
+"Give it years/brand/model explicitly — e.g. [eu_garan years=\"5\" "
+"brand=\"Acme\" model=\"AC-1200\"] — to override the saved product data and "
+"render unconditionally wherever placed, skipping the eligibility check. Uses "
+"the same display mode setting above either way. Also requires \"Enable\" "
+"above to be on."
+msgstr ""
+"Norādiet gadus/zīmolu/modeli tieši — piem., [eu_garan years=\"5\" "
+"brand=\"Acme\" model=\"AC-1200\"] — lai pārrakstītu saglabātos produkta "
+"datus un attēlotu bez nosacījumiem jebkurā vietā, kur tas ievietots, "
+"izlaižot atbilstības pārbaudi. Abos gadījumos izmanto to pašu iepriekš "
+"norādīto attēlošanas režīma iestatījumu. Nepieciešams arī, lai iepriekš "
+"minētais \"Iespējot\" būtu ieslēgts."
 
 #: admin/class-eggl-settings.php:446
 msgid "Show the EU legal-guarantee notice on product pages"
 msgstr "Rādīt ES juridiskās garantijas paziņojumu produktu lapās"
 
 #: admin/class-eggl-settings.php:447
-msgid "Site-wide switch. Turn off to hide the notice everywhere, regardless of per-product settings."
-msgstr "Visas vietnes slēdzis. Izslēdziet, lai paslēptu paziņojumu visur, neatkarīgi no atsevišķu produktu iestatījumiem."
+msgid ""
+"Site-wide switch. Turn off to hide the notice everywhere, regardless of per-"
+"product settings."
+msgstr ""
+"Visas vietnes slēdzis. Izslēdziet, lai paslēptu paziņojumu visur, neatkarīgi "
+"no atsevišķu produktu iestatījumiem."
 
 #: admin/class-eggl-settings.php:452
 msgid "Show the GARAN durability label for qualifying products"
 msgstr "Rādīt GARAN izturības etiķeti atbilstošajiem produktiem"
 
 #: admin/class-eggl-settings.php:453
-msgid "Site-wide switch. Turn off to hide the GARAN label everywhere, even for products set up to show it. Set the manufacturer guarantee per product under Product data → EU Guarantee."
-msgstr "Visas vietnes slēdzis. Izslēdziet, lai paslēptu GARAN etiķeti visur, pat produktiem, kas iestatīti to rādīt. Iestatiet ražotāja garantiju katram produktam sadaļā Produkta dati → ES garantija."
+msgid ""
+"Site-wide switch. Turn off to hide the GARAN label everywhere, even for "
+"products set up to show it. Set the manufacturer guarantee per product under "
+"Product data → EU Guarantee."
+msgstr ""
+"Visas vietnes slēdzis. Izslēdziet, lai paslēptu GARAN etiķeti visur, pat "
+"produktiem, kas iestatīti to rādīt. Iestatiet ražotāja garantiju katram "
+"produktam sadaļā Produkta dati → ES garantija."
 
 #: admin/class-eggl-settings.php:458
-msgid "Show a \"Your legal guarantee rights\" sentence in the site header, on every page"
-msgstr "Rādīt teikumu \"Jūsu juridiskās garantijas tiesības\" vietnes galvenē, katrā lapā"
+msgid ""
+"Show a \"Your legal guarantee rights\" sentence in the site header, on every "
+"page"
+msgstr ""
+"Rādīt teikumu \"Jūsu juridiskās garantijas tiesības\" vietnes galvenē, katrā "
+"lapā"
 
 #: admin/class-eggl-settings.php:459
-msgid "Automatically added as a menu item next to Home / Cart / Checkout — in the desktop, tablet, and mobile navigation alike. The harmonised legal-guarantee notice appears in a small preview on mouse roll-over, and in full on click or tap. Falls back to a standalone banner if no navigation menu can be resolved."
-msgstr "Automātiski pievienots kā izvēlnes vienums blakus Sākums / Grozs / Norēķini — gan galddatora, gan planšetes, gan mobilajā navigācijā. Saskaņotais juridiskās garantijas paziņojums parādās nelielā priekšskatījumā, novietojot peli virs tā, un pilnībā pēc klikšķa vai pieskāriena. Ja navigācijas izvēlni nevar atrast, tiek izmantots atsevišķs baneris."
+msgid ""
+"Automatically added as a menu item next to Home / Cart / Checkout — in the "
+"desktop, tablet, and mobile navigation alike. The harmonised legal-guarantee "
+"notice appears in a small preview on mouse roll-over, and in full on click "
+"or tap. Falls back to a standalone banner if no navigation menu can be "
+"resolved."
+msgstr ""
+"Automātiski pievienots kā izvēlnes vienums blakus Sākums / Grozs / Norēķini "
+"— gan galddatora, gan planšetes, gan mobilajā navigācijā. Saskaņotais "
+"juridiskās garantijas paziņojums parādās nelielā priekšskatījumā, novietojot "
+"peli virs tā, un pilnībā pēc klikšķa vai pieskāriena. Ja navigācijas izvēlni "
+"nevar atrast, tiek izmantots atsevišķs baneris."
 
 #: admin/class-eggl-settings.php:464
-msgid "Show the legal-guarantee notice on the Checkout page, under the \"Checkout\" heading"
-msgstr "Rādīt juridiskās garantijas paziņojumu norēķinu lapā, zem virsraksta \"Norēķini\""
+msgid ""
+"Show the legal-guarantee notice on the Checkout page, under the \"Checkout\" "
+"heading"
+msgstr ""
+"Rādīt juridiskās garantijas paziņojumu norēķinu lapā, zem virsraksta "
+"\"Norēķini\""
 
 #: admin/class-eggl-settings.php:465
-msgid "Works with both the classic checkout shortcode and the block-based Checkout page."
-msgstr "Darbojas gan ar klasisko norēķinu īso kodu, gan ar bloku norēķinu lapu."
+msgid ""
+"Works with both the classic checkout shortcode and the block-based Checkout "
+"page."
+msgstr ""
+"Darbojas gan ar klasisko norēķinu īso kodu, gan ar bloku norēķinu lapu."
 
 #: admin/class-eggl-settings.php:470
 msgid "Add the notice to WooCommerce order confirmation emails"
 msgstr "Pievienot paziņojumu WooCommerce pasūtījuma apstiprinājuma e-pastiem"
 
 #: admin/class-eggl-settings.php:471
-msgid "Shown to the customer only (never in the admin's copy) on the processing, on-hold, and completed order emails, and on the customer invoice email."
-msgstr "Redzams tikai klientam (nekad administratora kopijā) e-pastos \"tiek apstrādāts\", \"aizturēts\" un \"pabeigts\", kā arī klienta rēķina e-pastā."
+msgid ""
+"Shown to the customer only (never in the admin's copy) on the processing, on-"
+"hold, and completed order emails, and on the customer invoice email."
+msgstr ""
+"Redzams tikai klientam (nekad administratora kopijā) e-pastos \"tiek "
+"apstrādāts\", \"aizturēts\" un \"pabeigts\", kā arī klienta rēķina e-pastā."
 
 #: admin/class-eggl-settings.php:477
 msgid "Full notice graphic (embedded image)"
@@ -667,24 +980,43 @@ msgid "Short text line, with the notice graphic sent as a file attachment"
 msgstr "Īsa teksta rinda, ar paziņojuma attēlu, kas nosūtīts kā pielikums"
 
 #: admin/class-eggl-settings.php:481
-msgid "\"Full notice graphic\" is embedded directly in the email so it still shows if the recipient's mail client blocks remote images by default. \"Short text line\" keeps the email compact — the link opens the same official notice graphic in a new tab instead. \"Attachment\" keeps that same short text line but attaches the official notice graphic to the email as a file instead of linking or embedding it."
-msgstr "\"Pilns paziņojuma attēls\" tiek iegults tieši e-pastā, tāpēc tas joprojām parādās, ja saņēmēja e-pasta klients pēc noklusējuma bloķē attālos attēlus. \"Īsa teksta rinda\" saglabā e-pastu kompaktu — saite tā vietā atver to pašu oficiālo paziņojuma attēlu jaunā cilnē. \"Pielikums\" saglabā to pašu īso teksta rindu, bet pievieno oficiālo paziņojuma attēlu e-pastam kā failu, nevis saista vai iegulst to."
+msgid ""
+"\"Full notice graphic\" is embedded directly in the email so it still shows "
+"if the recipient's mail client blocks remote images by default. \"Short text "
+"line\" keeps the email compact — the link opens the same official notice "
+"graphic in a new tab instead. \"Attachment\" keeps that same short text line "
+"but attaches the official notice graphic to the email as a file instead of "
+"linking or embedding it."
+msgstr ""
+"\"Pilns paziņojuma attēls\" tiek iegults tieši e-pastā, tāpēc tas joprojām "
+"parādās, ja saņēmēja e-pasta klients pēc noklusējuma bloķē attālos attēlus. "
+"\"Īsa teksta rinda\" saglabā e-pastu kompaktu — saite tā vietā atver to pašu "
+"oficiālo paziņojuma attēlu jaunā cilnē. \"Pielikums\" saglabā to pašu īso "
+"teksta rindu, bet pievieno oficiālo paziņojuma attēlu e-pastam kā failu, "
+"nevis saista vai iegulst to."
 
 #: admin/class-eggl-settings.php:486
 msgid "Show a small \"Powered by GARAN Labs\" credit under the notice"
 msgstr "Rādīt nelielu atzīmi \"Powered by GARAN Labs\" zem paziņojuma"
 
 #: admin/class-eggl-settings.php:487
-msgid "Off by default. Turn on only if you want to display the credit on your site."
-msgstr "Pēc noklusējuma izslēgts. Ieslēdziet tikai tad, ja vēlaties rādīt atzīmi savā vietnē."
+msgid ""
+"Off by default. Turn on only if you want to display the credit on your site."
+msgstr ""
+"Pēc noklusējuma izslēgts. Ieslēdziet tikai tad, ja vēlaties rādīt atzīmi "
+"savā vietnē."
 
 #: admin/class-eggl-settings.php:492
 msgid "Also delete all settings when the plugin is deleted"
 msgstr "Dzēst arī visus iestatījumus, dzēšot spraudni"
 
 #: admin/class-eggl-settings.php:493
-msgid "Off by default — settings survive a delete/reinstall. Tick only for a clean removal."
-msgstr "Pēc noklusējuma izslēgts — iestatījumi saglabājas, dzēšot/pārinstalējot. Atzīmējiet tikai pilnīgai noņemšanai."
+msgid ""
+"Off by default — settings survive a delete/reinstall. Tick only for a clean "
+"removal."
+msgstr ""
+"Pēc noklusējuma izslēgts — iestatījumi saglabājas, dzēšot/pārinstalējot. "
+"Atzīmējiet tikai pilnīgai noņemšanai."
 
 #: admin/class-eggl-vendor-uploads.php:23
 #: admin/class-eggl-vendor-uploads.php:24
@@ -701,40 +1033,87 @@ msgid "Use this image"
 msgstr "Izmantot šo attēlu"
 
 #: admin/views/eggl-settings-page.php:9
-msgid "EU Consumer Rights for WooCommerce – Guarantee Notice, GARAN Label & Withdrawal Button"
-msgstr "EU Consumer Rights for WooCommerce – Guarantee Notice, GARAN Label & Withdrawal Button"
+msgid ""
+"EU Consumer Rights for WooCommerce – Guarantee Notice, GARAN Label & "
+"Withdrawal Button"
+msgstr ""
+"EU Consumer Rights for WooCommerce – Guarantee Notice, GARAN Label & "
+"Withdrawal Button"
 
 #: admin/views/eggl-settings-page.php:10
-msgid "Display the harmonised EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label on your product pages, in 24 languages. This plugin is a display helper and does not provide legal advice or guarantee compliance."
-msgstr "Rādiet saskaņoto ES juridiskās garantijas paziņojumu (Regula (ES) 2025/1960) un GARAN izturības etiķeti produktu lapās 24 valodās. Šis spraudnis ir attēlošanas rīks un nesniedz juridiskas konsultācijas, kā arī negarantē atbilstību."
+msgid ""
+"Display the harmonised EU legal-guarantee notice (Regulation (EU) 2025/1960) "
+"and the GARAN durability label on your product pages, in 24 languages. This "
+"plugin is a display helper and does not provide legal advice or guarantee "
+"compliance."
+msgstr ""
+"Rādiet saskaņoto ES juridiskās garantijas paziņojumu (Regula (ES) 2025/1960) "
+"un GARAN izturības etiķeti produktu lapās 24 valodās. Šis spraudnis ir "
+"attēlošanas rīks un nesniedz juridiskas konsultācijas, kā arī negarantē "
+"atbilstību."
 
 #: admin/views/eggl-settings-page.php:18
+#: price-history/modules/chart/admin.php:159
 msgid "Display"
 msgstr "Attēlošana"
 
 #: admin/views/eggl-settings-page.php:71
+#: gpsr/includes/class-eggl-gpsr-settings.php:116
+#: price-history/admin/settings-api.php:946
+#: price-history/modules/price-compliance-manager/editor.php:420
 msgid "Save changes"
 msgstr "Saglabāt izmaiņas"
 
 #: admin/views/eggl-vendor-uploads-page.php:12
-msgid "If a manufacturer or vendor already supplies you with a ready-made GARAN durability label image for a product, upload it here — it then replaces this plugin's own generated label everywhere it would normally show for that product (product page, checkout, cart, and order-confirmation emails). Leave products without one alone; they keep using the label generated from their Brand/Model/Duration fields."
-msgstr "Ja ražotājs vai piegādātājs jums jau nodrošina gatavu GARAN izturības etiķetes attēlu produktam, augšupielādējiet to šeit — tas tad visur aizstāj spraudņa ģenerēto etiķeti šim produktam (produkta lapā, norēķinos, grozā un pasūtījuma apstiprinājuma e-pastos). Atstājiet neskartus produktus bez sava attēla; tie turpinās izmantot etiķeti, kas ģenerēta no to Zīmola/Modeļa/Ilguma laukiem."
+msgid ""
+"If a manufacturer or vendor already supplies you with a ready-made GARAN "
+"durability label image for a product, upload it here — it then replaces this "
+"plugin's own generated label everywhere it would normally show for that "
+"product (product page, checkout, cart, and order-confirmation emails). Leave "
+"products without one alone; they keep using the label generated from their "
+"Brand/Model/Duration fields."
+msgstr ""
+"Ja ražotājs vai piegādātājs jums jau nodrošina gatavu GARAN izturības "
+"etiķetes attēlu produktam, augšupielādējiet to šeit — tas tad visur aizstāj "
+"spraudņa ģenerēto etiķeti šim produktam (produkta lapā, norēķinos, grozā un "
+"pasūtījuma apstiprinājuma e-pastos). Atstājiet neskartus produktus bez sava "
+"attēla; tie turpinās izmantot etiķeti, kas ģenerēta no to Zīmola/Modeļa/"
+"Ilguma laukiem."
 
 #: admin/views/eggl-vendor-uploads-page.php:16
 msgid "Vendor GARAN label image saved."
 msgstr "Piegādātāja GARAN etiķetes attēls saglabāts."
 
 #: admin/views/eggl-vendor-uploads-page.php:18
-msgid "Vendor GARAN label image removed — this product now uses the generated label again."
-msgstr "Piegādātāja GARAN etiķetes attēls noņemts — šis produkts tagad atkal izmanto ģenerēto etiķeti."
+msgid ""
+"Vendor GARAN label image removed — this product now uses the generated label "
+"again."
+msgstr ""
+"Piegādātāja GARAN etiķetes attēls noņemts — šis produkts tagad atkal izmanto "
+"ģenerēto etiķeti."
 
 #: admin/views/eggl-vendor-uploads-page.php:20
-msgid "Could not save — choose a product and an image, and enter the duration in years."
-msgstr "Nevarēja saglabāt — izvēlieties produktu un attēlu un ievadiet ilgumu gados."
+msgid ""
+"Could not save — choose a product and an image, and enter the duration in "
+"years."
+msgstr ""
+"Nevarēja saglabāt — izvēlieties produktu un attēlu un ievadiet ilgumu gados."
 
 #: admin/views/eggl-vendor-uploads-page.php:24
-msgid "If a product has both a vendor image here and its own Brand/Model/Duration filled in under Product data → EU Guarantee, the vendor image wins: it always shows in place of the generated label graphic, wherever the label would normally appear. The compact preview badge (before a shopper clicks to expand it) still shows the duration you entered there, if any — only the full label graphic is replaced."
-msgstr "Ja produktam ir gan piegādātāja attēls šeit, gan savi Zīmola/Modeļa/Ilguma lauki, kas aizpildīti sadaļā Produkta dati → ES garantija, uzvar piegādātāja attēls: tas vienmēr tiek rādīts ģenerētā etiķetes attēla vietā, visur, kur etiķete parasti parādītos. Kompaktā priekšskatījuma nozīmīte (pirms pircējs noklikšķina, lai to palielinātu) joprojām rāda tur ievadīto ilgumu, ja tāds ir — tiek aizstāts tikai pilnais etiķetes attēls."
+msgid ""
+"If a product has both a vendor image here and its own Brand/Model/Duration "
+"filled in under Product data → EU Guarantee, the vendor image wins: it "
+"always shows in place of the generated label graphic, wherever the label "
+"would normally appear. The compact preview badge (before a shopper clicks to "
+"expand it) still shows the duration you entered there, if any — only the "
+"full label graphic is replaced."
+msgstr ""
+"Ja produktam ir gan piegādātāja attēls šeit, gan savi Zīmola/Modeļa/Ilguma "
+"lauki, kas aizpildīti sadaļā Produkta dati → ES garantija, uzvar piegādātāja "
+"attēls: tas vienmēr tiek rādīts ģenerētā etiķetes attēla vietā, visur, kur "
+"etiķete parasti parādītos. Kompaktā priekšskatījuma nozīmīte (pirms pircējs "
+"noklikšķina, lai to palielinātu) joprojām rāda tur ievadīto ilgumu, ja tāds "
+"ir — tiek aizstāts tikai pilnais etiķetes attēls."
 
 #: admin/views/eggl-vendor-uploads-page.php:29
 msgid "Upload a vendor label for a product"
@@ -742,6 +1121,7 @@ msgstr "Augšupielādēt piegādātāja etiķeti produktam"
 
 #: admin/views/eggl-vendor-uploads-page.php:37
 #: admin/views/eggl-vendor-uploads-page.php:83
+#: price-history/modules/price-compliance-manager/editor.php:270
 msgid "Product"
 msgstr "Produkts"
 
@@ -759,20 +1139,34 @@ msgstr "Atlasīt vai augšupielādēt attēlu"
 
 #: admin/views/eggl-vendor-uploads-page.php:51
 #: admin/views/eggl-vendor-uploads-page.php:105
+#: gpsr/includes/class-eggl-gpsr-admin.php:95
 msgid "Remove"
 msgstr "Noņemt"
 
 #: admin/views/eggl-vendor-uploads-page.php:52
-msgid "Any image file from your Media Library. It will be shown as-is — full size in \"Full\" display mode, and inside the popup/nested panel in the other modes — in place of the generated label."
-msgstr "Jebkurš attēla fails no jūsu multivides bibliotēkas. Tas tiks rādīts tāds, kāds ir — pilnā izmērā \"Pilnajā\" attēlošanas režīmā un uznirstošā/iegultā panelī citos režīmos — ģenerētās etiķetes vietā."
+msgid ""
+"Any image file from your Media Library. It will be shown as-is — full size "
+"in \"Full\" display mode, and inside the popup/nested panel in the other "
+"modes — in place of the generated label."
+msgstr ""
+"Jebkurš attēla fails no jūsu multivides bibliotēkas. Tas tiks rādīts tāds, "
+"kāds ir — pilnā izmērā \"Pilnajā\" attēlošanas režīmā un uznirstošā/iegultā "
+"panelī citos režīmos — ģenerētās etiķetes vietā."
 
 #: admin/views/eggl-vendor-uploads-page.php:57
 msgid "Duration (years)"
 msgstr "Ilgums (gadi)"
 
 #: admin/views/eggl-vendor-uploads-page.php:62
-msgid "Required — shown on the compact preview badge before a shopper clicks to see the full image (e.g. \"5 | GARAN\"). Doesn't require also filling in this product's own Duration field under Product data → EU Guarantee."
-msgstr "Obligāts — tiek rādīts kompaktajā priekšskatījuma nozīmītē, pirms pircējs noklikšķina, lai redzētu pilno attēlu (piem., \"5 | GARAN\"). Nav nepieciešams aizpildīt arī šī produkta lauku \"Ilgums\" sadaļā Produkta dati → ES garantija."
+msgid ""
+"Required — shown on the compact preview badge before a shopper clicks to see "
+"the full image (e.g. \"5 | GARAN\"). Doesn't require also filling in this "
+"product's own Duration field under Product data → EU Guarantee."
+msgstr ""
+"Obligāts — tiek rādīts kompaktajā priekšskatījuma nozīmītē, pirms pircējs "
+"noklikšķina, lai redzētu pilno attēlu (piem., \"5 | GARAN\"). Nav "
+"nepieciešams aizpildīt arī šī produkta lauku \"Ilgums\" sadaļā Produkta dati "
+"→ ES garantija."
 
 #: admin/views/eggl-vendor-uploads-page.php:66
 msgid "Save vendor label for this product"
@@ -795,8 +1189,10 @@ msgid "Badge duration"
 msgstr "Nozīmītes ilgums"
 
 #: admin/views/eggl-vendor-uploads-page.php:104
-msgid "Remove this vendor label? The product will go back to the generated label."
-msgstr "Noņemt šo piegādātāja etiķeti? Produkts atgriezīsies pie ģenerētās etiķetes."
+msgid ""
+"Remove this vendor label? The product will go back to the generated label."
+msgstr ""
+"Noņemt šo piegādātāja etiķeti? Produkts atgriezīsies pie ģenerētās etiķetes."
 
 #: admin/views/eggl-vendor-uploads-page.php:121
 msgid "&laquo; Previous"
@@ -806,25 +1202,253 @@ msgstr "&laquo; Iepriekšējā"
 msgid "Next &raquo;"
 msgstr "Nākamā &raquo;"
 
-#: blocks/garan/edit.js:70
-msgid "Use this product's saved EU Guarantee data"
-msgstr "Izmantot šī produkta saglabātos ES garantijas datus"
+#: gpsr/includes/class-eggl-gpsr-admin.php:16
+#: gpsr/includes/class-eggl-gpsr-settings.php:23
+#: gpsr/includes/class-eggl-gpsr-settings.php:24
+#: gpsr/includes/class-eggl-gpsr-settings.php:64
+#: gpsr/includes/class-eggl-gpsr-settings.php:91
+msgid "Product Safety (GPSR)"
+msgstr "Produktu drošums (GPSR)"
 
-#: blocks/garan/edit.js:86
-msgid "Duration, brand, and model are pulled from this product's saved EU Guarantee data (Product data → EU Guarantee tab) when this block renders on that product. Only shows if the product qualifies. No preview here — check the front end after publishing, or turn this off to set your own values with a live preview."
-msgstr "Ilgums, zīmols un modelis tiek iegūti no šī produkta saglabātajiem ES garantijas datiem (cilne Produkta dati → ES garantija), kad šis bloks tiek attēlots šim produktam. Parādās tikai tad, ja produkts atbilst prasībām. Šeit nav priekšskatījuma — pēc publicēšanas pārbaudiet vietnes priekšgalu vai izslēdziet šo, lai iestatītu savas vērtības ar tiešraides priekšskatījumu."
+#: gpsr/includes/class-eggl-gpsr-admin.php:34
+msgid "Select or upload a document"
+msgstr "Atlasiet vai augšupielādējiet dokumentu"
 
-#: blocks/garan/edit.js:104
-msgid "Guarantee duration (years)"
-msgstr "Garantijas ilgums (gadi)"
+#: gpsr/includes/class-eggl-gpsr-admin.php:35
+msgid "Use this file"
+msgstr "Izmantot šo failu"
 
-#: blocks/garan/edit.js:113
-msgid "Brand/Trademark"
-msgstr "Zīmols/preču zīme"
+#: gpsr/includes/class-eggl-gpsr-admin.php:36
+msgid "Please choose a PDF, JPG or PNG file."
+msgstr "Lūdzu, izvēlieties PDF, JPG vai PNG failu."
 
-#: blocks/notice/edit.js:20
-msgid "EU Guarantee Notice (rendered on the front end)"
-msgstr "ES garantijas paziņojums (attēlots vietnes priekšgalā)"
+#: gpsr/includes/class-eggl-gpsr-admin.php:50
+msgid "Show Product Safety tab"
+msgstr "Rādīt produktu drošuma cilni"
+
+#: gpsr/includes/class-eggl-gpsr-admin.php:51
+msgid ""
+"Adds a \"Product safety\" tab on the product page with the sections switched "
+"on below (General Product Safety Regulation (EU) 2023/988)."
+msgstr ""
+"Pievieno produkta lapai cilni \"Produktu drošums\" ar tālāk ieslēgtajām "
+"sadaļām (Vispārīgā produktu drošuma regula (ES) 2023/988)."
+
+#: gpsr/includes/class-eggl-gpsr-admin.php:73
+#: gpsr/includes/class-eggl-gpsr-frontend.php:89
+msgid "Warnings & safety information"
+msgstr "Brīdinājumi un drošuma informācija"
+
+#: gpsr/includes/class-eggl-gpsr-admin.php:73
+msgid ""
+"Warnings or safety information that must be shown on or with the product, in "
+"a language consumers can easily understand."
+msgstr ""
+"Brīdinājumi vai drošuma informācija, kas jānorāda uz produkta vai kopā ar to "
+"valodā, kuru patērētāji var viegli saprast."
+
+#: gpsr/includes/class-eggl-gpsr-admin.php:77
+msgid "Safety information"
+msgstr "Drošuma informācija"
+
+#: gpsr/includes/class-eggl-gpsr-admin.php:84
+#: gpsr/includes/class-eggl-gpsr-frontend.php:96
+msgid "Product documents"
+msgstr "Produkta dokumenti"
+
+#: gpsr/includes/class-eggl-gpsr-admin.php:84
+msgid ""
+"User guides, certificates and other documents that come with the product. "
+"PDF, JPG or PNG."
+msgstr ""
+"Lietošanas pamācības, sertifikāti un citi dokumenti, kas pievienoti "
+"produktam. PDF, JPG vai PNG."
+
+#: gpsr/includes/class-eggl-gpsr-admin.php:94
+msgid "Choose file"
+msgstr "Izvēlēties failu"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:16
+msgid "Manufacturer"
+msgstr "Ražotājs"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:17
+msgid ""
+"Contact details of the manufacturer, in case a buyer has product safety or "
+"compliance questions."
+msgstr ""
+"Ražotāja kontaktinformācija gadījumam, ja pircējam ir jautājumi par produkta "
+"drošumu vai atbilstību."
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:20
+msgid "Responsible person (EU/UK)"
+msgstr "Atbildīgā persona (ES/AK)"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:21
+msgid ""
+"Contact details of the economic operator in the EU (or UK) responsible for "
+"product safety — required when the manufacturer is established outside the "
+"EU."
+msgstr ""
+"Par produkta drošumu atbildīgā ekonomikas dalībnieka ES (vai AK) "
+"kontaktinformācija — obligāta, ja ražotājs veic uzņēmējdarbību ārpus ES."
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:29
+msgid "Name"
+msgstr "Nosaukums"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:30
+msgid "Street address"
+msgstr "Adrese"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:31
+msgid "Street address 2"
+msgstr "Adrese 2"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:32
+msgid "City"
+msgstr "Pilsēta"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:33
+msgid "Postal/ZIP code"
+msgstr "Pasta indekss"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:34
+msgid "State/Province"
+msgstr "Novads/reģions"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:35
+msgid "Country/region"
+msgstr "Valsts/reģions"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:36
+msgid "Phone"
+msgstr "Tālrunis"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:37
+msgid "Phone 2"
+msgstr "Tālrunis 2"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:38
+msgid "Email"
+msgstr "E-pasts"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:39
+msgid "Website"
+msgstr "Tīmekļa vietne"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:46
+msgid "Certificate of Analysis"
+msgstr "Analīzes sertifikāts"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:47
+msgid "Certificate of Conformity"
+msgstr "Atbilstības sertifikāts"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:48
+msgid "Declaration of Conformity"
+msgstr "Atbilstības deklarācija"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:49
+msgid "Instructions for Use"
+msgstr "Lietošanas instrukcija"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:50
+msgid "User Guide or Manual"
+msgstr "Lietotāja rokasgrāmata vai pamācība"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:51
+msgid "Safety Data Sheet"
+msgstr "Drošības datu lapa"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:52
+msgid "Installation Instructions"
+msgstr "Uzstādīšanas instrukcija"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:53
+msgid "Troubleshooting Guide"
+msgstr "Problēmu novēršanas rokasgrāmata"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:54
+msgid "Other Safety Documents"
+msgstr "Citi drošuma dokumenti"
+
+#: gpsr/includes/class-eggl-gpsr-fields.php:55
+msgid "Other Documents"
+msgstr "Citi dokumenti"
+
+#: gpsr/includes/class-eggl-gpsr-frontend.php:15
+msgid "Product safety"
+msgstr "Produktu drošums"
+
+#: gpsr/includes/class-eggl-gpsr-settings.php:65
+msgid ""
+"Show the product safety information required by the General Product Safety "
+"Regulation (EU) 2023/988 — manufacturer, EU/UK responsible person, warnings "
+"and product documents — in a \"Product safety\" tab on your product pages. "
+"This plugin is a display helper and does not provide legal advice or "
+"guarantee compliance."
+msgstr ""
+"Rādiet Vispārīgajā produktu drošuma regulā (ES) 2023/988 prasīto produktu "
+"drošuma informāciju — ražotāju, ES/AK atbildīgo personu, brīdinājumus un "
+"produkta dokumentus — cilnē \"Produktu drošums\" savās produktu lapās. Šis "
+"spraudnis ir attēlošanas rīks un nesniedz juridiskas konsultācijas, kā arī "
+"negarantē atbilstību."
+
+#: gpsr/includes/class-eggl-gpsr-settings.php:76
+msgid "Switch the product safety feature on or off for the whole site."
+msgstr "Ieslēdziet vai izslēdziet produktu drošuma funkciju visai vietnei."
+
+#. translators: %s: link to the WooCommerce Products list
+#: gpsr/includes/class-eggl-gpsr-settings.php:82
+#, php-format
+msgid ""
+"Product safety details are entered on each product: edit a product in %s and "
+"open the \"Product Safety (GPSR)\" tab in the product data box. Fill in the "
+"manufacturer, responsible person, warnings and documents there, and switch "
+"on \"Show Product Safety tab\" so they appear on that product's page."
+msgstr ""
+"Produktu drošuma informāciju ievada katram produktam atsevišķi: rediģējiet "
+"produktu sadaļā %s un atveriet cilni \"Produktu drošums (GPSR)\" produkta "
+"datu lodziņā. Aizpildiet tur ražotāju, atbildīgo personu, brīdinājumus un "
+"dokumentus un ieslēdziet \"Rādīt produktu drošuma cilni\", lai tie parādītos "
+"šī produkta lapā."
+
+#: gpsr/includes/class-eggl-gpsr-settings.php:83
+#: price-history/modules/price-compliance-manager/editor.php:389
+msgid "Products"
+msgstr "Produkti"
+
+#: gpsr/includes/class-eggl-gpsr-settings.php:93
+msgid ""
+"Show the Product Safety (GPSR) tab in the product editor and on product pages"
+msgstr ""
+"Rādīt cilni \"Produktu drošums (GPSR)\" produktu redaktorā un produktu lapās"
+
+#: gpsr/includes/class-eggl-gpsr-settings.php:94
+msgid ""
+"When off, the tab is hidden everywhere. Product safety details already "
+"entered are kept and come back when you switch it on again."
+msgstr ""
+"Ja izslēgts, cilne ir paslēpta visur. Jau ievadītā produktu drošuma "
+"informācija tiek saglabāta un atkal parādās, kad funkciju ieslēdzat no jauna."
+
+#: gpsr/includes/class-eggl-gpsr-settings.php:103
+msgid "What happens to product safety data when the plugin is removed."
+msgstr "Kas notiek ar produktu drošuma datiem, kad spraudnis tiek noņemts."
+
+#: gpsr/includes/class-eggl-gpsr-settings.php:109
+msgid "Delete all product safety data when the plugin is deleted"
+msgstr "Dzēst visus produktu drošuma datus, dzēšot spraudni"
+
+#: gpsr/includes/class-eggl-gpsr-settings.php:110
+msgid ""
+"Removes every product's GPSR details and these settings. Uploaded documents "
+"stay in the Media Library. Deactivating the plugin never deletes anything."
+msgstr ""
+"Noņem visu produktu GPSR informāciju un šos iestatījumus. Augšupielādētie "
+"dokumenti paliek multivides bibliotēkā. Spraudņa deaktivizēšana nekad neko "
+"neizdzēš."
 
 #: includes/class-eggl-deactivation-feedback.php:25
 msgid "Quick Feedback — 30 Seconds!"
@@ -835,8 +1459,12 @@ msgid "Close"
 msgstr "Aizvērt"
 
 #: includes/class-eggl-deactivation-feedback.php:33
-msgid "Please let us know why you're deactivating — your feedback helps us improve the plugin."
-msgstr "Lūdzu, informējiet mūs, kāpēc deaktivizējat spraudni — jūsu atsauksme palīdz mums to uzlabot."
+msgid ""
+"Please let us know why you're deactivating — your feedback helps us improve "
+"the plugin."
+msgstr ""
+"Lūdzu, informējiet mūs, kāpēc deaktivizējat spraudni — jūsu atsauksme palīdz "
+"mums to uzlabot."
 
 #: includes/class-eggl-deactivation-feedback.php:36
 msgid "Please tell us why you are deactivating the plugin…"
@@ -853,20 +1481,34 @@ msgstr "Sūta…"
 #. translators: %s: the brand text
 #: includes/class-eggl-garan-fit.php:84
 #, php-format
-msgid "Brand/Trademark \"%s\" is too wide for the label and will be squeezed to fit — shorten it if you can."
-msgstr "Zīmols/preču zīme \"%s\" ir pārāk plats etiķetei un tiks saspiests, lai ietilptu — ja iespējams, saīsiniet to."
+msgid ""
+"Brand/Trademark \"%s\" is too wide for the label and will be squeezed to fit "
+"— shorten it if you can."
+msgstr ""
+"Zīmols/preču zīme \"%s\" ir pārāk plats etiķetei un tiks saspiests, lai "
+"ietilptu — ja iespējams, saīsiniet to."
 
 #. translators: %s: the product name used as the model identifier
 #: includes/class-eggl-garan-fit.php:89
 #, php-format
-msgid "No Model identifier is set, so the product name \"%s\" is used — it is too wide for the label and will be squeezed. Enter a short Model identifier instead."
-msgstr "Modeļa identifikators nav iestatīts, tāpēc tiek izmantots produkta nosaukums \"%s\" — tas ir pārāk plats etiķetei un tiks saspiests. Tā vietā ievadiet īsu modeļa identifikatoru."
+msgid ""
+"No Model identifier is set, so the product name \"%s\" is used — it is too "
+"wide for the label and will be squeezed. Enter a short Model identifier "
+"instead."
+msgstr ""
+"Modeļa identifikators nav iestatīts, tāpēc tiek izmantots produkta nosaukums "
+"\"%s\" — tas ir pārāk plats etiķetei un tiks saspiests. Tā vietā ievadiet "
+"īsu modeļa identifikatoru."
 
 #. translators: %s: the model identifier text
 #: includes/class-eggl-garan-fit.php:91
 #, php-format
-msgid "Model identifier \"%s\" is too wide for the label and will be squeezed to fit — shorten it if you can."
-msgstr "Modeļa identifikators \"%s\" ir pārāk plats etiķetei un tiks saspiests, lai ietilptu — ja iespējams, saīsiniet to."
+msgid ""
+"Model identifier \"%s\" is too wide for the label and will be squeezed to "
+"fit — shorten it if you can."
+msgstr ""
+"Modeļa identifikators \"%s\" ir pārāk plats etiķetei un tiks saspiests, lai "
+"ietilptu — ja iespējams, saīsiniet to."
 
 #. translators: %s: the duration in years
 #: includes/class-eggl-garan-fit.php:95
@@ -874,10 +1516,1261 @@ msgstr "Modeļa identifikators \"%s\" ir pārāk plats etiķetei un tiks saspies
 msgid "Duration \"%s\" has too many digits for the label."
 msgstr "Ilgumā \"%s\" ir pārāk daudz ciparu etiķetei."
 
+#. translators: %1$s: number of deleted entries
+#: price-history/admin/admin.php:89
+#, php-format
+msgid "%1$s old entries have been successfully deleted."
+msgstr "%1$s veci ieraksti ir veiksmīgi izdzēsti."
+
+#: price-history/admin/admin.php:94
+msgid "30 days"
+msgstr "30 dienas"
+
+#: price-history/admin/admin.php:95
+msgid "3 months"
+msgstr "3 mēneši"
+
+#: price-history/admin/admin.php:96
+msgid "6 months"
+msgstr "6 mēneši"
+
+#: price-history/admin/admin.php:97
+msgid "12 months"
+msgstr "12 mēneši"
+
+#: price-history/admin/admin.php:98
+msgid ""
+"Are you sure you want to proceed? This action will irreversibly delete old "
+"data."
+msgstr ""
+"Vai tiešām vēlaties turpināt? Šī darbība neatgriezeniski izdzēsīs vecos "
+"datus."
+
+#: price-history/admin/admin.php:100
+msgid "No old data was found or deleted."
+msgstr "Veci dati netika atrasti vai izdzēsti."
+
+#: price-history/admin/admin.php:101
+msgid ""
+"Continuing will permanently erase all entries associated with this product, "
+"and this action cannot be undone."
+msgstr ""
+"Turpinot tiks neatgriezeniski izdzēsti visi ar šo produktu saistītie "
+"ieraksti, un šo darbību nevar atsaukt."
+
+#: price-history/admin/admin.php:102
+msgid ""
+"Are you sure you want to proceed? This action will irreversibly delete this "
+"data."
+msgstr ""
+"Vai tiešām vēlaties turpināt? Šī darbība neatgriezeniski izdzēsīs šos datus."
+
+#: price-history/admin/admin.php:103
+msgid "Set the lowest price for all variations:"
+msgstr "Iestatīt zemāko cenu visiem variantiem:"
+
+#: price-history/admin/admin.php:126 price-history/admin/admin.php:127
+#: price-history/admin/settings.php:97 price-history/modules/chart/admin.php:57
+#: price-history/modules/chart/public.php:104
+msgid "Price History"
+msgstr "Cenu vēsture"
+
+#: price-history/admin/edit-product.php:58
+msgid "Product Price History"
+msgstr "Produkta cenu vēsture"
+
+#: price-history/admin/edit-product.php:112
+msgid ""
+"This is a translated version of the original product. Price history is "
+"inherited from the original and cannot be edited here."
+msgstr ""
+"Šī ir oriģinālā produkta tulkotā versija. Cenu vēsture tiek mantota no "
+"oriģināla, un to šeit nevar rediģēt."
+
+#: price-history/admin/edit-product.php:116
+msgid ""
+"To ensure optimal performance, only a limited number of results are shown in "
+"the table."
+msgstr ""
+"Lai nodrošinātu optimālu veiktspēju, tabulā tiek rādīts tikai ierobežots "
+"rezultātu skaits."
+
+#. translators: 1: number of displayed results, 2: total number of results
+#: price-history/admin/edit-product.php:119
+#, php-format
+msgid "Displaying %1$d out of %2$d results."
+msgstr "Tiek rādīti %1$d no %2$d rezultātiem."
+
+#: price-history/admin/edit-product.php:126
+#: price-history/modules/chart/public.php:102
+msgid "Price"
+msgstr "Cena"
+
+#: price-history/admin/edit-product.php:127
+msgid "Currency"
+msgstr "Valūta"
+
+#: price-history/admin/edit-product.php:128
+#: price-history/modules/chart/public.php:103
+msgid "Date"
+msgstr "Datums"
+
+#: price-history/admin/edit-product.php:130
+msgid "Hide"
+msgstr "Paslēpt"
+
+#: price-history/admin/edit-product.php:131
+msgid "Action"
+msgstr "Darbība"
+
+#: price-history/admin/edit-product.php:148
+msgid "Delete all entries"
+msgstr "Dzēst visus ierakstus"
+
+#: price-history/admin/edit-product.php:154
+msgid ""
+"No pricing data recorded since plugin activation - This message indicates "
+"that no pricing data has been saved in the database since the activation of "
+"the plugin. This can occur if the plugin was recently installed or if the "
+"product price has not changed since the activation of the plugin."
+msgstr ""
+"Kopš spraudņa aktivizēšanas nav reģistrēti cenu dati - Šis ziņojums nozīmē, "
+"ka kopš spraudņa aktivizēšanas datubāzē nav saglabāti cenu dati. Tā var "
+"notikt, ja spraudnis ir instalēts nesen vai ja produkta cena kopš spraudņa "
+"aktivizēšanas nav mainījusies."
+
+#: price-history/admin/settings.php:46
+msgid "Price Compliance"
+msgstr "Cenu atbilstība"
+
+#: price-history/admin/settings.php:63
+msgid "Multilingual"
+msgstr "Daudzvalodu"
+
+#: price-history/admin/settings.php:64
+msgid "Use your own translated strings."
+msgstr "Izmantot savas tulkotās virknes."
+
+#: price-history/admin/settings.php:70
+msgid "Delete all price history data on uninstall"
+msgstr "Atinstalējot dzēst visus cenu vēstures datus"
+
+#: price-history/admin/settings.php:71
+msgid ""
+"When the plugin is deleted, also remove the Price History settings and every "
+"recorded price history entry from the database."
+msgstr ""
+"Dzēšot spraudni, no datubāzes noņemt arī cenu vēstures iestatījumus un visus "
+"reģistrētos cenu vēstures ierakstus."
+
+#: price-history/admin/settings.php:90
+msgid ""
+"Price changes are recorded automatically for every product and variation. "
+"These settings apply to the whole module."
+msgstr ""
+"Cenu izmaiņas tiek automātiski reģistrētas katram produktam un variantam. "
+"Šie iestatījumi attiecas uz visu moduli."
+
+#: price-history/admin/settings.php:91
+msgid ""
+"A price history chart on the product page. Hide it for a single product in "
+"that product's Product Price History tab."
+msgstr ""
+"Cenu vēstures diagramma produkta lapā. Atsevišķam produktam to var paslēpt "
+"šī produkta cilnē \"Produkta cenu vēsture\"."
+
+#: price-history/admin/settings.php:98
+msgid ""
+"Record every WooCommerce price change and show the EU Omnibus lowest price "
+"from the last 30 days, a price history chart, and the anchor price and "
+"digital price list required in Croatia. This module is a display helper and "
+"does not provide legal advice or guarantee compliance."
+msgstr ""
+"Reģistrējiet katru WooCommerce cenas izmaiņu un rādiet ES Omnibus direktīvā "
+"prasīto zemāko cenu pēdējo 30 dienu laikā, cenu vēstures diagrammu, kā arī "
+"Horvātijā prasīto atsauces cenu un digitālo cenrādi. Šis modulis ir "
+"attēlošanas rīks un nesniedz juridiskas konsultācijas, kā arī negarantē "
+"atbilstību."
+
+#: price-history/admin/settings.php:181
+msgid ""
+"<strong>Attention:</strong> It appears that some required tables are missing "
+"in the database.<br>\n"
+"            Please click the button below to repair the database tables."
+msgstr ""
+"<strong>Uzmanību:</strong> Šķiet, ka datubāzē trūkst dažu nepieciešamo "
+"tabulu.<br>\n"
+"            Lūdzu, noklikšķiniet uz tālāk redzamās pogas, lai labotu "
+"datubāzes tabulas."
+
+#: price-history/admin/settings.php:183
+msgid "Repair"
+msgstr "Labot"
+
+#: price-history/includes/helper.php:344
+msgid ""
+"This feature is available on the {planName} plan. Please upgrade to access "
+"it."
+msgstr ""
+"Šī funkcija ir pieejama plānā {planName}. Lūdzu, jauniniet plānu, lai to "
+"izmantotu."
+
+#: price-history/modules/anchor-price/admin.php:32
+msgid ""
+"Under the regulations currently in force in Croatia, traders must display an "
+"additional reference price alongside the current price. For most products, "
+"this is the regular price applicable on September 10, 2026, while certain "
+"previously regulated product categories retain the May 2, 2025 reference "
+"date. The Anchor Price module helps you store and display this reference "
+"price and its applicable date.<br><br><em>This information is provided for "
+"general guidance only and does not constitute legal advice.</em>"
+msgstr ""
+"Saskaņā ar Horvātijā pašlaik spēkā esošajiem noteikumiem tirgotājiem līdzās "
+"pašreizējai cenai ir jānorāda papildu atsauces cena. Lielākajai daļai "
+"produktu tā ir parastā cena, kas bija spēkā 2026. gada 10. septembrī, "
+"savukārt dažām iepriekš regulētām produktu kategorijām saglabājas atsauces "
+"datums 2025. gada 2. maijs. Modulis \"Atsauces cena\" palīdz saglabāt un "
+"rādīt šo atsauces cenu un tās datumu.<br><br><em>Šī informācija ir sniegta "
+"tikai vispārīgai orientācijai un nav uzskatāma par juridisku konsultāciju.</"
+"em>"
+
+#: price-history/modules/anchor-price/admin.php:44
+#: price-history/modules/anchor-price/compliance.php:22
+#: price-history/modules/anchor-price/compliance.php:25
+#: price-history/modules/anchor-price/edit-product.php:86
+msgid "Anchor Price"
+msgstr "Atsauces cena"
+
+#: price-history/modules/anchor-price/admin.php:72
+#: price-history/modules/anchor-price/compliance.php:24
+msgid "Anchor Date"
+msgstr "Atsauces datums"
+
+#: price-history/modules/anchor-price/admin.php:78
+msgid "Anchor Price Message"
+msgstr "Atsauces cenas ziņojums"
+
+#: price-history/modules/anchor-price/admin.php:81
+msgid ""
+"Use {date} and {price} for the individual product’s saved anchor date and "
+"price."
+msgstr ""
+"Izmantojiet {date} un {price}, lai parādītu konkrētā produkta saglabāto "
+"atsauces datumu un cenu."
+
+#: price-history/modules/anchor-price/admin.php:86
+msgid "Show on product page"
+msgstr "Rādīt produkta lapā"
+
+#: price-history/modules/anchor-price/admin.php:92
+msgid "Show in archives"
+msgstr "Rādīt arhīvos"
+
+#: price-history/modules/anchor-price/admin.php:93
+msgid "Shop, category and other archive pages."
+msgstr "Veikala, kategoriju un citas arhīva lapas."
+
+#: price-history/modules/anchor-price/edit-product.php:49
+msgid "Click to edit"
+msgstr "Noklikšķiniet, lai rediģētu"
+
+#: price-history/modules/anchor-price/edit-product.php:56
+msgid "Anchor Price Date"
+msgstr "Atsauces cenas datums"
+
+#: price-history/modules/anchor-price/edit-product.php:68
+msgid "Custom Date"
+msgstr "Pielāgots datums"
+
+#: price-history/modules/anchor-price/edit-product.php:89
+msgid ""
+"Enter a date and price, including zero. Clear both fields to remove the "
+"anchor price."
+msgstr ""
+"Ievadiet datumu un cenu (arī nulli). Notīriet abus laukus, lai noņemtu "
+"atsauces cenu."
+
+#: price-history/modules/anchor-price/edit-product.php:110
+msgid "Custom date…"
+msgstr "Pielāgots datums…"
+
+#: price-history/modules/anchor-price/edit-product.php:149
+msgid "Enter an anchor date and price."
+msgstr "Ievadiet atsauces datumu un cenu."
+
+#: price-history/modules/anchor-price/helper.php:30
+msgid "Enter a valid anchor date."
+msgstr "Ievadiet derīgu atsauces datumu."
+
+#: price-history/modules/anchor-price/helper.php:44
+msgid "Enter a non-negative price using digits and a decimal separator."
+msgstr "Ievadiet nenegatīvu cenu, izmantojot ciparus un decimālatdalītāju."
+
+#: price-history/modules/anchor-price/helper.php:53
+msgid "Price on {date}: {price}"
+msgstr "Cena {date}: {price}"
+
+#: price-history/modules/anchor-price/helper.php:76
+msgid "Enter an Anchor Price message."
+msgstr "Ievadiet atsauces cenas ziņojumu."
+
+#: price-history/modules/anchor-price/helper.php:148
+msgid "Anchor prices belong to simple products or individual variations."
+msgstr ""
+"Atsauces cenas attiecas uz vienkāršajiem produktiem vai atsevišķiem "
+"variantiem."
+
+#: price-history/modules/chart/admin.php:32
+#: price-history/modules/chart/admin.php:188
+#: price-history/modules/price-compliance-manager/editor.php:396
+#: price-history/modules/price-compliance-manager/editor.php:397
+msgid "All"
+msgstr "Visi"
+
+#: price-history/modules/chart/admin.php:33
+#: price-history/modules/chart/admin.php:189
+msgid "Last 7 days"
+msgstr "Pēdējās 7 dienas"
+
+#: price-history/modules/chart/admin.php:34
+#: price-history/modules/chart/admin.php:190
+msgid "Last 30 days"
+msgstr "Pēdējās 30 dienas"
+
+#: price-history/modules/chart/admin.php:35
+#: price-history/modules/chart/admin.php:191
+msgid "Last 3 months"
+msgstr "Pēdējie 3 mēneši"
+
+#: price-history/modules/chart/admin.php:36
+#: price-history/modules/chart/admin.php:192
+msgid "Last 6 months"
+msgstr "Pēdējie 6 mēneši"
+
+#: price-history/modules/chart/admin.php:37
+#: price-history/modules/chart/admin.php:193
+msgid "Last 12 months"
+msgstr "Pēdējie 12 mēneši"
+
+#: price-history/modules/chart/admin.php:65
+msgctxt "Chart title"
+msgid "Price History"
+msgstr "Cenu vēsture"
+
+#: price-history/modules/chart/admin.php:88
+msgid "Chart"
+msgstr "Diagramma"
+
+#: price-history/modules/chart/admin.php:98
+msgid "Bar"
+msgstr "Stabiņi"
+
+#: price-history/modules/chart/admin.php:99
+msgid "Line"
+msgstr "Līnija"
+
+#: price-history/modules/chart/admin.php:100
+msgid "Stepped line"
+msgstr "Pakāpju līnija"
+
+#: price-history/modules/chart/admin.php:109
+msgid "Always visible"
+msgstr "Vienmēr redzama"
+
+#: price-history/modules/chart/admin.php:110
+msgid "Collapsible – starts closed"
+msgstr "Sakļaujama – sākotnēji aizvērta"
+
+#: price-history/modules/chart/admin.php:111
+msgid "Collapsible – starts open"
+msgstr "Sakļaujama – sākotnēji atvērta"
+
+#: price-history/modules/chart/admin.php:121
+msgid "Simple – icon, text and arrow"
+msgstr "Vienkāršs – ikona, teksts un bultiņa"
+
+#: price-history/modules/chart/admin.php:122
+msgid "Row – boxed, like the legal-guarantee notice"
+msgstr "Rinda – rāmī, kā juridiskās garantijas paziņojums"
+
+#: price-history/modules/chart/admin.php:148
+msgid "Position"
+msgstr "Pozīcija"
+
+#: price-history/modules/chart/admin.php:150
+msgid "Before product meta (SKU, Category, Tag)"
+msgstr "Pirms produkta metadatiem (SKU, kategorija, birka)"
+
+#: price-history/modules/chart/admin.php:151
+msgid "After product summary"
+msgstr "Pēc produkta kopsavilkuma"
+
+#: price-history/modules/chart/admin.php:152
+msgid "After product"
+msgstr "Pēc produkta"
+
+#: price-history/modules/chart/admin.php:161
+msgid ""
+"Collapsible hides the chart behind a clickable trigger (see Trigger style "
+"and Trigger text below); shoppers click it to show or hide the chart."
+msgstr ""
+"Sakļaujamā režīmā diagramma ir paslēpta aiz noklikšķināma aktivizētāja "
+"(skatiet \"Aktivizētāja stils\" un \"Aktivizētāja teksts\" tālāk); pircēji "
+"uz tā noklikšķina, lai parādītu vai paslēptu diagrammu."
+
+#: price-history/modules/chart/admin.php:168
+msgid "Trigger style"
+msgstr "Aktivizētāja stils"
+
+#: price-history/modules/chart/admin.php:170
+msgid ""
+"Simple shows just an icon, the text and an arrow, in your theme's own text "
+"style. Row puts them in a box like the legal-guarantee notice."
+msgstr ""
+"\"Vienkāršs\" rāda tikai ikonu, tekstu un bultiņu jūsu dizaina teksta stilā. "
+"\"Rinda\" ievieto tos rāmī kā juridiskās garantijas paziņojumu."
+
+#: price-history/modules/chart/admin.php:179
+msgid ""
+"Text shoppers click to show or hide the chart. Leave empty to use the chart "
+"title."
+msgstr ""
+"Teksts, uz kura pircēji noklikšķina, lai parādītu vai paslēptu diagrammu. "
+"Atstājiet tukšu, lai izmantotu diagrammas nosaukumu."
+
+#: price-history/modules/chart/admin.php:186
+msgid "Date range"
+msgstr "Datumu diapazons"
+
+#: price-history/modules/chart/admin.php:200
+msgid "Minimum prices to display"
+msgstr "Minimālais rādāmo cenu skaits"
+
+#: price-history/modules/chart/admin.php:208
+msgid "Show chart on variable products only when variation is selected"
+msgstr ""
+"Mainīgajiem produktiem rādīt diagrammu tikai tad, kad ir atlasīts variants"
+
+#: price-history/modules/chart/admin.php:214
+msgid "Chart type"
+msgstr "Diagrammas veids"
+
+#: price-history/modules/chart/admin.php:216
+msgid ""
+"Bar shows each recorded price as a column. Line connects the prices; Stepped "
+"line holds each price flat until the next change."
+msgstr ""
+"\"Stabiņi\" rāda katru reģistrēto cenu kā stabiņu. \"Līnija\" savieno cenas; "
+"\"Pakāpju līnija\" saglabā katru cenu nemainīgu līdz nākamajai izmaiņai."
+
+#: price-history/modules/chart/admin.php:223
+msgid "Title"
+msgstr "Nosaukums"
+
+#: price-history/modules/chart/admin.php:230
+msgid "Graph border color"
+msgstr "Diagrammas apmales krāsa"
+
+#: price-history/modules/chart/admin.php:231
+msgid "Colour of the bars, or of the line."
+msgstr "Stabiņu vai līnijas krāsa."
+
+#: price-history/modules/chart/admin.php:237
+msgid "Chart maximal width"
+msgstr "Diagrammas maksimālais platums"
+
+#: price-history/modules/chart/admin.php:261
+msgid "Chart text color"
+msgstr "Diagrammas teksta krāsa"
+
+#: price-history/modules/chart/admin.php:267
+msgid "Chart background color"
+msgstr "Diagrammas fona krāsa"
+
+#: price-history/modules/chart/edit-product.php:37
+#, php-format
+msgid ""
+"Note that the chart won't be visible as you've set Minimum prices to display "
+"to %1$d, and there have been %2$d recorded price changes since the plugin "
+"activation."
+msgstr ""
+"Ņemiet vērā, ka diagramma nebūs redzama, jo iestatījumam \"Minimālais rādāmo "
+"cenu skaits\" esat norādījis %1$d, bet kopš spraudņa aktivizēšanas ir "
+"reģistrētas %2$d cenu izmaiņas."
+
+#: price-history/modules/chart/edit-product.php:61
+msgid "Hide chart"
+msgstr "Paslēpt diagrammu"
+
+#. translators: 1: time period
+#: price-history/modules/chart/public.php:97
+#, php-format
+msgid "No price changes in %s"
+msgstr "Nav cenu izmaiņu: %s"
+
+#: price-history/modules/chart/public.php:105
+msgid "Lowest:"
+msgstr "Zemākā:"
+
+#: price-history/modules/chart/public.php:106
+msgid "Highest:"
+msgstr "Augstākā:"
+
+#: price-history/modules/chart/public.php:107
+msgid "Average:"
+msgstr "Vidējā:"
+
+#: price-history/modules/digital-price-list/admin.php:26
+#: price-history/modules/digital-price-list/router.php:123
+#: price-history/modules/digital-price-list/router.php:137
+msgid "Digital Price List"
+msgstr "Digitālais cenrādis"
+
+#: price-history/modules/digital-price-list/admin.php:45
+msgid ""
+"Under the regulations currently in force in Croatia, traders and service "
+"providers with a website are required to publish current price lists online "
+"in a machine-readable CSV or XML format and keep previous versions publicly "
+"available for at least 30 days. The Digital Price List module automatically "
+"generates and publishes the required product price list for your WooCommerce "
+"store.<br><br><em>This information is provided for general guidance only and "
+"does not constitute legal advice.</em>"
+msgstr ""
+"Saskaņā ar Horvātijā pašlaik spēkā esošajiem noteikumiem tirgotājiem un "
+"pakalpojumu sniedzējiem, kuriem ir tīmekļa vietne, ir jāpublicē aktuālie "
+"cenrāži tiešsaistē mašīnlasāmā CSV vai XML formātā un iepriekšējās versijas "
+"jāuztur publiski pieejamas vismaz 30 dienas. Modulis \"Digitālais cenrādis\" "
+"automātiski ģenerē un publicē nepieciešamo produktu cenrādi jūsu WooCommerce "
+"veikalam.<br><br><em>Šī informācija ir sniegta tikai vispārīgai orientācijai "
+"un nav uzskatāma par juridisku konsultāciju.</em>"
+
+#: price-history/modules/digital-price-list/admin.php:86
+msgid "Public Price List:"
+msgstr "Publiskais cenrādis:"
+
+#: price-history/modules/digital-price-list/admin.php:88
+msgid "Current CSV:"
+msgstr "Pašreizējais CSV:"
+
+#: price-history/modules/digital-price-list/admin.php:90
+msgid "Resolved Store / Outlet:"
+msgstr "Noteiktais veikals / tirdzniecības vieta:"
+
+#: price-history/modules/digital-price-list/admin.php:91
+msgid "not set"
+msgstr "nav iestatīts"
+
+#: price-history/modules/digital-price-list/admin.php:92
+msgid "Last Generated:"
+msgstr "Pēdējoreiz ģenerēts:"
+
+#: price-history/modules/digital-price-list/admin.php:93
+msgid "never"
+msgstr "nekad"
+
+#: price-history/modules/digital-price-list/admin.php:95
+msgid "Rows:"
+msgstr "Rindas:"
+
+#: price-history/modules/digital-price-list/admin.php:98
+msgid "Next Scheduled Generation:"
+msgstr "Nākamā ieplānotā ģenerēšana:"
+
+#: price-history/modules/digital-price-list/admin.php:99
+msgid "not scheduled"
+msgstr "nav ieplānota"
+
+#: price-history/modules/digital-price-list/admin.php:101
+msgid "Generation Status:"
+msgstr "Ģenerēšanas statuss:"
+
+#: price-history/modules/digital-price-list/admin.php:102
+msgid "In progress…"
+msgstr "Notiek…"
+
+#: price-history/modules/digital-price-list/admin.php:105
+msgid "Last Error:"
+msgstr "Pēdējā kļūda:"
+
+#: price-history/modules/digital-price-list/admin.php:113
+msgid "Generate Now"
+msgstr "Ģenerēt tagad"
+
+#: price-history/modules/digital-price-list/admin.php:123
+msgid "You cannot manage the Digital Price List."
+msgstr "Jums nav atļaujas pārvaldīt digitālo cenrādi."
+
+#: price-history/modules/digital-price-list/admin.php:141
+msgid "Publishes a public, machine-readable CSV price list."
+msgstr "Publicē publisku, mašīnlasāmu CSV cenrādi."
+
+#: price-history/modules/digital-price-list/admin.php:146
+msgid "Automatic Generation"
+msgstr "Automātiska ģenerēšana"
+
+#: price-history/modules/digital-price-list/admin.php:148
+msgid "Regenerate the price list automatically every day."
+msgstr "Katru dienu automātiski atkārtoti ģenerēt cenrādi."
+
+#: price-history/modules/digital-price-list/admin.php:153
+msgid "Scheduled Generation Time"
+msgstr "Ieplānotais ģenerēšanas laiks"
+
+#: price-history/modules/digital-price-list/admin.php:156
+msgid "Store-timezone time (24h HH:MM) for the daily automatic generation."
+msgstr ""
+"Ikdienas automātiskās ģenerēšanas laiks veikala laika joslā (24h HH:MM)."
+
+#: price-history/modules/digital-price-list/admin.php:162
+msgid "Store / Outlet"
+msgstr "Veikals / tirdzniecības vieta"
+
+#: price-history/modules/digital-price-list/admin.php:168
+msgid "Store / Outlet Name"
+msgstr "Veikala / tirdzniecības vietas nosaukums"
+
+#. translators: %s: the site title used automatically when this is left empty.
+#: price-history/modules/digital-price-list/admin.php:171
+#, php-format
+msgid "Leave empty to use the site title (%s)."
+msgstr "Atstājiet tukšu, lai izmantotu vietnes nosaukumu (%s)."
+
+#: price-history/modules/digital-price-list/admin.php:176
+msgid "Store / Outlet Address"
+msgstr "Veikala / tirdzniecības vietas adrese"
+
+#: price-history/modules/digital-price-list/admin.php:178
+msgid "Leave empty to use the WooCommerce store address setting."
+msgstr ""
+"Atstājiet tukšu, lai izmantotu WooCommerce veikala adreses iestatījumu."
+
+#: price-history/modules/digital-price-list/admin.php:183
+msgid "Outlet Type"
+msgstr "Tirdzniecības vietas veids"
+
+#: price-history/modules/digital-price-list/admin.php:185
+msgid ""
+"Label for this outlet, e.g. webshop, prodavaonica, servis. Defaults to "
+"webshop."
+msgstr ""
+"Šīs tirdzniecības vietas apzīmējums, piem., webshop, prodavaonica, servis. "
+"Pēc noklusējuma – webshop."
+
+#: price-history/modules/digital-price-list/admin.php:190
+msgid "Outlet Identifier"
+msgstr "Tirdzniecības vietas identifikators"
+
+#: price-history/modules/digital-price-list/admin.php:192
+msgid ""
+"Short code or number identifying this outlet, used when you run more than "
+"one price list. Leave empty to default to 1."
+msgstr ""
+"Īss kods vai numurs, kas identificē šo tirdzniecības vietu; tiek izmantots, "
+"ja jums ir vairāki cenrāži. Atstājiet tukšu, lai izmantotu noklusējuma "
+"vērtību 1."
+
+#: price-history/modules/digital-price-list/admin.php:199
+msgid "Technical settings — the defaults work for most stores."
+msgstr ""
+"Tehniskie iestatījumi — noklusējuma vērtības der lielākajai daļai veikalu."
+
+#: price-history/modules/digital-price-list/admin.php:204
+msgid "Price List Path"
+msgstr "Cenrāža ceļš"
+
+#: price-history/modules/digital-price-list/admin.php:206
+msgid "Public URL path, e.g. price-list gives /price-list/current.csv."
+msgstr "Publiskais URL ceļš, piem., price-list dod /price-list/current.csv."
+
+#: price-history/modules/digital-price-list/admin.php:211
+msgid "File Name Pattern"
+msgstr "Faila nosaukuma veidne"
+
+#: price-history/modules/digital-price-list/admin.php:213
+msgid ""
+"Placeholders: {store_name} {outlet_type} {address} {city} {postcode} "
+"{outlet_id} {sequence} {timestamp}. Leave empty for the automatic default."
+msgstr ""
+"Vietturi: {store_name} {outlet_type} {address} {city} {postcode} {outlet_id} "
+"{sequence} {timestamp}. Atstājiet tukšu, lai izmantotu automātisko "
+"noklusējumu."
+
+#: price-history/modules/digital-price-list/admin.php:219
+#: price-history/modules/price-compliance-manager/editor.php:398
+msgid "Status"
+msgstr "Statuss"
+
+#: price-history/modules/digital-price-list/generator.php:161
+msgid "Could not create the price list storage directory."
+msgstr "Neizdevās izveidot cenrāža glabāšanas direktoriju."
+
+#: price-history/modules/digital-price-list/generator.php:183
+#: price-history/modules/digital-price-list/generator.php:279
+#: price-history/modules/price-compliance-manager/csv.php:124
+#: price-history/modules/price-compliance-manager/csv.php:181
+msgid "Could not write CSV."
+msgstr "Neizdevās ierakstīt CSV."
+
+#: price-history/modules/digital-price-list/generator.php:213
+msgid "Could not read the product catalog."
+msgstr "Neizdevās nolasīt produktu katalogu."
+
+#: price-history/modules/digital-price-list/generator.php:275
+msgid "Could not create a temporary price list file."
+msgstr "Neizdevās izveidot pagaidu cenrāža failu."
+
+#: price-history/modules/digital-price-list/generator.php:303
+msgid "Could not continue writing the price list file."
+msgstr "Neizdevās turpināt cenrāža faila rakstīšanu."
+
+#: price-history/modules/digital-price-list/generator.php:338
+msgid "Could not archive the generated price list."
+msgstr "Neizdevās arhivēt ģenerēto cenrādi."
+
+#: price-history/modules/digital-price-list/generator.php:345
+msgid "Price list archived, but could not publish current.csv."
+msgstr "Cenrādis arhivēts, bet neizdevās publicēt current.csv."
+
+#: price-history/modules/digital-price-list/generator.php:363
+#: price-history/modules/digital-price-list/rest.php:47
+msgid "Digital Price List is not enabled."
+msgstr "Digitālais cenrādis nav iespējots."
+
+#: price-history/modules/digital-price-list/generator.php:379
+msgid "Another Digital Price List generation is already running."
+msgstr "Jau notiek cita digitālā cenrāža ģenerēšana."
+
+#: price-history/modules/digital-price-list/mapper.php:78
+msgid "sale"
+msgstr "izpārdošana"
+
+#: price-history/modules/digital-price-list/router.php:140
+msgid "No price list has been generated yet."
+msgstr "Cenrādis vēl nav ģenerēts."
+
+#: price-history/modules/digital-price-list/router.php:142
+msgid "Current Price List"
+msgstr "Pašreizējais cenrādis"
+
+#: price-history/modules/digital-price-list/router.php:148
+msgid "Previous Price Lists"
+msgstr "Iepriekšējie cenrāži"
+
+#: price-history/modules/lowest-price/admin.php:29
+msgid "Lowest Price"
+msgstr "Zemākā cena"
+
+#: price-history/modules/lowest-price/admin.php:46
+msgid "Lowest Price in the last 30 days: {lowest_price}"
+msgstr "Zemākā cena pēdējo 30 dienu laikā: {lowest_price}"
+
+#: price-history/modules/lowest-price/admin.php:66
+msgid "Only on product page"
+msgstr "Tikai produkta lapā"
+
+#: price-history/modules/lowest-price/admin.php:72
+msgid "Only when product on-sale"
+msgstr "Tikai tad, kad produktam ir atlaide"
+
+#: price-history/modules/lowest-price/admin.php:78
+msgid "Inherit from regular price"
+msgstr "Mantot no parastās cenas"
+
+#: price-history/modules/lowest-price/admin.php:79
+msgid ""
+"When insufficient price history information is available, the regular price "
+"will be displayed as the lowest price."
+msgstr ""
+"Ja nav pietiekamas informācijas par cenu vēsturi, kā zemākā cena tiks rādīta "
+"parastā cena."
+
+#: price-history/modules/lowest-price/admin.php:85
+msgid "Variable product price"
+msgstr "Mainīgā produkta cena"
+
+#: price-history/modules/lowest-price/admin.php:87
+msgid "Range (min - max)"
+msgstr "Diapazons (min - max)"
+
+#: price-history/modules/lowest-price/admin.php:88
+msgid "Min"
+msgstr "Min"
+
+#: price-history/modules/lowest-price/admin.php:89
+msgid "Max"
+msgstr "Max"
+
+#: price-history/modules/lowest-price/admin.php:90
+#: price-history/modules/lowest-price/admin.php:99
+msgid "Don't display"
+msgstr "Nerādīt"
+
+#: price-history/modules/lowest-price/admin.php:97
+msgid "Regular price"
+msgstr "Parastā cena"
+
+#: price-history/modules/lowest-price/admin.php:100
+msgid "Show regular price"
+msgstr "Rādīt parasto cenu"
+
+#: price-history/modules/lowest-price/admin.php:101
+msgid "Swap with lowest price — no message"
+msgstr "Aizstāt ar zemāko cenu — bez ziņojuma"
+
+#: price-history/modules/lowest-price/admin.php:102
+msgid "Swap with lowest price — include message"
+msgstr "Aizstāt ar zemāko cenu — ar ziņojumu"
+
+#: price-history/modules/lowest-price/admin.php:104
+msgid ""
+"Applies only when the product is on sale. Controls whether to show the "
+"regular price or replace it with the lowest price from the last 30 days, "
+"with optional message settings"
+msgstr ""
+"Attiecas tikai uz produktiem ar atlaidi. Nosaka, vai rādīt parasto cenu vai "
+"aizstāt to ar zemāko cenu pēdējo 30 dienu laikā, ar izvēles ziņojuma "
+"iestatījumiem"
+
+#: price-history/modules/lowest-price/admin.php:110
+msgid "Text"
+msgstr "Teksts"
+
+#: price-history/modules/lowest-price/admin.php:111
+msgid "Placeholder for lowest price {lowest_price}"
+msgstr "Zemākās cenas vietturis {lowest_price}"
+
+#: price-history/modules/lowest-price/admin.php:130
+msgid ""
+"The new Consumer Protection Act officially took effect in European Union "
+"(EU) on May 28, 2022, as published in Official Gazette No. 19/2022 The Act "
+"aims to enhance consumer protection by addressing unfair practices and "
+"modernizing rules. Key changes focus on price display for goods and "
+"services, with specific regulations for special forms of sales like special "
+"offers, sell-outs, and discounts.<br>\n"
+"            For special sales, prices must be displayed in two ways: <br>the "
+"current price during the sale period and <strong>the lowest price applied "
+"for the same goods in the 30 days prior to the sale's initiation.</strong> "
+"Traders are allowed to use percentages, percentage values, or cross out the "
+"previous price, as long as both the current and lowest prices are clearly "
+"presented numerically.<br><br><em>The content of this information is not "
+"intended as legal advice and should not be interpreted as such. If you have "
+"additional questions or find any aspect unclear, please consult with your "
+"regular legal advisor for further clarification.</em>"
+msgstr ""
+"Jaunais Patērētāju tiesību aizsardzības likums Eiropas Savienībā (ES) "
+"oficiāli stājās spēkā 2022. gada 28. maijā, kā publicēts Oficiālajā vēstnesī "
+"Nr. 19/2022. Likuma mērķis ir stiprināt patērētāju aizsardzību, novēršot "
+"negodīgu praksi un modernizējot noteikumus. Galvenās izmaiņas attiecas uz "
+"preču un pakalpojumu cenu norādīšanu, ar īpašiem noteikumiem tādiem īpašiem "
+"pārdošanas veidiem kā īpašie piedāvājumi, izpārdošanas un atlaides.<br>\n"
+"            Īpašās pārdošanas akcijās cenas jānorāda divējādi: "
+"<br>pašreizējā cena akcijas laikā un <strong>zemākā cena, kas tika piemērota "
+"tām pašām precēm 30 dienās pirms akcijas sākuma.</strong> Tirgotāji drīkst "
+"izmantot procentus, procentuālās vērtības vai pārsvītrot iepriekšējo cenu, "
+"ja vien gan pašreizējā, gan zemākā cena ir skaidri norādītas skaitliski."
+"<br><br><em>Šīs informācijas saturs nav paredzēts kā juridiska konsultācija, "
+"un to nevajadzētu tā interpretēt. Ja jums ir papildu jautājumi vai kaut kas "
+"nav skaidrs, lūdzu, sazinieties ar savu juridisko konsultantu.</em>"
+
+#: price-history/modules/price-compliance-manager/admin.php:38
+#: price-history/modules/price-compliance-manager/admin.php:39
+#: price-history/modules/price-compliance-manager/admin.php:54
+msgid "Price Compliance Manager"
+msgstr "Cenu atbilstības pārvaldnieks"
+
+#: price-history/modules/price-compliance-manager/admin.php:50
+#: price-history/modules/price-compliance-manager/csv.php:92
+#: price-history/modules/price-compliance-manager/csv.php:94
+#: price-history/modules/price-compliance-manager/editor.php:79
+#: price-history/modules/price-compliance-manager/editor.php:180
+msgid "You cannot manage price compliance data."
+msgstr "Jums nav atļaujas pārvaldīt cenu atbilstības datus."
+
+#: price-history/modules/price-compliance-manager/admin.php:55
+msgid ""
+"Edit price compliance data for many products on one screen, or export and "
+"import it as CSV. Filter the list to find products, and expand a variable "
+"product to edit its variations."
+msgstr ""
+"Rediģējiet daudzu produktu cenu atbilstības datus vienā ekrānā vai "
+"eksportējiet un importējiet tos CSV formātā. Filtrējiet sarakstu, lai "
+"atrastu produktus, un izvērsiet mainīgo produktu, lai rediģētu tā variantus."
+
+#: price-history/modules/price-compliance-manager/csv.php:37
+msgid "Import / Export"
+msgstr "Imports / eksports"
+
+#: price-history/modules/price-compliance-manager/csv.php:38
+msgid "Price compliance CSV"
+msgstr "Cenu atbilstības CSV"
+
+#: price-history/modules/price-compliance-manager/csv.php:39
+msgid "Export"
+msgstr "Eksportēt"
+
+#: price-history/modules/price-compliance-manager/csv.php:40
+msgid "Import"
+msgstr "Importēt"
+
+#: price-history/modules/price-compliance-manager/csv.php:50
+msgid "Data to export"
+msgstr "Eksportējamie dati"
+
+#: price-history/modules/price-compliance-manager/csv.php:55
+msgid "Export CSV"
+msgstr "Eksportēt CSV"
+
+#: price-history/modules/price-compliance-manager/csv.php:57
+msgid "CSV export failed. Please try again."
+msgstr "CSV eksportēšana neizdevās. Lūdzu, mēģiniet vēlreiz."
+
+#: price-history/modules/price-compliance-manager/csv.php:57
+msgid "Generating CSV…"
+msgstr "Ģenerē CSV…"
+
+#: price-history/modules/price-compliance-manager/csv.php:59
+msgid "Exports products and variations matching the filters below."
+msgstr ""
+"Eksportē produktus un variantus, kas atbilst tālāk norādītajiem filtriem."
+
+#: price-history/modules/price-compliance-manager/csv.php:65
+msgid "Data to import"
+msgstr "Importējamie dati"
+
+#: price-history/modules/price-compliance-manager/csv.php:70
+msgid "Price compliance CSV file"
+msgstr "Cenu atbilstības CSV fails"
+
+#: price-history/modules/price-compliance-manager/csv.php:72
+#: price-history/modules/price-compliance-manager/editor.php:50
+msgid "Import CSV"
+msgstr "Importēt CSV"
+
+#: price-history/modules/price-compliance-manager/csv.php:74
+msgid ""
+"Use a UTF-8 CSV with a product_id column (preferred) or, if product_id is "
+"absent, a sku column, plus the columns for the data sets selected above. "
+"Leave a row's columns for a data set empty to leave it unchanged; imported "
+"values always overwrite the current stored values."
+msgstr ""
+"Izmantojiet UTF-8 CSV ar kolonnu product_id (ieteicams) vai, ja product_id "
+"nav, ar kolonnu sku, kā arī ar kolonnām iepriekš atlasītajām datu kopām. "
+"Atstājiet rindas kolonnas kādai datu kopai tukšas, lai to nemainītu; "
+"importētās vērtības vienmēr pārraksta pašreiz saglabātās vērtības."
+
+#: price-history/modules/price-compliance-manager/csv.php:77
+msgid "CSV import progress"
+msgstr "CSV importēšanas gaita"
+
+#: price-history/modules/price-compliance-manager/csv.php:82
+msgid "Refresh table to review imported values"
+msgstr "Atsvaidziniet tabulu, lai pārskatītu importētās vērtības"
+
+#: price-history/modules/price-compliance-manager/csv.php:247
+msgid "Choose at least one data set to export."
+msgstr "Izvēlieties vismaz vienu eksportējamo datu kopu."
+
+#: price-history/modules/price-compliance-manager/csv.php:254
+msgid "Could not prepare CSV download."
+msgstr "Neizdevās sagatavot CSV lejupielādi."
+
+#: price-history/modules/price-compliance-manager/csv.php:288
+msgid "The CSV file is empty."
+msgstr "CSV fails ir tukšs."
+
+#: price-history/modules/price-compliance-manager/csv.php:294
+msgid "Use a UTF-8 CSV file."
+msgstr "Izmantojiet UTF-8 CSV failu."
+
+#: price-history/modules/price-compliance-manager/csv.php:298
+msgid "CSV column names must be unique."
+msgstr "CSV kolonnu nosaukumiem jābūt unikāliem."
+
+#: price-history/modules/price-compliance-manager/csv.php:306
+msgid ""
+"CSV needs a product_id column, or a sku column if product_id is not "
+"available."
+msgstr ""
+"CSV failā ir nepieciešama kolonna product_id vai kolonna sku, ja product_id "
+"nav pieejama."
+
+#. translators: %s: CSV column name, e.g. "anchor_price_date".
+#: price-history/modules/price-compliance-manager/csv.php:315
+#, php-format
+msgid "CSV needs a column named %s for the selected data set."
+msgstr "Atlasītajai datu kopai CSV failā ir nepieciešama kolonna %s."
+
+#: price-history/modules/price-compliance-manager/csv.php:401
+msgid "Invalid import session."
+msgstr "Nederīga importēšanas sesija."
+
+#: price-history/modules/price-compliance-manager/csv.php:430
+msgid "Upload a non-empty CSV within the site upload limit."
+msgstr ""
+"Augšupielādējiet netukšu CSV failu, kas nepārsniedz vietnes augšupielādes "
+"ierobežojumu."
+
+#: price-history/modules/price-compliance-manager/csv.php:436
+msgid "Choose at least one data set to import."
+msgstr "Izvēlieties vismaz vienu importējamo datu kopu."
+
+#: price-history/modules/price-compliance-manager/csv.php:450
+msgid "Could not create a temporary import file."
+msgstr "Neizdevās izveidot pagaidu importēšanas failu."
+
+#: price-history/modules/price-compliance-manager/csv.php:459
+msgid "Could not copy the complete CSV."
+msgstr "Neizdevās nokopēt visu CSV failu."
+
+#: price-history/modules/price-compliance-manager/csv.php:474
+msgid "Could not start the import session."
+msgstr "Neizdevās sākt importēšanas sesiju."
+
+#: price-history/modules/price-compliance-manager/csv.php:500
+msgid "Import is busy or expired. Retry, or upload the file again."
+msgstr ""
+"Importēšana ir aizņemta vai beigusies. Mēģiniet vēlreiz vai augšupielādējiet "
+"failu no jauna."
+
+#: price-history/modules/price-compliance-manager/csv.php:504
+msgid ""
+"Import session expired or the store currency changed. Upload the file again."
+msgstr ""
+"Importēšanas sesija ir beigusies vai mainījusies veikala valūta. "
+"Augšupielādējiet failu no jauna."
+
+#: price-history/modules/price-compliance-manager/csv.php:508
+msgid "Could not resume the CSV file."
+msgstr "Neizdevās atsākt CSV faila apstrādi."
+
+#: price-history/modules/price-compliance-manager/csv.php:525
+msgid ""
+"Could not save import progress. Review saved values before uploading again."
+msgstr ""
+"Neizdevās saglabāt importēšanas gaitu. Pirms atkārtotas augšupielādes "
+"pārskatiet saglabātās vērtības."
+
+#. translators: 1: processed rows, 2: updated values, 3: unchanged values, 4: skipped rows, 5: invalid values, 6: conflicts, 7: failed saves.
+#: price-history/modules/price-compliance-manager/csv.php:546
+#, php-format
+msgid ""
+"%1$s rows processed. %2$s updated. %3$s unchanged. %4$s skipped (missing or "
+"uneditable products). %5$s invalid. %6$s conflicts. %7$s failed saves."
+msgstr ""
+"Apstrādātas rindas: %1$s. Atjaunināti: %2$s. Nemainīti: %3$s. Izlaisti "
+"(trūkstoši vai nerediģējami produkti): %4$s. Nederīgi: %5$s. Konflikti: "
+"%6$s. Neizdevušās saglabāšanas: %7$s."
+
+#: price-history/modules/price-compliance-manager/editor.php:43
+msgid "Loading variations…"
+msgstr "Ielādē variantus…"
+
+#: price-history/modules/price-compliance-manager/editor.php:44
+msgid "Saving changes…"
+msgstr "Saglabā izmaiņas…"
+
+#: price-history/modules/price-compliance-manager/editor.php:45
+msgid "No changes to save."
+msgstr "Nav izmaiņu, ko saglabāt."
+
+#: price-history/modules/price-compliance-manager/editor.php:46
+msgid "Save or discard your unsaved changes before changing filters or pages."
+msgstr ""
+"Pirms filtru vai lapu maiņas saglabājiet vai atmetiet nesaglabātās izmaiņas."
+
+#: price-history/modules/price-compliance-manager/editor.php:47
+msgid ""
+"The request could not be completed. Your unsaved changes are still here. "
+"Please try again."
+msgstr ""
+"Pieprasījumu neizdevās izpildīt. Jūsu nesaglabātās izmaiņas joprojām ir "
+"šeit. Lūdzu, mēģiniet vēlreiz."
+
+#: price-history/modules/price-compliance-manager/editor.php:48
+#: price-history/modules/price-compliance-manager/editor.php:291
+msgid "Show variations"
+msgstr "Rādīt variantus"
+
+#: price-history/modules/price-compliance-manager/editor.php:49
+msgid "Hide variations"
+msgstr "Paslēpt variantus"
+
+#: price-history/modules/price-compliance-manager/editor.php:51
+msgid "Resume import"
+msgstr "Atsākt importēšanu"
+
+#: price-history/modules/price-compliance-manager/editor.php:52
+msgid "Importing…"
+msgstr "Importē…"
+
+#: price-history/modules/price-compliance-manager/editor.php:184
+#: price-history/modules/price-compliance-manager/editor.php:333
+msgid "Choose a valid data set to edit."
+msgstr "Izvēlieties derīgu rediģējamo datu kopu."
+
+#: price-history/modules/price-compliance-manager/editor.php:187
+msgid "Save up to 100 changes at a time."
+msgstr "Vienlaikus saglabājiet ne vairāk kā 100 izmaiņas."
+
+#: price-history/modules/price-compliance-manager/editor.php:195
+msgid "One of these products cannot be edited. Reload the page before saving."
+msgstr ""
+"Vienu no šiem produktiem nevar rediģēt. Pirms saglabāšanas pārlādējiet lapu."
+
+#: price-history/modules/price-compliance-manager/editor.php:198
+#: price-history/modules/price-compliance-manager/editor.php:204
+msgid "Enter valid values for every field."
+msgstr "Ievadiet derīgas vērtības visos laukos."
+
+#: price-history/modules/price-compliance-manager/editor.php:238
+msgid ""
+"A change could not be saved. Reload to review its values before retrying."
+msgstr ""
+"Izmaiņu neizdevās saglabāt. Pārlādējiet lapu, lai pārskatītu vērtības pirms "
+"atkārtota mēģinājuma."
+
+#: price-history/modules/price-compliance-manager/editor.php:249
+msgid "A value changed since this page loaded. Reload before saving."
+msgstr ""
+"Kopš lapas ielādes vērtība ir mainījusies. Pirms saglabāšanas pārlādējiet "
+"lapu."
+
+#: price-history/modules/price-compliance-manager/editor.php:270
+msgid "Regular Price"
+msgstr "Parastā cena"
+
+#: price-history/modules/price-compliance-manager/editor.php:270
+msgid "SKU"
+msgstr "SKU"
+
+#: price-history/modules/price-compliance-manager/editor.php:270
+msgid "Variation"
+msgstr "Variants"
+
+#: price-history/modules/price-compliance-manager/editor.php:296
+msgid "See variations"
+msgstr "Skatīt variantus"
+
+#: price-history/modules/price-compliance-manager/editor.php:311
+msgid "Edit individual variations below."
+msgstr "Rediģējiet atsevišķus variantus tālāk."
+
+#: price-history/modules/price-compliance-manager/editor.php:311
+msgid "No permission to edit."
+msgstr "Nav atļaujas rediģēt."
+
+#: price-history/modules/price-compliance-manager/editor.php:326
+msgid "Choose a variable product."
+msgstr "Izvēlieties mainīgu produktu."
+
+#: price-history/modules/price-compliance-manager/editor.php:343
+msgid "No variations match this search."
+msgstr "Neviens variants neatbilst šim meklējumam."
+
+#: price-history/modules/price-compliance-manager/editor.php:347
+msgid "Next"
+msgstr "Nākamā"
+
+#: price-history/modules/price-compliance-manager/editor.php:347
+msgid "Previous"
+msgstr "Iepriekšējā"
+
+#. translators: 1: current page number, 2: total number of pages.
+#: price-history/modules/price-compliance-manager/editor.php:352
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr "%1$d. lapa no %2$d"
+
+#: price-history/modules/price-compliance-manager/editor.php:362
+msgid "Nothing to edit yet"
+msgstr "Pagaidām nav ko rediģēt"
+
+#: price-history/modules/price-compliance-manager/editor.php:363
+msgid ""
+"This screen edits anchor prices in bulk. Enable Anchor Price first, then "
+"come back here."
+msgstr ""
+"Šajā ekrānā atsauces cenas var rediģēt masveidā. Vispirms iespējojiet "
+"\"Atsauces cena\", tad atgriezieties šeit."
+
+#: price-history/modules/price-compliance-manager/editor.php:364
+msgid "Go to Anchor Price settings"
+msgstr "Doties uz atsauces cenas iestatījumiem"
+
+#: price-history/modules/price-compliance-manager/editor.php:377
+msgid "Changes saved."
+msgstr "Izmaiņas saglabātas."
+
+#: price-history/modules/price-compliance-manager/editor.php:380
+msgid "Data to edit"
+msgstr "Rediģējamie dati"
+
+#: price-history/modules/price-compliance-manager/editor.php:389
+#: price-history/modules/price-compliance-manager/editor.php:396
+msgid "Not set"
+msgstr "Nav iestatīts"
+
+#: price-history/modules/price-compliance-manager/editor.php:389
+#: price-history/modules/price-compliance-manager/editor.php:396
+msgid "Set"
+msgstr "Iestatīts"
+
+#: price-history/modules/price-compliance-manager/editor.php:392
+msgid ""
+"A variable product counts as set when any variation has a value. Expand it "
+"to edit individual variations."
+msgstr ""
+"Mainīgais produkts tiek uzskatīts par iestatītu, ja kādam variantam ir "
+"vērtība. Izvērsiet to, lai rediģētu atsevišķus variantus."
+
+#: price-history/modules/price-compliance-manager/editor.php:395
+msgid "Search products / SKU"
+msgstr "Meklēt produktus / SKU"
+
+#: price-history/modules/price-compliance-manager/editor.php:397
+msgid "Product type"
+msgstr "Produkta veids"
+
+#: price-history/modules/price-compliance-manager/editor.php:397
+msgid "Simple"
+msgstr "Vienkāršs"
+
+#: price-history/modules/price-compliance-manager/editor.php:397
+msgid "Variable"
+msgstr "Mainīgs"
+
+#: price-history/modules/price-compliance-manager/editor.php:406
+msgid "Product category"
+msgstr "Produkta kategorija"
+
+#: price-history/modules/price-compliance-manager/editor.php:407
+msgid "All categories"
+msgstr "Visas kategorijas"
+
+#: price-history/modules/price-compliance-manager/editor.php:408
+msgid "Filter"
+msgstr "Filtrēt"
+
+#: price-history/modules/price-compliance-manager/editor.php:415
+msgid "No products match your filters."
+msgstr "Neviens produkts neatbilst jūsu filtriem."
+
+#: price-history/modules/price-compliance-manager/editor.php:420
+msgid "Discard changes"
+msgstr "Atmest izmaiņas"
+
 #: withdrawal/includes/admin/views/html-privacy-policy.php:7
 msgctxt "owb"
-msgid "When you submit a withdrawal request through our withdraw from contract form, we collect and store the following personal data for the sole purpose of fulfilling the legal traceability of consumer rights under EU Directive 2023/2673:"
-msgstr "Kad jūs iesniedzat atteikuma pieprasījumu, izmantojot mūsu līguma atteikuma veidlapu, mēs vācam un glabājam šādus personas datus vienīgi tādēļ, lai nodrošinātu patērētāju tiesību izsekojamību saskaņā ar ES Direktīvu 2023/2673:"
+msgid ""
+"When you submit a withdrawal request through our withdraw from contract "
+"form, we collect and store the following personal data for the sole purpose "
+"of fulfilling the legal traceability of consumer rights under EU Directive "
+"2023/2673:"
+msgstr ""
+"Kad jūs iesniedzat atteikuma pieprasījumu, izmantojot mūsu līguma atteikuma "
+"veidlapu, mēs vācam un glabājam šādus personas datus vienīgi tādēļ, lai "
+"nodrošinātu patērētāju tiesību izsekojamību saskaņā ar ES Direktīvu "
+"2023/2673:"
 
 #: withdrawal/includes/admin/views/html-privacy-policy.php:10
 msgctxt "owb"
@@ -892,7 +2785,9 @@ msgstr "Pasūtījuma atsauce."
 #: withdrawal/includes/admin/views/html-privacy-policy.php:12
 msgctxt "owb"
 msgid "IP address and browser User-Agent string used to submit the request."
-msgstr "IP adrese un pārlūkprogrammas User-Agent virkne, kas izmantota pieprasījuma iesniegšanai."
+msgstr ""
+"IP adrese un pārlūkprogrammas User-Agent virkne, kas izmantota pieprasījuma "
+"iesniegšanai."
 
 #: withdrawal/includes/admin/views/html-privacy-policy.php:13
 msgctxt "owb"
@@ -1092,13 +2987,18 @@ msgstr "Atteikuma pieprasījums dzēsts"
 
 #: withdrawal/includes/emails/class-eggl-wd-email-deleted-withdrawal-request.php:39
 msgctxt "owb"
-msgid "Withdrawal request deleted emails are sent to chosen recipient(s) when a customer deletes a withdrawal request."
-msgstr "E-pasti par dzēstu atteikuma pieprasījumu tiek nosūtīti izvēlētajiem adresātiem, kad klients dzēš atteikuma pieprasījumu."
+msgid ""
+"Withdrawal request deleted emails are sent to chosen recipient(s) when a "
+"customer deletes a withdrawal request."
+msgstr ""
+"E-pasti par dzēstu atteikuma pieprasījumu tiek nosūtīti izvēlētajiem "
+"adresātiem, kad klients dzēš atteikuma pieprasījumu."
 
 #: withdrawal/includes/emails/class-eggl-wd-email-deleted-withdrawal-request.php:67
 msgctxt "owb"
 msgid "[{site_title}]: Withdrawal request to {order_number} deleted"
-msgstr "[{site_title}]: Atteikuma pieprasījums pasūtījumam {order_number} dzēsts"
+msgstr ""
+"[{site_title}]: Atteikuma pieprasījums pasūtījumam {order_number} dzēsts"
 
 #: withdrawal/includes/emails/class-eggl-wd-email-deleted-withdrawal-request.php:76
 msgctxt "owb"
@@ -1117,7 +3017,8 @@ msgstr "Adresāts(-i)"
 #, php-format
 msgctxt "owb"
 msgid "Enter recipients (comma separated) for this email. Defaults to %s."
-msgstr "Ievadiet šī e-pasta adresātus (atdalītus ar komatiem). Pēc noklusējuma: %s."
+msgstr ""
+"Ievadiet šī e-pasta adresātus (atdalītus ar komatiem). Pēc noklusējuma: %s."
 
 #: withdrawal/includes/emails/class-eggl-wd-email-new-withdrawal-request.php:37
 msgctxt "owb"
@@ -1126,13 +3027,18 @@ msgstr "Jauns atteikuma pieprasījums"
 
 #: withdrawal/includes/emails/class-eggl-wd-email-new-withdrawal-request.php:38
 msgctxt "owb"
-msgid "New withdrawal request emails are sent to chosen recipient(s) when a customer submits a withdrawal request."
-msgstr "E-pasti par jaunu atteikuma pieprasījumu tiek nosūtīti izvēlētajiem adresātiem, kad klients iesniedz atteikuma pieprasījumu."
+msgid ""
+"New withdrawal request emails are sent to chosen recipient(s) when a "
+"customer submits a withdrawal request."
+msgstr ""
+"E-pasti par jaunu atteikuma pieprasījumu tiek nosūtīti izvēlētajiem "
+"adresātiem, kad klients iesniedz atteikuma pieprasījumu."
 
 #: withdrawal/includes/emails/class-eggl-wd-email-new-withdrawal-request.php:66
 msgctxt "owb"
 msgid "[{site_title}]: New withdrawal request to {order_number}"
-msgstr "[{site_title}]: Jauns atteikuma pieprasījums pasūtījumam {order_number}"
+msgstr ""
+"[{site_title}]: Jauns atteikuma pieprasījums pasūtījumam {order_number}"
 
 #: withdrawal/includes/emails/class-eggl-wd-email-new-withdrawal-request.php:75
 msgctxt "owb"
@@ -1209,7 +3115,8 @@ msgstr "Pārrakstījumi"
 #: withdrawal/src/Admin/Admin.php:134
 #, php-format
 msgctxt "owb"
-msgid "Version %1$s is out of date. The core version %2$s is available at: %3$s"
+msgid ""
+"Version %1$s is out of date. The core version %2$s is available at: %3$s"
 msgstr "Versija %1$s ir novecojusi. Pamata versija %2$s ir pieejama: %3$s"
 
 #: withdrawal/src/Admin/Admin.php:145
@@ -1224,8 +3131,10 @@ msgstr "Noraidīt atlasītos atteikuma pieprasījumus"
 
 #: withdrawal/src/Admin/Admin.php:235
 msgctxt "owb"
-msgid "The request could not be rejected. Please reload the page and try again."
-msgstr "Pieprasījumu neizdevās noraidīt. Lūdzu, pārlādējiet lapu un mēģiniet vēlreiz."
+msgid ""
+"The request could not be rejected. Please reload the page and try again."
+msgstr ""
+"Pieprasījumu neizdevās noraidīt. Lūdzu, pārlādējiet lapu un mēģiniet vēlreiz."
 
 #: withdrawal/src/Admin/Admin.php:237 withdrawal/src/Admin/Admin.php:1026
 #: withdrawal/src/Admin/Admin.php:1072
@@ -1251,8 +3160,12 @@ msgstr "Klients šo iemeslu saņems noraidījuma e-pastā."
 
 #: withdrawal/src/Admin/Admin.php:241
 msgctxt "owb"
-msgid "The same reason is sent to every selected customer in their rejection email. Requests that are not open any more are skipped."
-msgstr "Katram atlasītajam klientam noraidījuma e-pastā tiek nosūtīts tas pats iemesls. Pieprasījumi, kas vairs nav atvērti, tiek izlaisti."
+msgid ""
+"The same reason is sent to every selected customer in their rejection email. "
+"Requests that are not open any more are skipped."
+msgstr ""
+"Katram atlasītajam klientam noraidījuma e-pastā tiek nosūtīts tas pats "
+"iemesls. Pieprasījumi, kas vairs nav atvērti, tiek izlaisti."
 
 #: withdrawal/src/Admin/Admin.php:244
 msgctxt "owb"
@@ -1283,13 +3196,24 @@ msgstr "Pieprasījumi"
 
 #: withdrawal/src/Admin/Admin.php:362
 msgctxt "owb"
-msgid "Configure the withdrawal button and form required by Directive (EU) 2023/2673. Customers use the withdrawal page to withdraw from a contract; each request then appears under Requests."
-msgstr "Konfigurējiet atteikuma pogu un veidlapu, ko pieprasa Direktīva (ES) 2023/2673. Klienti izmanto atteikuma lapu, lai atteiktos no līguma; katrs pieprasījums pēc tam parādās sadaļā \"Pieprasījumi\"."
+msgid ""
+"Configure the withdrawal button and form required by Directive (EU) "
+"2023/2673. Customers use the withdrawal page to withdraw from a contract; "
+"each request then appears under Requests."
+msgstr ""
+"Konfigurējiet atteikuma pogu un veidlapu, ko pieprasa Direktīva (ES) "
+"2023/2673. Klienti izmanto atteikuma lapu, lai atteiktos no līguma; katrs "
+"pieprasījums pēc tam parādās sadaļā \"Pieprasījumi\"."
 
 #: withdrawal/src/Admin/Admin.php:363
 msgctxt "owb"
-msgid "Withdrawal requests submitted through your withdrawal form. Confirm or reject each request — the customer is notified by email either way."
-msgstr "Atteikuma pieprasījumi, kas iesniegti, izmantojot jūsu atteikuma veidlapu. Apstipriniet vai noraidiet katru pieprasījumu — abos gadījumos klients tiek informēts pa e-pastu."
+msgid ""
+"Withdrawal requests submitted through your withdrawal form. Confirm or "
+"reject each request — the customer is notified by email either way."
+msgstr ""
+"Atteikuma pieprasījumi, kas iesniegti, izmantojot jūsu atteikuma veidlapu. "
+"Apstipriniet vai noraidiet katru pieprasījumu — abos gadījumos klients tiek "
+"informēts pa e-pastu."
 
 #: withdrawal/src/Admin/Admin.php:421
 msgctxt "owb"
@@ -1303,7 +3227,9 @@ msgstr "Atteikuma lapa un poga"
 
 #: withdrawal/src/Admin/Admin.php:441
 msgctxt "owb"
-msgid "Where customers submit a withdrawal, and where the withdrawal button is shown."
+msgid ""
+"Where customers submit a withdrawal, and where the withdrawal button is "
+"shown."
 msgstr "Kur klienti iesniedz atteikumu un kur tiek rādīta atteikuma poga."
 
 #: withdrawal/src/Admin/Admin.php:445
@@ -1789,13 +3715,21 @@ msgstr "Diemžēl jums nav atļaujas skatīt šo pasūtījumu."
 
 #: withdrawal/src/Ajax.php:321 withdrawal/src/Ajax.php:599
 msgctxt "owb"
-msgid "Thank you. We've received your withdrawal request. You'll receive a confirmation of your request by email."
-msgstr "Paldies! Esam saņēmuši jūsu atteikuma pieprasījumu. Pieprasījuma apstiprinājumu saņemsiet pa e-pastu."
+msgid ""
+"Thank you. We've received your withdrawal request. You'll receive a "
+"confirmation of your request by email."
+msgstr ""
+"Paldies! Esam saņēmuši jūsu atteikuma pieprasījumu. Pieprasījuma "
+"apstiprinājumu saņemsiet pa e-pastu."
 
 #: withdrawal/src/Ajax.php:328
 msgctxt "owb"
-msgid "Please wait a little longer before submitting. We’re running a quick security check."
-msgstr "Lūdzu, nedaudz uzgaidiet pirms iesniegšanas. Mēs veicam ātru drošības pārbaudi."
+msgid ""
+"Please wait a little longer before submitting. We’re running a quick "
+"security check."
+msgstr ""
+"Lūdzu, nedaudz uzgaidiet pirms iesniegšanas. Mēs veicam ātru drošības "
+"pārbaudi."
 
 #: withdrawal/src/Ajax.php:333
 msgctxt "owb"
@@ -1818,8 +3752,14 @@ msgstr "Lūdzu, pārbaudiet savu e-pasta adresi."
 #: withdrawal/src/Ajax.php:534
 #, php-format
 msgctxt "owb"
-msgid "Sorry, we were unable to find an order based on the information you provided. Please try again - if the issue persists, please <a href=\"%s\">contact support</a> for help."
-msgstr "Diemžēl, pamatojoties uz jūsu sniegto informāciju, mēs nevarējām atrast pasūtījumu. Lūdzu, mēģiniet vēlreiz — ja problēma atkārtojas, lūdzu, <a href=\"%s\">sazinieties ar atbalsta dienestu</a>."
+msgid ""
+"Sorry, we were unable to find an order based on the information you "
+"provided. Please try again - if the issue persists, please <a "
+"href=\"%s\">contact support</a> for help."
+msgstr ""
+"Diemžēl, pamatojoties uz jūsu sniegto informāciju, mēs nevarējām atrast "
+"pasūtījumu. Lūdzu, mēģiniet vēlreiz — ja problēma atkārtojas, lūdzu, <a "
+"href=\"%s\">sazinieties ar atbalsta dienestu</a>."
 
 #: withdrawal/src/Ajax.php:376
 msgctxt "owb"
@@ -1828,8 +3768,12 @@ msgstr "Lūdzu, atlasiet vienu vai vairākas preces, no kurām atteikties."
 
 #: withdrawal/src/Ajax.php:389
 msgctxt "owb"
-msgid "One ore more of the item(s) you've selected cannot be withdrawn. Please try again."
-msgstr "No vienas vai vairākām jūsu atlasītajām precēm nevar atteikties. Lūdzu, mēģiniet vēlreiz."
+msgid ""
+"One ore more of the item(s) you've selected cannot be withdrawn. Please try "
+"again."
+msgstr ""
+"No vienas vai vairākām jūsu atlasītajām precēm nevar atteikties. Lūdzu, "
+"mēģiniet vēlreiz."
 
 #: withdrawal/src/Ajax.php:422
 msgctxt "owb"
@@ -1844,19 +3788,29 @@ msgstr "Lūdzu, ievadiet papildu informāciju."
 #: withdrawal/src/Ajax.php:539
 #, php-format
 msgctxt "owb"
-msgid "Sorry, but this order cannot be withdrawn. <a href=\"%s\">Contact support</a> for help."
-msgstr "Diemžēl no šī pasūtījuma nevar atteikties. <a href=\"%s\">Sazinieties ar atbalsta dienestu</a>, lai saņemtu palīdzību."
+msgid ""
+"Sorry, but this order cannot be withdrawn. <a href=\"%s\">Contact support</"
+"a> for help."
+msgstr ""
+"Diemžēl no šī pasūtījuma nevar atteikties. <a href=\"%s\">Sazinieties ar "
+"atbalsta dienestu</a>, lai saņemtu palīdzību."
 
 #: withdrawal/src/Ajax.php:566
 msgctxt "owb"
-msgid "You've already submitted an identical withdrawal request for this order."
-msgstr "Jūs jau esat iesniedzis identisku atteikuma pieprasījumu šim pasūtījumam."
+msgid ""
+"You've already submitted an identical withdrawal request for this order."
+msgstr ""
+"Jūs jau esat iesniedzis identisku atteikuma pieprasījumu šim pasūtījumam."
 
 #: withdrawal/src/Ajax.php:634 withdrawal/src/Ajax.php:657
 #, php-format
 msgctxt "owb"
-msgid "You've submitted too many different unverified withdrawal requests. <a href=\"%s\">Contact support</a> for help."
-msgstr "Jūs esat iesniedzis pārāk daudz dažādu nepārbaudītu atteikuma pieprasījumu. <a href=\"%s\">Sazinieties ar atbalsta dienestu</a>, lai saņemtu palīdzību."
+msgid ""
+"You've submitted too many different unverified withdrawal requests. <a "
+"href=\"%s\">Contact support</a> for help."
+msgstr ""
+"Jūs esat iesniedzis pārāk daudz dažādu nepārbaudītu atteikuma pieprasījumu. "
+"<a href=\"%s\">Sazinieties ar atbalsta dienestu</a>, lai saņemtu palīdzību."
 
 #: withdrawal/src/DataStores/WithdrawalOrder.php:142
 #: withdrawal/src/DataStores/WithdrawalOrderCPT.php:95
@@ -1945,8 +3899,14 @@ msgstr "Noraidīts"
 #: withdrawal/src/Package.php:751
 #, php-format
 msgctxt "owb"
-msgid "Sorry, we've detected a technical issue while submitting your withdrawal. Please try again - if the issue persists, please <a href=\"%s\">contact support</a> for help."
-msgstr "Diemžēl, iesniedzot jūsu atteikumu, radās tehniska problēma. Lūdzu, mēģiniet vēlreiz — ja problēma atkārtojas, lūdzu, <a href=\"%s\">sazinieties ar atbalsta dienestu</a>."
+msgid ""
+"Sorry, we've detected a technical issue while submitting your withdrawal. "
+"Please try again - if the issue persists, please <a href=\"%s\">contact "
+"support</a> for help."
+msgstr ""
+"Diemžēl, iesniedzot jūsu atteikumu, radās tehniska problēma. Lūdzu, mēģiniet "
+"vēlreiz — ja problēma atkārtojas, lūdzu, <a href=\"%s\">sazinieties ar "
+"atbalsta dienestu</a>."
 
 #: withdrawal/src/Package.php:1017 withdrawal/src/Package.php:1079
 msgctxt "owb"
@@ -2005,8 +3965,14 @@ msgstr "Vispārīgi"
 
 #: withdrawal/src/Settings.php:21
 msgctxt "owb"
-msgid "Configure the EU-compliant order withdrawal button (Directive (EU) 2023/2673). Customers use the withdrawal form page to withdraw from a contract; requests appear under the Requests tab."
-msgstr "Konfigurējiet ES prasībām atbilstošo pasūtījuma atteikuma pogu (Direktīva (ES) 2023/2673). Klienti izmanto atteikuma veidlapas lapu, lai atteiktos no līguma; pieprasījumi parādās cilnē \"Pieprasījumi\"."
+msgid ""
+"Configure the EU-compliant order withdrawal button (Directive (EU) "
+"2023/2673). Customers use the withdrawal form page to withdraw from a "
+"contract; requests appear under the Requests tab."
+msgstr ""
+"Konfigurējiet ES prasībām atbilstošo pasūtījuma atteikuma pogu (Direktīva "
+"(ES) 2023/2673). Klienti izmanto atteikuma veidlapas lapu, lai atteiktos no "
+"līguma; pieprasījumi parādās cilnē \"Pieprasījumi\"."
 
 #: withdrawal/src/Settings.php:41
 msgctxt "owb"
@@ -2025,8 +3991,12 @@ msgstr "Iegult kājenē"
 
 #: withdrawal/src/Settings.php:57
 msgctxt "owb"
-msgid "Embed the withdrawal button directly in the footer. Disable this option if you plan to embed the page manually."
-msgstr "Iegult atteikuma pogu tieši kājenē. Atspējojiet šo opciju, ja plānojat lapu iegult manuāli."
+msgid ""
+"Embed the withdrawal button directly in the footer. Disable this option if "
+"you plan to embed the page manually."
+msgstr ""
+"Iegult atteikuma pogu tieši kājenē. Atspējojiet šo opciju, ja plānojat lapu "
+"iegult manuāli."
 
 #: withdrawal/src/Settings.php:65
 msgctxt "owb"
@@ -2045,8 +4015,16 @@ msgstr "Pogas teksts"
 
 #: withdrawal/src/Settings.php:78
 msgctxt "owb"
-msgid "Text of the withdrawal button in the footer and header menu, and of the [eggl_wd_order_withdrawal_button] shortcode. Leave empty to use \"Withdraw from contract\" in each visitor's language. The Directive asks for wording such as \"withdraw from contract here\" or an equally unambiguous phrase."
-msgstr "Atteikuma pogas teksts kājenē un galvenes izvēlnē, kā arī īsajā kodā [eggl_wd_order_withdrawal_button]. Atstājiet tukšu, lai katra apmeklētāja valodā izmantotu “Atteikties no līguma”. Direktīva prasa tādu formulējumu kā “atteikties no līguma šeit” vai citu tikpat nepārprotamu frāzi."
+msgid ""
+"Text of the withdrawal button in the footer and header menu, and of the "
+"[eggl_wd_order_withdrawal_button] shortcode. Leave empty to use \"Withdraw "
+"from contract\" in each visitor's language. The Directive asks for wording "
+"such as \"withdraw from contract here\" or an equally unambiguous phrase."
+msgstr ""
+"Atteikuma pogas teksts kājenē un galvenes izvēlnē, kā arī īsajā kodā "
+"[eggl_wd_order_withdrawal_button]. Atstājiet tukšu, lai katra apmeklētāja "
+"valodā izmantotu “Atteikties no līguma”. Direktīva prasa tādu formulējumu kā "
+"“atteikties no līguma šeit” vai citu tikpat nepārprotamu frāzi."
 
 #: withdrawal/src/Settings.php:87
 msgctxt "owb"
@@ -2055,8 +4033,14 @@ msgstr "Galvenes izvēlne"
 
 #: withdrawal/src/Settings.php:88
 msgctxt "owb"
-msgid "Added to the main header menu (desktop and mobile). While off, the withdrawal page is also kept out of the automatic page list some themes show when no menu has been set up."
-msgstr "Pievienots galvenes galvenajai izvēlnei (datorā un mobilajā ierīcē). Kamēr izslēgts, atteikuma lapa netiek iekļauta arī automātiskajā lapu sarakstā, ko dažas tēmas rāda, ja izvēlne nav iestatīta."
+msgid ""
+"Added to the main header menu (desktop and mobile). While off, the "
+"withdrawal page is also kept out of the automatic page list some themes show "
+"when no menu has been set up."
+msgstr ""
+"Pievienots galvenes galvenajai izvēlnei (datorā un mobilajā ierīcē). Kamēr "
+"izslēgts, atteikuma lapa netiek iekļauta arī automātiskajā lapu sarakstā, ko "
+"dažas tēmas rāda, ja izvēlne nav iestatīta."
 
 #: withdrawal/src/Settings.php:88
 msgctxt "owb"
@@ -2070,13 +4054,27 @@ msgstr "Viesu pārbaude"
 
 #: withdrawal/src/Settings.php:97
 msgctxt "owb"
-msgid "Choose how to validate guest withdrawal requests. Spam protection via a built-in honeypot field and IP limits apply."
-msgstr "Izvēlieties, kā pārbaudīt viesu atteikuma pieprasījumus. Tiek piemērota aizsardzība pret surogātpastu ar iebūvētu slazda lauku un IP ierobežojumiem."
+msgid ""
+"Choose how to validate guest withdrawal requests. Spam protection via a "
+"built-in honeypot field and IP limits apply."
+msgstr ""
+"Izvēlieties, kā pārbaudīt viesu atteikuma pieprasījumus. Tiek piemērota "
+"aizsardzība pret surogātpastu ar iebūvētu slazda lauku un IP ierobežojumiem."
 
 #: withdrawal/src/Settings.php:97
 msgctxt "owb"
-msgid "Please note: As to current legal interpretation a validation lock would mean that a consumer who makes a typo might no longer be able to submit their withdrawal within the prescribed time limit—which directly contradicts the protective purpose of Section 356a of the German Civil Code (BGB). Please seek legal advise before using."
-msgstr "Lūdzu, ņemiet vērā: saskaņā ar pašreizējo juridisko interpretāciju pārbaudes bloķēšana nozīmētu, ka patērētājs, kurš pieļauj drukas kļūdu, var vairs nespēt iesniegt atteikumu noteiktajā termiņā — tas ir tiešā pretrunā ar Vācijas Civilkodeksa (BGB) 356.a panta aizsardzības mērķi. Pirms lietošanas, lūdzu, konsultējieties ar juristu."
+msgid ""
+"Please note: As to current legal interpretation a validation lock would mean "
+"that a consumer who makes a typo might no longer be able to submit their "
+"withdrawal within the prescribed time limit—which directly contradicts the "
+"protective purpose of Section 356a of the German Civil Code (BGB). Please "
+"seek legal advise before using."
+msgstr ""
+"Lūdzu, ņemiet vērā: saskaņā ar pašreizējo juridisko interpretāciju pārbaudes "
+"bloķēšana nozīmētu, ka patērētājs, kurš pieļauj drukas kļūdu, var vairs "
+"nespēt iesniegt atteikumu noteiktajā termiņā — tas ir tiešā pretrunā ar "
+"Vācijas Civilkodeksa (BGB) 356.a panta aizsardzības mērķi. Pirms lietošanas, "
+"lūdzu, konsultējieties ar juristu."
 
 #: withdrawal/src/Settings.php:103
 msgctxt "owb"
@@ -2086,7 +4084,9 @@ msgstr "Pieprasīt, lai ievadītais pasūtījuma numurs eksistētu."
 #: withdrawal/src/Settings.php:104
 msgctxt "owb"
 msgid "Order must exist and email must match the one from the original order."
-msgstr "Pasūtījumam jāeksistē, un e-pasta adresei jāsakrīt ar sākotnējā pasūtījuma adresi."
+msgstr ""
+"Pasūtījumam jāeksistē, un e-pasta adresei jāsakrīt ar sākotnējā pasūtījuma "
+"adresi."
 
 #: withdrawal/src/Settings.php:105
 msgctxt "owb"
@@ -2105,8 +4105,11 @@ msgstr "Daļēji atteikumi"
 
 #: withdrawal/src/Settings.php:112
 msgctxt "owb"
-msgid "Allow customers and verified guests to select which order items to withdraw."
-msgstr "Ļaut klientiem un pārbaudītiem viesiem izvēlēties, no kurām pasūtījuma precēm atteikties."
+msgid ""
+"Allow customers and verified guests to select which order items to withdraw."
+msgstr ""
+"Ļaut klientiem un pārbaudītiem viesiem izvēlēties, no kurām pasūtījuma "
+"precēm atteikties."
 
 #: withdrawal/src/Settings.php:120
 msgctxt "owb"
@@ -2115,7 +4118,8 @@ msgstr "Obligātie lauki"
 
 #: withdrawal/src/Settings.php:122
 msgctxt "owb"
-msgid "Select fields that should be mandatory while submitting a new withdrawal"
+msgid ""
+"Select fields that should be mandatory while submitting a new withdrawal"
 msgstr "Atlasiet laukus, kam jābūt obligātiem, iesniedzot jaunu atteikumu"
 
 #: withdrawal/src/Settings.php:142
@@ -2140,8 +4144,12 @@ msgstr "Atteikuma termiņš"
 
 #: withdrawal/src/Settings.php:163
 msgctxt "owb"
-msgid "Choose the number of days, starting with the orders' completed date, to accept withdrawals for orders."
-msgstr "Izvēlieties dienu skaitu, sākot no pasūtījuma izpildes datuma, kurā pieņemt pasūtījumu atteikumus."
+msgid ""
+"Choose the number of days, starting with the orders' completed date, to "
+"accept withdrawals for orders."
+msgstr ""
+"Izvēlieties dienu skaitu, sākot no pasūtījuma izpildes datuma, kurā pieņemt "
+"pasūtījumu atteikumus."
 
 #: withdrawal/src/Settings.php:164
 msgctxt "owb"
@@ -2150,8 +4158,14 @@ msgstr "Dienas"
 
 #: withdrawal/src/Settings.php:164
 msgctxt "owb"
-msgid "Keep in mind that the withdrawal period does not begin until the customer receives the order. If necessary add a buffer period depending on your shipping process. Use 0 to make withdrawals available at any time."
-msgstr "Ņemiet vērā, ka atteikuma termiņš sākas tikai tad, kad klients saņem pasūtījumu. Ja nepieciešams, pievienojiet rezerves periodu atkarībā no jūsu piegādes procesa. Norādiet 0, lai atteikumi būtu pieejami jebkurā laikā."
+msgid ""
+"Keep in mind that the withdrawal period does not begin until the customer "
+"receives the order. If necessary add a buffer period depending on your "
+"shipping process. Use 0 to make withdrawals available at any time."
+msgstr ""
+"Ņemiet vērā, ka atteikuma termiņš sākas tikai tad, kad klients saņem "
+"pasūtījumu. Ja nepieciešams, pievienojiet rezerves periodu atkarībā no jūsu "
+"piegādes procesa. Norādiet 0, lai atteikumi būtu pieejami jebkurā laikā."
 
 #: withdrawal/src/Settings.php:174
 msgctxt "owb"
@@ -2165,8 +4179,14 @@ msgstr "Nemainīt pasūtījuma statusu nepārbaudītiem pieprasījumiem."
 
 #: withdrawal/src/Settings.php:175
 msgctxt "owb"
-msgid "For some requests, the email address differs from the original stored within the order. Make sure these requests do not automatically set the pending withdrawal order status."
-msgstr "Dažos pieprasījumos e-pasta adrese atšķiras no pasūtījumā saglabātās sākotnējās adreses. Nodrošiniet, lai šie pieprasījumi automātiski neiestatītu pasūtījuma statusu \"Gaida atteikumu\"."
+msgid ""
+"For some requests, the email address differs from the original stored within "
+"the order. Make sure these requests do not automatically set the pending "
+"withdrawal order status."
+msgstr ""
+"Dažos pieprasījumos e-pasta adrese atšķiras no pasūtījumā saglabātās "
+"sākotnējās adreses. Nodrošiniet, lai šie pieprasījumi automātiski "
+"neiestatītu pasūtījuma statusu \"Gaida atteikumu\"."
 
 #: withdrawal/src/Settings.php:183
 msgctxt "owb"
@@ -2175,8 +4195,12 @@ msgstr "Kontaktu e-pasts"
 
 #: withdrawal/src/Settings.php:184
 msgctxt "owb"
-msgid "Please provide an email address where customers can contact you if they have any issues."
-msgstr "Lūdzu, norādiet e-pasta adresi, uz kuru klienti var ar jums sazināties, ja viņiem rodas problēmas."
+msgid ""
+"Please provide an email address where customers can contact you if they have "
+"any issues."
+msgstr ""
+"Lūdzu, norādiet e-pasta adresi, uz kuru klienti var ar jums sazināties, ja "
+"viņiem rodas problēmas."
 
 #: withdrawal/src/Settings.php:194
 msgctxt "owb"
@@ -2185,13 +4209,27 @@ msgstr "Lapa \"Mans konts\""
 
 #: withdrawal/src/Settings.php:195
 msgctxt "owb"
-msgid "On the my account page, add a link to create a new withdrawal request for the order in case available."
-msgstr "Lapā \"Mans konts\" pievienot saiti jauna atteikuma pieprasījuma izveidei attiecīgajam pasūtījumam, ja tas ir pieejams."
+msgid ""
+"On the my account page, add a link to create a new withdrawal request for "
+"the order in case available."
+msgstr ""
+"Lapā \"Mans konts\" pievienot saiti jauna atteikuma pieprasījuma izveidei "
+"attiecīgajam pasūtījumam, ja tas ir pieejams."
 
 #: withdrawal/src/Settings.php:195
 msgctxt "owb"
-msgid "Shown as a \"Withdraw\" button next to \"View\" in My account → Orders, and under \"Actions\" when the customer opens an order. It only appears for orders that can still be withdrawn: processing or completed, within the withdrawal period, with items left to withdraw, and once the withdrawal page is published."
-msgstr "Tiek rādīta kā poga \"Atteikties\" blakus \"Skatīt\" sadaļā Mans konts → Pasūtījumi un sadaļā \"Darbības\", kad klients atver pasūtījumu. Tā parādās tikai pasūtījumiem, no kuriem vēl var atteikties: kas tiek apstrādāti vai ir izpildīti, atteikuma termiņa ietvaros, kuros vēl ir preces, no kurām atteikties, un kad atteikuma lapa ir publicēta."
+msgid ""
+"Shown as a \"Withdraw\" button next to \"View\" in My account → Orders, and "
+"under \"Actions\" when the customer opens an order. It only appears for "
+"orders that can still be withdrawn: processing or completed, within the "
+"withdrawal period, with items left to withdraw, and once the withdrawal page "
+"is published."
+msgstr ""
+"Tiek rādīta kā poga \"Atteikties\" blakus \"Skatīt\" sadaļā Mans konts → "
+"Pasūtījumi un sadaļā \"Darbības\", kad klients atver pasūtījumu. Tā parādās "
+"tikai pasūtījumiem, no kuriem vēl var atteikties: kas tiek apstrādāti vai ir "
+"izpildīti, atteikuma termiņa ietvaros, kuros vēl ir preces, no kurām "
+"atteikties, un kad atteikuma lapa ir publicēta."
 
 #: withdrawal/src/Settings.php:215
 msgctxt "owb"
@@ -2308,15 +4346,23 @@ msgstr "Labdien!"
 #: withdrawal/templates/eggl-withdrawal/emails/customer-withdrawal-request-confirmed.php:40
 #: withdrawal/templates/eggl-withdrawal/emails/plain/customer-withdrawal-request-confirmed.php:34
 msgctxt "owb"
-msgid "We’ve wanted to let you know that your withdrawal request has been reviewed and is hereby confirmed."
-msgstr "Vēlamies jūs informēt, ka jūsu atteikuma pieprasījums ir izskatīts un ar šo tiek apstiprināts."
+msgid ""
+"We’ve wanted to let you know that your withdrawal request has been reviewed "
+"and is hereby confirmed."
+msgstr ""
+"Vēlamies jūs informēt, ka jūsu atteikuma pieprasījums ir izskatīts un ar šo "
+"tiek apstiprināts."
 
 #: withdrawal/templates/eggl-withdrawal/emails/customer-withdrawal-request-received.php:41
 #: withdrawal/templates/eggl-withdrawal/emails/plain/customer-withdrawal-request-received.php:35
 #, php-format
 msgctxt "owb"
-msgid "We’ve received your withdrawal request on %1$s at %2$s and it is now being processed."
-msgstr "Esam saņēmuši jūsu atteikuma pieprasījumu %1$s plkst. %2$s, un tas tagad tiek apstrādāts."
+msgid ""
+"We’ve received your withdrawal request on %1$s at %2$s and it is now being "
+"processed."
+msgstr ""
+"Esam saņēmuši jūsu atteikuma pieprasījumu %1$s plkst. %2$s, un tas tagad "
+"tiek apstrādāts."
 
 #: withdrawal/templates/eggl-withdrawal/emails/customer-withdrawal-request-rejected.php:40
 #: withdrawal/templates/eggl-withdrawal/emails/plain/customer-withdrawal-request-rejected.php:34
@@ -2371,8 +4417,11 @@ msgstr "Vārds, uzvārds"
 #: withdrawal/templates/eggl-withdrawal/emails/plain/email-withdrawal-details.php:53
 #, php-format
 msgctxt "owb"
-msgid "As you requested, we have deleted your original withdrawal request to %1$s."
-msgstr "Pēc jūsu pieprasījuma esam dzēsuši jūsu sākotnējo atteikuma pieprasījumu pasūtījumam %1$s."
+msgid ""
+"As you requested, we have deleted your original withdrawal request to %1$s."
+msgstr ""
+"Pēc jūsu pieprasījuma esam dzēsuši jūsu sākotnējo atteikuma pieprasījumu "
+"pasūtījumam %1$s."
 
 #: withdrawal/templates/eggl-withdrawal/emails/email-withdrawal-edit-link.php:23
 msgctxt "owb"
@@ -2405,14 +4454,24 @@ msgstr "Vēlaties atteikties tikai no noteiktām precēm?"
 #: withdrawal/templates/eggl-withdrawal/emails/email-withdrawal-edit-link.php:37
 #: withdrawal/templates/eggl-withdrawal/emails/plain/email-withdrawal-edit-link.php:30
 msgctxt "owb"
-msgid "We found more than one order matching your criteria—please use the link below to edit your withdrawal or select a different order."
-msgstr "Mēs atradām vairāk nekā vienu pasūtījumu, kas atbilst jūsu kritērijiem — lūdzu, izmantojiet tālāk norādīto saiti, lai rediģētu savu atteikumu vai izvēlētos citu pasūtījumu."
+msgid ""
+"We found more than one order matching your criteria—please use the link "
+"below to edit your withdrawal or select a different order."
+msgstr ""
+"Mēs atradām vairāk nekā vienu pasūtījumu, kas atbilst jūsu kritērijiem — "
+"lūdzu, izmantojiet tālāk norādīto saiti, lai rediģētu savu atteikumu vai "
+"izvēlētos citu pasūtījumu."
 
 #: withdrawal/templates/eggl-withdrawal/emails/email-withdrawal-edit-link.php:39
 #: withdrawal/templates/eggl-withdrawal/emails/plain/email-withdrawal-edit-link.php:32
 msgctxt "owb"
-msgid "We could not find an order based on your criteria—please use the link below to select one of the orders matching your email address."
-msgstr "Pēc jūsu kritērijiem mēs nevarējām atrast pasūtījumu — lūdzu, izmantojiet tālāk norādīto saiti, lai izvēlētos kādu no pasūtījumiem, kas atbilst jūsu e-pasta adresei."
+msgid ""
+"We could not find an order based on your criteria—please use the link below "
+"to select one of the orders matching your email address."
+msgstr ""
+"Pēc jūsu kritērijiem mēs nevarējām atrast pasūtījumu — lūdzu, izmantojiet "
+"tālāk norādīto saiti, lai izvēlētos kādu no pasūtījumiem, kas atbilst jūsu e-"
+"pasta adresei."
 
 #. translators: %s: Order link.
 #: withdrawal/templates/eggl-withdrawal/emails/plain/email-withdrawal-details.php:76
@@ -2492,49 +4551,909 @@ msgstr "Lūdzu, dzēsiet manu sākotnējo atteikuma pieprasījumu pasūtījumam 
 #: withdrawal/templates/eggl-withdrawal/forms/order-withdrawal-request.php:327
 #, php-format
 msgctxt "owb"
-msgid "Sorry, there are currently no orders available to withdraw. If you have questions regarding one of your orders, please <a href=\"%s\">contact support</a> for help."
-msgstr "Diemžēl pašlaik nav neviena pasūtījuma, no kura varētu atteikties. Ja jums ir jautājumi par kādu no saviem pasūtījumiem, lūdzu, <a href=\"%s\">sazinieties ar atbalsta dienestu</a>."
+msgid ""
+"Sorry, there are currently no orders available to withdraw. If you have "
+"questions regarding one of your orders, please <a href=\"%s\">contact "
+"support</a> for help."
+msgstr ""
+"Diemžēl pašlaik nav neviena pasūtījuma, no kura varētu atteikties. Ja jums "
+"ir jautājumi par kādu no saviem pasūtījumiem, lūdzu, <a "
+"href=\"%s\">sazinieties ar atbalsta dienestu</a>."
 
 #: withdrawal/templates/eggl-withdrawal/forms/order-withdrawal-request.php:347
 msgctxt "owb"
 msgid "Confirm withdrawal"
 msgstr "Apstiprināt atteikumu"
 
-#~ msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
-#~ msgstr "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
-
-#~ msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce requires WooCommerce."
-#~ msgstr "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce nepieciešams WooCommerce spraudnis."
-
-#~ msgid "Skip & Deactivate"
-#~ msgstr "Izlaist un deaktivizēt"
-
-#~ msgid "Custom trigger text"
-#~ msgstr "Pielāgots aktivizētāja teksts"
-
-#~ msgid "Custom trigger size"
-#~ msgstr "Pielāgots aktivizētāja izmērs"
-
-#~ msgid "Language of the official legal-guarantee notice (Annex I)."
-#~ msgstr "Oficiālā juridiskās garantijas paziņojuma valoda (I pielikums)."
-
-#~ msgid "Nested — compact trigger that expands the full graphic in place when clicked"
-#~ msgstr "Iegults — kompakts aktivizētājs, kas izvērš pilno attēlu tajā pašā vietā pēc noklikšķināšanas"
-
-#~ msgid "e.g. Click here to see your legal guarantee rights"
-#~ msgstr "piem., noklikšķiniet šeit, lai skatītu savas juridiskās garantijas tiesības"
-
-#~ msgid "Shown on the front end as a plain clickable text — click opens the same legal-guarantee notice. Only used when Row style is set to \"Custom\"; falls back to the notice title if left empty."
-#~ msgstr "Priekšgalā tiek rādīts kā vienkāršs klikšķināms teksts — klikšķis atver to pašu juridiskās garantijas paziņojumu. Izmanto tikai tad, ja rindas stils iestatīts uz \"Pielāgots\"; ja atstāts tukšs, tiek izmantots paziņojuma nosaukums."
-
-#~ msgid "Text size of the custom trigger; the shield icon and chevron scale with it automatically."
-#~ msgstr "Pielāgotā aktivizētāja teksta izmērs; vairoga ikona un ķeksītis mērogojas automātiski."
-
-#~ msgid "I confirm that the producer offers this durability guarantee free of charge, that it covers the entire good, and that this information is available to me."
-#~ msgstr "Apstiprinu, ka ražotājs šo izturības garantiju piedāvā bez maksas, ka tā attiecas uz visu preci un ka šī informācija man ir pieejama."
+#~ msgid "Brand/Trademark"
+#~ msgstr "Zīmols/preču zīme"
 
 #~ msgid "Could not save — choose both a product and an image."
 #~ msgstr "Nevarēja saglabāt — izvēlieties gan produktu, gan attēlu."
 
-#~ msgid "Optional — only used for the compact preview badge shown before a shopper clicks to see the full image (e.g. \"5 | GARAN\"). Doesn't require also filling in this product's own Duration/confirmation fields under Product data → EU Guarantee. Leave blank to leave that number off the badge."
-#~ msgstr "Nav obligāts — izmanto tikai kompaktajai priekšskatījuma nozīmītei, kas redzama, pirms pircējs noklikšķina, lai redzētu pilnu attēlu (piem., \"5 | GARAN\"). Neprasa arī aizpildīt šī produkta paša Ilguma/apstiprinājuma laukus sadaļā Produkta dati → ES garantija. Atstājiet tukšu, lai neatstātu šo skaitli uz nozīmītes."
+#~ msgid "Custom trigger size"
+#~ msgstr "Pielāgots aktivizētāja izmērs"
+
+#~ msgid "Custom trigger text"
+#~ msgstr "Pielāgots aktivizētāja teksts"
+
+#~ msgid ""
+#~ "Duration, brand, and model are pulled from this product's saved EU "
+#~ "Guarantee data (Product data → EU Guarantee tab) when this block renders "
+#~ "on that product. Only shows if the product qualifies. No preview here — "
+#~ "check the front end after publishing, or turn this off to set your own "
+#~ "values with a live preview."
+#~ msgstr ""
+#~ "Ilgums, zīmols un modelis tiek iegūti no šī produkta saglabātajiem ES "
+#~ "garantijas datiem (cilne Produkta dati → ES garantija), kad šis bloks "
+#~ "tiek attēlots šim produktam. Parādās tikai tad, ja produkts atbilst "
+#~ "prasībām. Šeit nav priekšskatījuma — pēc publicēšanas pārbaudiet vietnes "
+#~ "priekšgalu vai izslēdziet šo, lai iestatītu savas vērtības ar tiešraides "
+#~ "priekšskatījumu."
+
+#~ msgid "EU Guarantee Notice (rendered on the front end)"
+#~ msgstr "ES garantijas paziņojums (attēlots vietnes priekšgalā)"
+
+#~ msgid "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
+#~ msgstr "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce"
+
+#~ msgid ""
+#~ "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce "
+#~ "requires WooCommerce."
+#~ msgstr ""
+#~ "EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce "
+#~ "nepieciešams WooCommerce spraudnis."
+
+#~ msgid "Guarantee duration (years)"
+#~ msgstr "Garantijas ilgums (gadi)"
+
+#~ msgid ""
+#~ "I confirm that the producer offers this durability guarantee free of "
+#~ "charge, that it covers the entire good, and that this information is "
+#~ "available to me."
+#~ msgstr ""
+#~ "Apstiprinu, ka ražotājs šo izturības garantiju piedāvā bez maksas, ka tā "
+#~ "attiecas uz visu preci un ka šī informācija man ir pieejama."
+
+#~ msgid "Language of the official legal-guarantee notice (Annex I)."
+#~ msgstr "Oficiālā juridiskās garantijas paziņojuma valoda (I pielikums)."
+
+#~ msgid ""
+#~ "Nested — compact trigger that expands the full graphic in place when "
+#~ "clicked"
+#~ msgstr ""
+#~ "Iegults — kompakts aktivizētājs, kas izvērš pilno attēlu tajā pašā vietā "
+#~ "pēc noklikšķināšanas"
+
+#~ msgid ""
+#~ "Optional — only used for the compact preview badge shown before a shopper "
+#~ "clicks to see the full image (e.g. \"5 | GARAN\"). Doesn't require also "
+#~ "filling in this product's own Duration/confirmation fields under Product "
+#~ "data → EU Guarantee. Leave blank to leave that number off the badge."
+#~ msgstr ""
+#~ "Nav obligāts — izmanto tikai kompaktajai priekšskatījuma nozīmītei, kas "
+#~ "redzama, pirms pircējs noklikšķina, lai redzētu pilnu attēlu (piem., \"5 "
+#~ "| GARAN\"). Neprasa arī aizpildīt šī produkta paša Ilguma/apstiprinājuma "
+#~ "laukus sadaļā Produkta dati → ES garantija. Atstājiet tukšu, lai "
+#~ "neatstātu šo skaitli uz nozīmītes."
+
+#~ msgid ""
+#~ "Shown on the front end as a plain clickable text — click opens the same "
+#~ "legal-guarantee notice. Only used when Row style is set to \"Custom\"; "
+#~ "falls back to the notice title if left empty."
+#~ msgstr ""
+#~ "Priekšgalā tiek rādīts kā vienkāršs klikšķināms teksts — klikšķis atver "
+#~ "to pašu juridiskās garantijas paziņojumu. Izmanto tikai tad, ja rindas "
+#~ "stils iestatīts uz \"Pielāgots\"; ja atstāts tukšs, tiek izmantots "
+#~ "paziņojuma nosaukums."
+
+#~ msgid "Skip & Deactivate"
+#~ msgstr "Izlaist un deaktivizēt"
+
+#~ msgid ""
+#~ "Text size of the custom trigger; the shield icon and chevron scale with "
+#~ "it automatically."
+#~ msgstr ""
+#~ "Pielāgotā aktivizētāja teksta izmērs; vairoga ikona un ķeksītis mērogojas "
+#~ "automātiski."
+
+#~ msgid "Use this product's saved EU Guarantee data"
+#~ msgstr "Izmantot šī produkta saglabātos ES garantijas datus"
+
+#~ msgid "e.g. Click here to see your legal guarantee rights"
+#~ msgstr ""
+#~ "piem., noklikšķiniet šeit, lai skatītu savas juridiskās garantijas "
+#~ "tiesības"
+
+#: repair
+#, php-format
+msgid "Order #%1$s from %2$s"
+msgstr "Pasūtījums #%1$s, %2$s"
+
+#: repair
+msgid "Which item is defective?"
+msgstr "Kurai precei ir defekts?"
+
+#: repair
+msgid "Quantity"
+msgstr "Daudzums"
+
+#: repair
+msgid "A claim for this item is already being handled."
+msgstr "Pretenzija par šo preci jau tiek izskatīta."
+
+#: repair
+#, php-format
+msgid "Legal guarantee until %s"
+msgstr "Likumiskā garantija līdz %s"
+
+#: repair
+msgid "Describe the defect"
+msgstr "Aprakstiet defektu"
+
+#: repair
+msgid "required"
+msgstr "obligāti"
+
+#: repair
+msgid "What is wrong, and when does it happen?"
+msgstr "Kas nav kārtībā, un kad tas notiek?"
+
+#: repair
+msgid "When did you notice the defect?"
+msgstr "Kad pamanījāt defektu?"
+
+#: repair
+msgid "optional"
+msgstr "neobligāti"
+
+#: repair
+msgid "What would you like us to do?"
+msgstr "Kādu risinājumu vēlaties?"
+
+#: repair
+#, php-format
+msgid "Free of charge. Your legal guarantee for the repaired item is extended by %d months."
+msgstr "Bez maksas. Salabotās preces likumiskā garantija tiek pagarināta par %d mēnešiem."
+
+#: repair
+msgid "Replacement"
+msgstr "Apmaiņa"
+
+#: repair
+msgid "Free of charge, with an item of the same kind."
+msgstr "Bez maksas, pret tāda paša veida preci."
+
+#: repair
+msgid "If the remedy you choose is impossible or would cost the seller disproportionately more than the other one, we will contact you about the alternative."
+msgstr "Ja izvēlētais risinājums nav iespējams vai pārdevējam izmaksātu nesamērīgi vairāk nekā otrs, mēs ar Jums sazināsimies par alternatīvu."
+
+#: repair
+msgid "Photos of the defect"
+msgstr "Defekta fotoattēli"
+
+#: repair
+#, php-format
+msgid "Up to %d photos, JPG, PNG or WebP, 5 MB each."
+msgstr "Līdz %d fotoattēliem, JPG, PNG vai WebP, katrs līdz 5 MB."
+
+#: repair
+msgid "Your contact details"
+msgstr "Jūsu kontaktinformācija"
+
+#: repair
+msgid "Email address"
+msgstr "E-pasta adrese"
+
+#: repair
+msgid "Send claim"
+msgstr "Nosūtīt pretenziju"
+
+#: repair
+msgid "Choose an order"
+msgstr "Izvēlieties pasūtījumu"
+
+#: repair
+msgid "Or look up another order:"
+msgstr "Vai meklējiet citu pasūtījumu:"
+
+#: repair
+msgid "Enter your order number and the email address you used for the order."
+msgstr "Ievadiet pasūtījuma numuru un e-pasta adresi, ko izmantojāt pasūtījumam."
+
+#: repair
+msgid "Order number"
+msgstr "Pasūtījuma numurs"
+
+#: repair
+msgid "Find my order"
+msgstr "Atrast manu pasūtījumu"
+
+#: repair
+#, php-format
+msgid "Thank you — we have received your defect claim #%s and sent a confirmation to your email address. We will get back to you as soon as possible."
+msgstr "Paldies — esam saņēmuši Jūsu pretenziju par defektu #%s un nosūtījuši apstiprinājumu uz Jūsu e-pasta adresi. Sazināsimies ar Jums, cik drīz vien iespējams."
+
+#: repair
+msgid "Report another defect for this order"
+msgstr "Ziņot par citu defektu šajā pasūtījumā"
+
+#: repair
+msgid "Defects and repairs"
+msgstr "Defekti un remonts"
+
+#: repair
+msgid "Claim"
+msgstr "Pretenzija"
+
+#: repair
+msgid "Items"
+msgstr "Preces"
+
+#: repair
+msgid "Requested"
+msgstr "Pieprasīts"
+
+#: repair
+#, php-format
+msgid "Guarantee extended until %s"
+msgstr "Garantija pagarināta līdz %s"
+
+#: repair
+msgid "Report a defect"
+msgstr "Ziņot par defektu"
+
+#: repair
+#, php-format
+msgid "Defect claim #%1$s — order #%2$s"
+msgstr "Pretenzija par defektu #%1$s — pasūtījums #%2$s"
+
+#: repair
+#, php-format
+msgid "Legal guarantee extended until %s"
+msgstr "Likumiskā garantija pagarināta līdz %s"
+
+#: repair
+msgid "Requested remedy"
+msgstr "Pieprasītais risinājums"
+
+#: repair
+msgid "Defect"
+msgstr "Defekts"
+
+#: repair
+msgid "Noticed on"
+msgstr "Pamanīts"
+
+#: repair
+msgid "Photos"
+msgstr "Fotoattēli"
+
+#: repair
+#, php-format
+msgid "Hi %s,"
+msgstr "Labdien, %s!"
+
+#: repair
+msgid "Hi,"
+msgstr "Labdien!"
+
+#: repair
+msgid "Thank you for letting us know about the defect. We have received your claim and will get back to you as soon as possible."
+msgstr "Paldies, ka informējāt mūs par defektu. Esam saņēmuši Jūsu pretenziju un sazināsimies ar Jums, cik drīz vien iespējams."
+
+#: repair
+#, php-format
+msgid "Good to know: if the item is repaired, your legal guarantee for it is extended by %d months."
+msgstr "Noderīgi zināt: ja prece tiks salabota, tās likumiskā garantija tiks pagarināta par %d mēnešiem."
+
+#: repair
+msgid "Reason:"
+msgstr "Iemesls:"
+
+#: repair
+msgid "Message from us:"
+msgstr "Mūsu ziņa:"
+
+#: repair
+msgid "Your session has expired. Please try again."
+msgstr "Jūsu sesija ir beigusies. Lūdzu, mēģiniet vēlreiz."
+
+#: repair
+msgid "Please enter your order number and the email address you ordered with."
+msgstr "Lūdzu, ievadiet pasūtījuma numuru un e-pasta adresi, ar kuru veicāt pasūtījumu."
+
+#: repair
+msgid "Too many attempts. Please try again in an hour."
+msgstr "Pārāk daudz mēģinājumu. Lūdzu, mēģiniet vēlreiz pēc stundas."
+
+#: repair
+msgid "We could not find an order with this number and email address."
+msgstr "Neatradām pasūtījumu ar šādu numuru un e-pasta adresi."
+
+#: repair
+msgid "This order has no items that are still within the legal guarantee period."
+msgstr "Šajā pasūtījumā nav preču, uz kurām vēl attiecas likumiskā garantija."
+
+#: repair
+msgid "We could not verify your order. Please look it up again."
+msgstr "Neizdevās pārbaudīt Jūsu pasūtījumu. Lūdzu, meklējiet to vēlreiz."
+
+#: repair
+msgid "Your claim could not be sent. Please wait a moment and try again."
+msgstr "Jūsu pretenziju neizdevās nosūtīt. Lūdzu, brīdi uzgaidiet un mēģiniet vēlreiz."
+
+#: repair
+msgid "Please choose the item(s) that are defective."
+msgstr "Lūdzu, izvēlieties preci(-es) ar defektu."
+
+#: repair
+msgid "Please describe the defect (at least 10 characters)."
+msgstr "Lūdzu, aprakstiet defektu (vismaz 10 rakstzīmes)."
+
+#: repair
+msgid "Please choose whether you would like a repair or a replacement."
+msgstr "Lūdzu, izvēlieties, vai vēlaties remontu vai apmaiņu."
+
+#: repair
+msgid "Please enter a valid email address."
+msgstr "Lūdzu, ievadiet derīgu e-pasta adresi."
+
+#: repair
+msgid "Too many claims sent from your connection. Please try again in an hour."
+msgstr "No Jūsu savienojuma nosūtīts pārāk daudz pretenziju. Lūdzu, mēģiniet vēlreiz pēc stundas."
+
+#: repair
+#, php-format
+msgid "Please attach no more than %d photos."
+msgstr "Lūdzu, pievienojiet ne vairāk kā %d fotoattēlus."
+
+#: repair
+msgid "A photo could not be uploaded. Please try again."
+msgstr "Fotoattēlu neizdevās augšupielādēt. Lūdzu, mēģiniet vēlreiz."
+
+#: repair
+msgid "Each photo must be 5 MB or smaller."
+msgstr "Katra fotoattēla izmērs nedrīkst pārsniegt 5 MB."
+
+#: repair
+msgid "Photos must be JPG, PNG or WebP images."
+msgstr "Fotoattēliem jābūt JPG, PNG vai WebP formātā."
+
+#: repair
+msgid "Defects cannot be reported online at the moment. Please contact us directly."
+msgstr "Pašlaik par defektiem nav iespējams ziņot tiešsaistē. Lūdzu, sazinieties ar mums tieši."
+
+#: repair
+msgid "Defect claim received"
+msgstr "Pretenzija par defektu saņemta"
+
+#: repair
+msgid "[{site_title}]: We received your defect claim #{claim_number}"
+msgstr "[{site_title}]: Esam saņēmuši Jūsu pretenziju par defektu #{claim_number}"
+
+#: repair
+msgid "Defect claim updated"
+msgstr "Pretenzija par defektu atjaunināta"
+
+#: repair
+msgid "[{site_title}]: Update on your defect claim #{claim_number} — {claim_status}"
+msgstr "[{site_title}]: Jaunumi par Jūsu pretenziju par defektu #{claim_number} — {claim_status}"
+
+#: repair
+msgid "Update on your defect claim"
+msgstr "Jaunumi par Jūsu pretenziju par defektu"
+
+#: repair
+msgid "We are now working on your defect claim."
+msgstr "Mēs tagad izskatām Jūsu pretenziju par defektu."
+
+#: repair
+#, php-format
+msgid "Your item has been repaired. As required by EU law, your legal guarantee for the repaired item has been extended by %d months — see the new end date below."
+msgstr "Jūsu prece ir salabota. Saskaņā ar ES tiesību aktiem salabotās preces likumiskā garantija ir pagarināta par %d mēnešiem — jauno beigu datumu skatiet zemāk."
+
+#: repair
+msgid "Your defective item has been replaced."
+msgstr "Jūsu prece ar defektu ir apmainīta."
+
+#: repair
+msgid "Your claim has been settled with a refund or a price reduction."
+msgstr "Jūsu pretenzija ir atrisināta, atmaksājot naudu vai samazinot cenu."
+
+#: repair
+msgid "Unfortunately we cannot accept your defect claim."
+msgstr "Diemžēl mēs nevaram pieņemt Jūsu pretenziju par defektu."
+
+#: repair
+msgid "Received"
+msgstr "Saņemta"
+
+#: repair
+msgid "In progress"
+msgstr "Tiek izskatīta"
+
+#: repair
+msgid "Repaired"
+msgstr "Salabota"
+
+#: repair
+msgid "Replaced"
+msgstr "Apmainīta"
+
+#: repair
+msgid "Refunded or price reduced"
+msgstr "Atmaksāts vai samazināta cena"
+
+#: repair
+msgid "Rejected"
+msgstr "Noraidīta"
+
+#: repair
+msgid "Order"
+msgstr "Pasūtījums"
+
+#: repair
+msgid "Add photos"
+msgstr "Pievienot fotoattēlus"
+
+#: repair
+#, php-format
+msgid "+%d months"
+msgstr "+%d mēneši"
+
+#: repair
+msgid "Select the order with the defective item…"
+msgstr "Izvēlieties pasūtījumu ar bojāto preci…"
+
+#: repair
+msgid "Continue"
+msgstr "Turpināt"
+
+#: repair
+msgid "Please select an order"
+msgstr "Lūdzu, izvēlieties pasūtījumu"
+
+#: repair
+msgid "First name"
+msgstr "Vārds"
+
+#: repair
+msgid "Last name"
+msgstr "Uzvārds"
+
+#: repair
+msgid "Please enter your first and last name."
+msgstr "Lūdzu, ievadiet savu vārdu un uzvārdu."
+
+#: repair
+msgid "Legal guarantee (seller — by law)"
+msgstr "Likumiskā garantija (pārdevējs — saskaņā ar likumu)"
+
+#: repair
+msgid "The guarantee every consumer has against your shop by law (at least 2 years in the EU). Used for the legal-guarantee notice and for right-to-repair defect claims."
+msgstr "Garantija, kas saskaņā ar likumu ir katram patērētājam attiecībā pret jūsu veikalu (ES — vismaz 2 gadi). Tiek izmantota paziņojumam par likumisko garantiju un pretenzijām par defektiem saskaņā ar tiesībām uz remontu."
+
+#: repair
+msgid "Legal guarantee (months)"
+msgstr "Likumiskā garantija (mēneši)"
+
+#: repair
+#, php-format
+msgid "Store default: %d months"
+msgstr "Veikala noklusējums: %d mēneši"
+
+#: repair
+msgid "Leave empty to use the store default (Right to Repair → Settings). Fill in only if this product differs by law — e.g. 12 for used goods where your country allows a shorter period, or longer where the period depends on the product's expected lifespan (Netherlands, Finland). This is not the manufacturer's guarantee below."
+msgstr "Atstājiet tukšu, lai izmantotu veikala noklusējumu (Tiesības uz remontu → Iestatījumi). Aizpildiet tikai tad, ja šim produktam likums nosaka citādi — piem., 12 lietotām precēm, ja jūsu valsts pieļauj īsāku termiņu, vai ilgāku, ja termiņš ir atkarīgs no produkta paredzamā kalpošanas laika (Nīderlande, Somija). Tā nav zemāk norādītā ražotāja garantija."
+
+#: repair
+msgid "GARAN label — commercial durability guarantee (manufacturer)"
+msgstr "GARAN marķējums — komerciālā izturības garantija (ražotājs)"
+
+#: repair
+msgid "A voluntary guarantee the manufacturer offers on top of the legal guarantee, shown with the GARAN label. It does not change the legal guarantee period above."
+msgstr "Brīvprātīga garantija, ko ražotājs piedāvā papildus likumiskajai garantijai un kas tiek attēlota ar GARAN marķējumu. Tā nemaina iepriekš norādīto likumiskās garantijas termiņu."
+
+#: repair
+msgid "Commercial guarantee (whole years)"
+msgstr "Komerciālā garantija (pilni gadi)"
+
+#: repair
+msgid "The manufacturer's durability guarantee for the whole product. Only durations of more than 2 years qualify for the GARAN label — enter 3 or more."
+msgstr "Ražotāja izturības garantija visam produktam. GARAN marķējumam atbilst tikai ilgums, kas pārsniedz 2 gadus — ievadiet 3 vai vairāk."
+
+#: repair
+msgid "EU Guarantee — legal guarantee (seller) and GARAN label (manufacturer)"
+msgstr "ES garantija — likumiskā garantija (pārdevējs) un GARAN marķējums (ražotājs)"
+
+#: repair
+msgid "EU Consumer Rights for WooCommerce – Guarantee Notice, GARAN Label, Withdrawal Button, Right to Repair, Omnibus Price & GPSR"
+msgstr "ES patērētāju tiesības WooCommerce – Paziņojums par garantiju, GARAN marķējums, atteikuma poga, tiesības uz remontu, Omnibus cena un GPSR"
+
+#: repair
+msgid "Price history"
+msgstr "Cenu vēsture"
+
+#: repair
+msgid "Every price change of this product is recorded automatically. The recorded prices back the \"lowest price in the last 30 days\" shown on sale items and the price history chart. Tick Hide to leave an entry out — for example a pricing mistake that was corrected within minutes."
+msgstr "Katra šī produkta cenas izmaiņa tiek reģistrēta automātiski. Reģistrētās cenas ir pamatā „zemākajai cenai pēdējo 30 dienu laikā”, kas tiek rādīta atlaižu precēm, un cenu vēstures diagrammai. Atzīmējiet Slēpt, lai izlaistu ierakstu — piemēram, cenas kļūdu, kas tika izlabota dažu minūšu laikā."
+
+#: repair
+msgid "Recorded"
+msgstr "Reģistrēts"
+
+#: repair
+msgid "Hide this entry"
+msgstr "Slēpt šo ierakstu"
+
+#: repair
+msgid "Don't show the price history chart on this product's page. Prices are still recorded."
+msgstr "Nerādīt cenu vēstures diagrammu šī produkta lapā. Cenas joprojām tiek reģistrētas."
+
+#: repair
+msgid "Right to Repair"
+msgstr "Tiesības uz remontu"
+
+#: repair
+#, php-format
+msgid "Defect claim #%s deleted."
+msgstr "Pretenzija par defektu #%s dzēsta."
+
+#: repair
+msgid "Directive (EU) 2024/1799: when an item turns out to be defective within the legal guarantee, the customer chooses repair or replacement, and a repair extends the legal guarantee by 12 months. Customers report defects through the claim form; you handle the claims here. This plugin is a helper and does not provide legal advice."
+msgstr "Direktīva (ES) 2024/1799: ja likumiskās garantijas laikā prece izrādās ar defektu, klients izvēlas remontu vai nomaiņu, un remonts pagarina likumisko garantiju par 12 mēnešiem. Klienti ziņo par defektiem, izmantojot pretenzijas veidlapu; jūs pretenzijas apstrādājat šeit. Šis spraudnis ir palīgrīks un nesniedz juridiskas konsultācijas."
+
+#: repair
+msgid "Claims"
+msgstr "Pretenzijas"
+
+#: repair
+msgid "Claim updated. The customer has been emailed."
+msgstr "Pretenzija atjaunināta. Klientam nosūtīts e-pasts."
+
+#: repair
+msgid "Nothing changed: pick a different status or write a message."
+msgstr "Nekas netika mainīts: izvēlieties citu statusu vai uzrakstiet ziņu."
+
+#: repair
+msgid "Please write the reason for the rejection — it is sent to the customer."
+msgstr "Lūdzu, norādiet noraidīšanas iemeslu — tas tiek nosūtīts klientam."
+
+#: repair
+msgid "Claim deleted."
+msgstr "Pretenzija dzēsta."
+
+#: repair
+msgid "Bulk action applied."
+msgstr "Lielapjoma darbība piemērota."
+
+#: repair
+msgid "Customers cannot report defects yet: publish the \"Report a defect\" page (see the Settings tab)."
+msgstr "Klienti vēl nevar ziņot par defektiem: publicējiet lapu „Ziņot par defektu” (skatiet cilni Iestatījumi)."
+
+#: repair
+msgid "Search claims"
+msgstr "Meklēt pretenzijas"
+
+#: repair
+msgid "All claims"
+msgstr "Visas pretenzijas"
+
+#: repair
+#, php-format
+msgid "Defect claim #%s"
+msgstr "Pretenzija par defektu #%s"
+
+#: repair
+#, php-format
+msgid "Received %s"
+msgstr "Saņemta %s"
+
+#: repair
+msgid "(order deleted)"
+msgstr "(pasūtījums dzēsts)"
+
+#: repair
+msgid "(extended after repair)"
+msgstr "(pagarināta pēc remonta)"
+
+#: repair
+msgid "Customer wants"
+msgstr "Klienta vēlme"
+
+#: repair
+msgid "Contact"
+msgstr "Kontakti"
+
+#: repair
+msgid "Update claim"
+msgstr "Atjaunināt pretenziju"
+
+#: repair
+#, php-format
+msgid "\"Repaired\" extends the legal guarantee of the claimed items by %d months and records the new end date on the order."
+msgstr "„Saremontēts” pagarina pretenzijā norādīto preču likumisko garantiju par %d mēnešiem un reģistrē jauno beigu datumu pasūtījumā."
+
+#: repair
+msgid "Message to the customer"
+msgstr "Ziņa klientam"
+
+#: repair
+msgid "Optional — required when rejecting. E.g. how to send the item in."
+msgstr "Neobligāti — obligāti, ja noraidāt. Piem., kā nosūtīt preci."
+
+#: repair
+msgid "Update and email customer"
+msgstr "Atjaunināt un nosūtīt e-pastu klientam"
+
+#: repair
+msgid "Delete this claim permanently? Its photos are deleted too."
+msgstr "Neatgriezeniski dzēst šo pretenziju? Tiks dzēsti arī tās fotoattēli."
+
+#: repair
+msgid "Delete claim"
+msgstr "Dzēst pretenziju"
+
+#: repair
+msgid "History"
+msgstr "Vēsture"
+
+#: repair
+msgid "Defect claims"
+msgstr "Pretenzijas par defektiem"
+
+#: repair
+msgid "No defect claims for this order."
+msgstr "Šim pasūtījumam nav pretenziju par defektiem."
+
+#: repair
+#, php-format
+msgid "%1$s: guarantee extended until %2$s"
+msgstr "%1$s: garantija pagarināta līdz %2$s"
+
+#: repair
+msgid "Guarantee extensions"
+msgstr "Garantijas pagarinājumi"
+
+#: repair
+msgid "Defect claim"
+msgstr "Pretenzija par defektu"
+
+#: repair
+msgid "Please choose at least one item."
+msgstr "Lūdzu, izvēlieties vismaz vienu preci."
+
+#: repair
+#, php-format
+msgid "Defect claim for order #%s"
+msgstr "Pretenzija par defektu pasūtījumam #%s"
+
+#: repair
+#, php-format
+msgid "Defect claim #%1$s received from the customer — requested remedy: %2$s."
+msgstr "No klienta saņemta pretenzija par defektu #%1$s — pieprasītais tiesiskās aizsardzības līdzeklis: %2$s."
+
+#: repair
+#, php-format
+msgid "Defect claim #%1$s: status changed to %2$s."
+msgstr "Pretenzija par defektu #%1$s: statuss mainīts uz %2$s."
+
+#: repair
+#, php-format
+msgid "Legal guarantee for \"%1$s\" extended to %2$s (%3$d months for the repair under claim #%4$s)."
+msgstr "„%1$s” likumiskā garantija pagarināta līdz %2$s (%3$d mēneši par remontu saskaņā ar pretenziju #%4$s)."
+
+#: repair
+msgid "Defect photo"
+msgstr "Defekta fotoattēls"
+
+#: repair
+msgid "Customer"
+msgstr "Klients"
+
+#: repair
+msgid "Wants"
+msgstr "Vēlas"
+
+#: repair
+msgid "Mark as in progress (emails customers)"
+msgstr "Atzīmēt kā procesā (nosūta e-pastu klientiem)"
+
+#: repair
+msgid "Delete"
+msgstr "Dzēst"
+
+#: repair
+msgid "Open"
+msgstr "Atvērt"
+
+#: repair
+msgid "No defect claims here."
+msgstr "Šeit nav pretenziju par defektiem."
+
+#: repair
+msgid "Defect claims (right to repair)"
+msgstr "Pretenzijas par defektiem (tiesības uz remontu)"
+
+#: repair
+msgid "Defect claims were anonymised but kept, as records of the legal guarantee."
+msgstr "Pretenzijas par defektiem tika anonimizētas, bet saglabātas kā likumiskās garantijas uzskaites ieraksti."
+
+#: repair
+msgid "Customers report a defect, choose repair or replacement, and you handle the claim under the Claims tab."
+msgstr "Klienti ziņo par defektu, izvēlas remontu vai nomaiņu, un jūs apstrādājat pretenziju cilnē Pretenzijas."
+
+#: repair
+msgid "The claim form is not live yet: publish the \"Report a defect\" page to switch it on."
+msgstr "Pretenzijas veidlapa vēl nav aktīva: publicējiet lapu „Ziņot par defektu”, lai to ieslēgtu."
+
+#: repair
+msgid "Edit the page"
+msgstr "Rediģēt lapu"
+
+#: repair
+msgid "Right to repair"
+msgstr "Tiesības uz remontu"
+
+#: repair
+msgid "Let customers report defects and request repair or replacement"
+msgstr "Ļaut klientiem ziņot par defektiem un pieprasīt remontu vai nomaiņu"
+
+#: repair
+msgid "When off, the form and the My account links disappear. Claims already received stay under the Claims tab."
+msgstr "Ja izslēgts, veidlapa un saites sadaļā Mans konts pazūd. Jau saņemtās pretenzijas paliek cilnē Pretenzijas."
+
+#: repair
+msgid "Claim form page"
+msgstr "Pretenzijas veidlapas lapa"
+
+#: repair
+msgid "— Select a page —"
+msgstr "— Izvēlieties lapu —"
+
+#: repair
+msgid "The page must contain the shortcode"
+msgstr "Lapā jābūt īskodam"
+
+#: repair
+msgid "Orders that can be claimed"
+msgstr "Pasūtījumi, par kuriem var iesniegt pretenziju"
+
+#: repair
+msgid "Choose order statuses…"
+msgstr "Izvēlieties pasūtījumu statusus…"
+
+#: repair
+msgid "Customers can report a defect only for orders with one of these statuses. Completed is recommended: the legal guarantee covers goods the customer has received, and its period runs from the completed date. Add a status such as \"Delivered\" from a shipping plugin if you use one. If none is chosen, Completed is used."
+msgstr "Klienti var ziņot par defektu tikai pasūtījumiem ar kādu no šiem statusiem. Ieteicams Pabeigts: likumiskā garantija attiecas uz precēm, ko klients ir saņēmis, un tās termiņš tiek skaitīts no pabeigšanas datuma. Ja izmantojat piegādes spraudni, pievienojiet statusu, piemēram, „Piegādāts”. Ja nekas nav izvēlēts, tiek izmantots Pabeigts."
+
+#: repair
+msgid "Legal guarantee period"
+msgstr "Likumiskās garantijas termiņš"
+
+#: repair
+msgid "years from delivery"
+msgstr "gadi no piegādes"
+
+#: repair
+msgid "Store default — at least 2 years in every EU country; some countries give more. A product can have its own period in its EU Guarantee tab (e.g. used goods). Customers can report defects for items still inside their period (plus any repair extensions)."
+msgstr "Veikala noklusējums — katrā ES valstī vismaz 2 gadi; dažas valstis nosaka vairāk. Produktam var būt savs termiņš tā cilnē ES garantija (piem., lietotām precēm). Klienti var ziņot par defektiem precēm, kuru termiņš vēl nav beidzies (ieskaitot pagarinājumus pēc remonta)."
+
+#: repair
+msgid "Extension after a repair"
+msgstr "Pagarinājums pēc remonta"
+
+#: repair
+msgid "months"
+msgstr "mēneši"
+
+#: repair
+msgid "Directive (EU) 2024/1799 extends the seller's liability by 12 months when a defect is fixed by repair; member states may give more. Applied automatically to each item when you mark a claim \"Repaired\"."
+msgstr "Direktīva (ES) 2024/1799 pagarina pārdevēja atbildību par 12 mēnešiem, ja defekts tiek novērsts ar remontu; dalībvalstis var noteikt vairāk. Automātiski piemērots katrai precei, kad atzīmējat pretenziju kā „Saremontēts”."
+
+#: repair
+msgid "Let customers attach photos of the defect"
+msgstr "Ļaut klientiem pievienot defekta fotoattēlus"
+
+#: repair
+msgid "Up to"
+msgstr "Līdz"
+
+#: repair
+msgid "photos (JPG, PNG or WebP, 5 MB each)"
+msgstr "fotoattēliem (JPG, PNG vai WebP, katrs līdz 5 MB)"
+
+#: repair
+msgid "Header menu"
+msgstr "Galvenes izvēlne"
+
+#: repair
+msgid "Show a \"Report a defect\" link in the header menu"
+msgstr "Rādīt saiti „Ziņot par defektu” galvenes izvēlnē"
+
+#: repair
+msgid "Added to the main header menu (classic menus, automatic page menus and block-theme navigation) while the claim page is published. When off, the page is also kept out of menus that list all pages automatically. A link you add to a menu by hand is always kept."
+msgstr "Tiek pievienota galvenes galvenajai izvēlnei (klasiskās izvēlnes, automātiskās lapu izvēlnes un bloku motīvu navigācija), kamēr pretenzijas lapa ir publicēta. Ja izslēgts, lapa netiek iekļauta arī izvēlnēs, kas automātiski uzskaita visas lapas. Saite, ko pievienojat izvēlnei manuāli, vienmēr tiek saglabāta."
+
+#: repair
+msgid "My account"
+msgstr "Mans konts"
+
+#: repair
+msgid "Show a \"Report a defect\" button next to eligible orders"
+msgstr "Rādīt pogu „Ziņot par defektu” blakus atbilstošiem pasūtījumiem"
+
+#: repair
+msgid "Also lists the order's defect claims and any guarantee extensions on the order page."
+msgstr "Pasūtījuma lapā parāda arī pasūtījuma pretenzijas par defektiem un garantijas pagarinājumus."
+
+#: repair
+msgid "Right to repair notice"
+msgstr "Paziņojums par tiesībām uz remontu"
+
+#: repair
+msgid "Sellers must tell consumers they can choose repair or replacement, and that choosing repair extends the legal guarantee. The notice is always shown on the claim form; it can also appear here:"
+msgstr "Pārdevējiem jāinformē patērētāji, ka viņi var izvēlēties remontu vai nomaiņu un ka, izvēloties remontu, tiek pagarināta likumiskā garantija. Paziņojums vienmēr tiek rādīts pretenzijas veidlapā; tas var parādīties arī šeit:"
+
+#: repair
+msgid "Product page"
+msgstr "Produkta lapa"
+
+#: repair
+msgid "Show the right to repair notice on product pages"
+msgstr "Rādīt paziņojumu par tiesībām uz remontu produktu lapās"
+
+#: repair
+msgid "Order emails"
+msgstr "Pasūtījumu e-pasti"
+
+#: repair
+msgid "Add the notice to order confirmation emails"
+msgstr "Pievienot paziņojumu pasūtījuma apstiprinājuma e-pastiem"
+
+#: repair
+msgid "Processing, completed and invoice emails, customer copies only — with a link to the claim form once its page is published."
+msgstr "Apstrādes, pabeigta pasūtījuma un rēķina e-pasti, tikai klienta kopijas — ar saiti uz pretenzijas veidlapu, kad tās lapa ir publicēta."
+
+#: repair
+msgid "Sent to the customer when they report a defect (right to repair)."
+msgstr "Tiek nosūtīts klientam, kad viņš ziņo par defektu (tiesības uz remontu)."
+
+#: repair
+msgid "Sent to the customer when you change the status of their defect claim or send them a message."
+msgstr "Tiek nosūtīts klientam, kad maināt viņa pretenzijas par defektu statusu vai nosūtāt viņam ziņu."
+
+#: repair
+msgid "New defect claim"
+msgstr "Jauna pretenzija par defektu"
+
+#: repair
+msgid "Sent to the shop when a customer reports a defect (right to repair)."
+msgstr "Tiek nosūtīts veikalam, kad klients ziņo par defektu (tiesības uz remontu)."
+
+#: repair
+msgid "[{site_title}]: New defect claim #{claim_number} for order #{order_number}"
+msgstr "[{site_title}]: jauna pretenzija par defektu #{claim_number} pasūtījumam #{order_number}"
+
+#: repair
+msgid "Recipient(s)"
+msgstr "Saņēmējs(-i)"
+
+#: repair
+#, php-format
+msgid "Enter recipients (comma separated) for this email. Defaults to %s."
+msgstr "Ievadiet šī e-pasta saņēmējus (atdalītus ar komatu). Noklusējums: %s."
+
+#: repair
+msgid "A customer has reported a defect and asks for a free repair or replacement under the legal guarantee."
+msgstr "Klients ir ziņojis par defektu un lūdz bezmaksas remontu vai nomaiņu saskaņā ar likumisko garantiju."
+
+#: repair
+msgid "Open the claim"
+msgstr "Atvērt pretenziju"
+
+#: repair
+msgctxt "repair page title"
+msgid "Report a defect"
+msgstr "Ziņot par defektu"

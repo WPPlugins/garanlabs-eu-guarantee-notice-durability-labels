@@ -136,3 +136,11 @@ li.eggl-header-notice-menu-item:focus-within > .eggl-header-notice__popover{disp
 /* Optional "Powered by GARAN Labs" credit */
 .eggl-credit{margin:2px 0 10px;font-size:11px;color:#8a97a8;font-family:inherit}
 .eggl-credit strong{color:#0b3b36}
+
+/* Price history chart in collapsible mode (price-history/modules/chart/public.php): same trigger row
+   as the nested notice, as wide as the chart's own "maximal width" setting. Hidden until the chart
+   script has a chart to show (it adds .eggl-ph-chart-show to the chart wrapper). */
+.eggl-widget.eggl-ph-collapsible{max-width:var(--eggl-ph-chart--max-width,100%);margin:0 0 1rem}
+.eggl-ph-collapsible:not(:has(.eggl-ph-chart-show)){display:none}
+.eggl-ph-collapsible .eggl-ph-wrapper{margin:0}
+.eggl-ph-collapsible--simple .eggl-notice-custom-trigger__icon svg{width:1.1em;height:1.1em}

@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name: EU Consumer Rights for WooCommerce – Guarantee Notice, GARAN Label & Withdrawal Button
- * Description: Add the official EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label to WooCommerce — product pages, checkout, and order emails, in 24 EU languages — plus an EU order withdrawal button (Directive (EU) 2023/2673). Also works without WooCommerce via shortcodes and blocks.
- * Version: 2.0.0
+ * Plugin Name: EU Consumer Rights for WooCommerce – Guarantee Notice, GARAN Label, Withdrawal Button, Right to Repair, Omnibus Price & GPSR
+ * Description: Add the official EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label to WooCommerce — product pages, checkout, and order emails, in 24 EU languages — plus an EU order withdrawal button (Directive (EU) 2023/2673) and price history with the EU Omnibus 30-day lowest price, GPSR product safety information (Regulation (EU) 2023/988), and right-to-repair defect claims (Directive (EU) 2024/1799). Also works without WooCommerce via shortcodes and blocks.
+ * Version: 2.1.0
  * Author: GARAN Labs
  * License: GPLv3 or later
  * License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -14,7 +14,7 @@
 
 if (!defined('ABSPATH')) exit;
 
-define('EGGL_VERSION', '2.0.0');
+define('EGGL_VERSION', '2.1.0');
 define('EGGL_FILE', __FILE__);
 define('EGGL_PATH', plugin_dir_path(__FILE__));
 define('EGGL_URL', plugin_dir_url(__FILE__));
@@ -45,8 +45,12 @@ require_once EGGL_PATH . 'admin/class-eggl-admin-notices.php';
 require_once EGGL_PATH . 'admin/class-eggl-garan-raster.php';
 require_once EGGL_PATH . 'public/class-eggl-frontend.php';
 require_once EGGL_PATH . 'withdrawal/bootstrap.php';
+require_once EGGL_PATH . 'price-history/bootstrap.php';
+require_once EGGL_PATH . 'gpsr/bootstrap.php';
+require_once EGGL_PATH . 'repair/bootstrap.php';
 
 register_activation_hook(__FILE__, ['EGGL_Activator', 'activate']);
+register_deactivation_hook(__FILE__, ['EGGL_Price_History_Module', 'deactivate']);
 
 add_action('init', function () {
     load_plugin_textdomain(
@@ -65,3 +69,12 @@ add_action('plugins_loaded', function () {
 
 // EU order withdrawal button (WooCommerce only); independent of the standalone withdrawal plugin.
 add_action('plugins_loaded', ['EGGL_Withdrawal_Module', 'boot'], 20);
+
+// Price history, EU Omnibus lowest price, anchor price & digital price list (WooCommerce only); independent of the standalone Product Price History plugin.
+add_action('plugins_loaded', ['EGGL_Price_History_Module', 'boot'], 20);
+
+// GPSR product safety information — manufacturer, responsible person, warnings, documents (WooCommerce only); independent of the standalone Euverify GPSR plugin.
+add_action('plugins_loaded', ['EGGL_GPSR_Module', 'boot'], 20);
+
+// Right to repair (Directive (EU) 2024/1799) — defect claims with repair or replacement, 12-month guarantee extension after a repair (WooCommerce only).
+add_action('plugins_loaded', ['EGGL_Repair_Module', 'boot'], 20);

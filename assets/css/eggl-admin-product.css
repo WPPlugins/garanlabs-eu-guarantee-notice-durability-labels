@@ -75,3 +75,10 @@
     background:#fcf9e8;border-left:3px solid #dba617;color:#50575e;font-size:12px;line-height:1.45}
 .eggl-garan-editor__fit-warning[hidden]{display:none}
 .eggl-garan-editor__fit-warning li{margin:0 0 2px}
+
+/* Section headings: legal guarantee (seller) vs GARAN commercial guarantee (manufacturer) */
+#eggl_guarantee_data .eggl-section__head{padding:12px 12px 4px}
+#eggl_guarantee_data .eggl-section__head h4{margin:0 0 4px;font-size:13px}
+#eggl_guarantee_data .eggl-section__head p{margin:0;color:#50575e;font-size:12px;line-height:1.5}
+#eggl_guarantee_data .eggl-section__head--garan{border-top:1px solid #eee;margin-top:4px}
+#eggl_guarantee_data .eggl-section--legal .form-field .description{display:block;clear:both;margin-top:4px}

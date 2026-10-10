@@ -30,7 +30,7 @@ class EGGL_Product_Fields {
         wp_enqueue_style('eggl-product-tab-icon');
         wp_add_inline_style('eggl-product-tab-icon', '.eggl_options_tab a::before{font-family:dashicons;content:"\f332" !important;}');
 
-        wp_enqueue_style('eggl-admin-product', EGGL_URL . 'assets/css/eggl-admin-product.css', [], EGGL_VERSION);
+        wp_enqueue_style('eggl-admin-product', EGGL_URL . 'assets/css/eggl-admin-product.css', [], eggl_asset_version('assets/css/eggl-admin-product.css'));
         wp_enqueue_script('eggl-admin-product', EGGL_URL . 'assets/js/eggl-admin-product.js', [], eggl_asset_version('assets/js/eggl-admin-product.js'), true);
         // Same font metrics and field widths EGGL_Garan_Fit checks against, so the live
         // preview can warn about over-long text before the product is even saved.
@@ -56,6 +56,7 @@ class EGGL_Product_Fields {
         $pid = $post ? $post->ID : 0;
 
         $applies    = $pid ? get_post_meta($pid, '_eggl_applies', true) : '';
+        $legal_months = $pid ? (int) get_post_meta($pid, '_eggl_legal_months', true) : 0;
         $show_garan = $pid ? get_post_meta($pid, '_eggl_show_garan', true) : '';
         $months     = $pid ? intval(get_post_meta($pid, '_eggl_manufacturer_months', true)) : 0;
         $years      = $months > 0 ? (int) round($months / 12) : '';
@@ -64,7 +65,11 @@ class EGGL_Product_Fields {
 
         ?>
         <div id="<?php echo esc_attr(self::PANEL_ID); ?>" class="panel woocommerce_options_panel">
-            <div class="options_group">
+            <div class="options_group eggl-section eggl-section--legal">
+                <div class="eggl-section__head">
+                    <h4><?php esc_html_e('Legal guarantee (seller — by law)', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></h4>
+                    <p><?php esc_html_e('The guarantee every consumer has against your shop by law (at least 2 years in the EU). Used for the legal-guarantee notice and for right-to-repair defect claims.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
+                </div>
                 <?php
                 woocommerce_wp_checkbox([
                     'id'          => '_eggl_applies',
@@ -72,7 +77,22 @@ class EGGL_Product_Fields {
                     'description' => __('On for physical goods (B2C). Turn off for out-of-scope items (e.g. food).', 'garanlabs-eu-guarantee-notice-durability-labels'),
                     'value'       => ($applies === '' ? 'yes' : $applies),
                 ]);
+                woocommerce_wp_text_input([
+                    'id'                => '_eggl_legal_months',
+                    'label'             => __('Legal guarantee (months)', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                    'type'              => 'number',
+                    'value'             => $legal_months ? $legal_months : '',
+                    /* translators: %d: number of months */
+                    'placeholder'       => sprintf(__('Store default: %d months', 'garanlabs-eu-guarantee-notice-durability-labels'), self::default_legal_months()),
+                    'custom_attributes' => ['min' => 12, 'max' => 240, 'step' => 1],
+                    'description'       => __('Leave empty to use the store default (Right to Repair → Settings). Fill in only if this product differs by law — e.g. 12 for used goods where your country allows a shorter period, or longer where the period depends on the product\'s expected lifespan (Netherlands, Finland). This is not the manufacturer\'s guarantee below.', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                ]);
                 ?>
+            </div>
+
+            <div class="eggl-section__head eggl-section__head--garan">
+                <h4><?php esc_html_e('GARAN label — commercial durability guarantee (manufacturer)', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></h4>
+                <p><?php esc_html_e('A voluntary guarantee the manufacturer offers on top of the legal guarantee, shown with the GARAN label. It does not change the legal guarantee period above.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
             </div>
 
             <div class="eggl-garan-editor" data-eggl-editor data-eggl-parent-editor>
@@ -84,10 +104,10 @@ class EGGL_Product_Fields {
                     </label>
 
                     <div class="eggl-field">
-                        <label for="_eggl_manufacturer_years"><?php esc_html_e('Guarantee duration (whole years)', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></label>
+                        <label for="_eggl_manufacturer_years"><?php esc_html_e('Commercial guarantee (whole years)', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></label>
                         <input type="number" min="3" step="1" id="_eggl_manufacturer_years" name="_eggl_manufacturer_years"
                                value="<?php echo esc_attr($years); ?>" data-eggl-input="years">
-                        <p class="description"><?php esc_html_e('Only durations of more than 2 years qualify — enter 3 or more.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
+                        <p class="description"><?php esc_html_e('The manufacturer\'s durability guarantee for the whole product. Only durations of more than 2 years qualify for the GARAN label — enter 3 or more.', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></p>
                     </div>
 
                     <div class="eggl-field">
@@ -139,6 +159,9 @@ class EGGL_Product_Fields {
             return;
         }
         update_post_meta($post_id, '_eggl_applies', isset($_POST['_eggl_applies']) ? 'yes' : 'no');
+
+        $legal = isset($_POST['_eggl_legal_months']) ? absint(wp_unslash($_POST['_eggl_legal_months'])) : 0;
+        $this->update_or_delete($post_id, '_eggl_legal_months', $legal >= 12 ? min(240, $legal) : '');
         update_post_meta($post_id, '_eggl_show_garan', isset($_POST['_eggl_show_garan']) ? 'yes' : 'no');
 
         $years = isset($_POST['_eggl_manufacturer_years']) ? max(0, intval(wp_unslash($_POST['_eggl_manufacturer_years']))) : 0;
@@ -160,6 +183,7 @@ class EGGL_Product_Fields {
     public function render_variation_fields($loop, $variation_data, $variation) {
         $vid = is_object($variation) ? (int) $variation->ID : 0;
 
+        $legal_months = $vid ? (int) get_post_meta($vid, '_eggl_legal_months', true) : 0;
         $show_garan = $vid ? (string) get_post_meta($vid, '_eggl_show_garan', true) : '';
         $months     = $vid ? intval(get_post_meta($vid, '_eggl_manufacturer_months', true)) : 0;
         $years      = $months > 0 ? (int) round($months / 12) : '';
@@ -168,8 +192,18 @@ class EGGL_Product_Fields {
         $inherit    = __('Inherited from the parent product when blank', 'garanlabs-eu-guarantee-notice-durability-labels');
         ?>
         <div class="eggl-variation-fields" data-eggl-editor data-eggl-variation>
-            <p class="form-row form-row-full"><strong><?php esc_html_e('EU Guarantee — GARAN label', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></strong></p>
+            <p class="form-row form-row-full"><strong><?php esc_html_e('EU Guarantee — legal guarantee (seller) and GARAN label (manufacturer)', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></strong></p>
             <?php
+            woocommerce_wp_text_input([
+                'id'                => "_eggl_variation_legal_months_{$loop}",
+                'name'              => "_eggl_variation_legal_months[{$loop}]",
+                'label'             => __('Legal guarantee (months)', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                'type'              => 'number',
+                'value'             => $legal_months ? $legal_months : '',
+                'placeholder'       => $inherit,
+                'custom_attributes' => ['min' => 12, 'max' => 240, 'step' => 1],
+                'wrapper_class'     => 'form-row form-row-full',
+            ]);
             woocommerce_wp_select([
                 'id'            => "_eggl_variation_show_garan_{$loop}",
                 'name'          => "_eggl_variation_show_garan[{$loop}]",
@@ -186,7 +220,7 @@ class EGGL_Product_Fields {
             woocommerce_wp_text_input([
                 'id'                => "_eggl_variation_years_{$loop}",
                 'name'              => "_eggl_variation_years[{$loop}]",
-                'label'             => __('Guarantee duration (whole years)', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                'label'             => __('Commercial guarantee (whole years)', 'garanlabs-eu-guarantee-notice-durability-labels'),
                 'type'              => 'number',
                 'value'             => $years,
                 'placeholder'       => $inherit,
@@ -232,6 +266,9 @@ class EGGL_Product_Fields {
     public function save_variation($variation_id, $i) {
         // Nonce already verified by WooCommerce's save_variations AJAX handler / product save.
         // phpcs:disable WordPress.Security.NonceVerification.Missing
+        $legal = isset($_POST['_eggl_variation_legal_months'][$i]) ? absint(wp_unslash($_POST['_eggl_variation_legal_months'][$i])) : 0;
+        $this->update_or_delete($variation_id, '_eggl_legal_months', $legal >= 12 ? min(240, $legal) : '');
+
         $show = isset($_POST['_eggl_variation_show_garan'][$i]) ? sanitize_key(wp_unslash($_POST['_eggl_variation_show_garan'][$i])) : '';
         $this->update_or_delete($variation_id, '_eggl_show_garan', in_array($show, ['yes', 'no'], true) ? $show : '');
 
@@ -316,6 +353,28 @@ class EGGL_Product_Fields {
         echo '<div class="notice notice-warning"><p><strong>' . esc_html__('GARAN label: some text is too long for the official label.', 'garanlabs-eu-guarantee-notice-durability-labels') . '</strong></p><ul style="list-style:disc;margin-left:1.5em;">';
         foreach ($items as $item) echo '<li>' . esc_html($item) . '</li>';
         echo '</ul></div>';
+    }
+
+    /** Store-wide legal guarantee period in months (Right to Repair → Settings), 24 if that module isn't loaded. */
+    public static function default_legal_months() {
+        return class_exists('EGGL_Repair_Settings') ? EGGL_Repair_Settings::guarantee_years() * 12 : 24;
+    }
+
+    /** $product's own legal guarantee period in months (a variation falls back to its parent's), or 0 for the store default. */
+    public static function legal_months($product) {
+        $months = (int) self::meta($product, '_eggl_legal_months');
+        return $months >= 12 ? $months : 0;
+    }
+
+    /**
+     * Saves the product's own legal guarantee period on a new order line (hooked to
+     * woocommerce_checkout_create_order_line_item, classic and block checkout), so the period
+     * the customer bought with stays fixed even if the product's setting changes later.
+     */
+    public static function snapshot_legal_months($item, $cart_item_key = '', $values = [], $order = null) {
+        $product = is_callable([$item, 'get_product']) ? $item->get_product() : null;
+        $months  = $product ? self::legal_months($product) : 0;
+        if ($months) $item->update_meta_data('_eggl_legal_months', $months);
     }
 
     /** EU guarantee applies everywhere unless excluded per-product. */
