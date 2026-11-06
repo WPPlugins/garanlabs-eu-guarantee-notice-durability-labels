@@ -5468,3 +5468,133 @@ msgstr "Otvoriť reklamáciu"
 msgctxt "repair page title"
 msgid "Report a defect"
 msgstr "Nahlásiť vadu"
+
+#: price-history/modules/digital-price-list/generator.php:425
+msgid "Could not continue writing a physical store price list file."
+msgstr "Nepodarilo sa pokračovať v zapisovaní súboru cenníka kamennej predajne."
+
+#. translators: 1: physical store premises label, e.g. P-01; 2: the error message.
+#: price-history/modules/digital-price-list/generator.php:515
+#, php-format
+msgid "Store %1$s: %2$s"
+msgstr "Predajňa %1$s: %2$s"
+
+#: price-history/modules/digital-price-list/router.php:198
+#: price-history/modules/digital-price-list/admin.php:445
+msgid "Physical Stores"
+msgstr "Kamenné predajne"
+
+#. translators: %s: the physical store's address or premises label.
+#: price-history/modules/digital-price-list/admin.php:83
+#, php-format
+msgid "Physical store \"%s\" is missing its address, premises label or store number, so no price list will be generated for it until these are filled in."
+msgstr "Kamennej predajni „%s“ chýba adresa, označenie prevádzky alebo číslo predajne, preto sa pre ňu nevygeneruje žiadny cenník, kým ich nevyplníte."
+
+#: price-history/modules/digital-price-list/admin.php:116
+msgid "Digital Price List is disabled. Tick \"Enable\" at the top and save changes before generating — nothing is generated or published while it is off."
+msgstr "Digitálny cenník je vypnutý. Pred generovaním začiarknite hore „Povoliť“ a uložte zmeny — kým je vypnutý, nič sa negeneruje ani nezverejňuje."
+
+#. translators: 1: store premises label, e.g. P-01; 2: store address.
+#: price-history/modules/digital-price-list/admin.php:137
+#, php-format
+msgid "Store %1$s (%2$s):"
+msgstr "Predajňa %1$s (%2$s):"
+
+#: price-history/modules/digital-price-list/admin.php:142
+msgid "incomplete — fill in address, premises label and store number"
+msgstr "neúplné — vyplňte adresu, označenie prevádzky a číslo predajne"
+
+#. translators: %s: number of rows.
+#: price-history/modules/digital-price-list/admin.php:145
+#, php-format
+msgid "(%s rows)"
+msgstr "(riadky: %s)"
+
+#: price-history/modules/digital-price-list/admin.php:147
+msgid "not generated yet"
+msgstr "zatiaľ nevygenerované"
+
+#: price-history/modules/digital-price-list/admin.php:212
+msgid "Store Type"
+msgstr "Typ predajne"
+
+#: price-history/modules/digital-price-list/admin.php:213
+msgid "Store Address"
+msgstr "Adresa predajne"
+
+#: price-history/modules/digital-price-list/admin.php:214
+msgid "Business Premises Label"
+msgstr "Označenie prevádzky"
+
+#: price-history/modules/digital-price-list/admin.php:215
+msgid "Store Number"
+msgstr "Číslo predajne"
+
+#: price-history/modules/digital-price-list/admin.php:218
+msgid "All price list products"
+msgstr "Všetky produkty cenníka"
+
+#: price-history/modules/digital-price-list/admin.php:219
+msgid "Only the selected categories, tags and products"
+msgstr "Iba vybrané kategórie, značky a produkty"
+
+#: price-history/modules/digital-price-list/admin.php:220
+msgid "All products except the selected categories, tags and products"
+msgstr "Všetky produkty okrem vybraných kategórií, značiek a produktov"
+
+#: price-history/modules/digital-price-list/admin.php:232
+#: price-history/modules/digital-price-list/admin.php:233
+msgid "Product Selection"
+msgstr "Výber produktov"
+
+#: price-history/modules/digital-price-list/admin.php:247
+msgid "Categories"
+msgstr "Kategórie"
+
+#: price-history/modules/digital-price-list/admin.php:248
+msgid "Search categories…"
+msgstr "Vyhľadať kategórie…"
+
+#: price-history/modules/digital-price-list/admin.php:253
+msgid "Subcategories are included automatically."
+msgstr "Podkategórie sú zahrnuté automaticky."
+
+#: price-history/modules/digital-price-list/admin.php:256
+msgid "Tags"
+msgstr "Značky"
+
+#: price-history/modules/digital-price-list/admin.php:257
+msgid "Search tags…"
+msgstr "Vyhľadať značky…"
+
+#: price-history/modules/digital-price-list/admin.php:272
+msgid "A variable product covers all of its variations; pick single variations to narrow it down."
+msgstr "Variabilný produkt zahŕňa všetky svoje variácie; na zúženie výberu zvoľte jednotlivé variácie."
+
+#: price-history/modules/digital-price-list/admin.php:279
+msgid "Remove store"
+msgstr "Odstrániť predajňu"
+
+#: price-history/modules/digital-price-list/admin.php:339
+msgid "No physical stores yet. Only the webshop price list is generated."
+msgstr "Zatiaľ žiadne kamenné predajne. Generuje sa iba cenník e-shopu."
+
+#: price-history/modules/digital-price-list/admin.php:342
+msgid "Add Physical Store"
+msgstr "Pridať kamennú predajňu"
+
+#: price-history/modules/digital-price-list/admin.php:343
+msgid "Save changes, then use Generate Now (or wait for the next scheduled run) to create the store price lists."
+msgstr "Uložte zmeny a potom použite „Vygenerovať teraz“ (alebo počkajte na ďalšie naplánované spustenie), aby sa vytvorili cenníky predajní."
+
+#: price-history/modules/digital-price-list/admin.php:446
+msgid "Each physical store gets its own copy of the price list on every generation, named in the required format, e.g. prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv."
+msgstr "Každá kamenná predajňa dostane pri každom generovaní vlastnú kópiu cenníka pomenovanú v požadovanom formáte, napr. prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv."
+
+#: price-history/modules/digital-price-list/admin.php:479
+msgid "Physical Store File Name Pattern"
+msgstr "Vzor názvu súboru kamennej predajne"
+
+#: price-history/modules/digital-price-list/admin.php:481
+msgid "Placeholders: {outlet_type} {address} {premises_label} {store_number} {date} (dd.mm.yyyy) {time} (HH:MM) {sequence} {timestamp} {store_name}. Values are used exactly as entered. Leave empty for the automatic default."
+msgstr "Zástupné symboly: {outlet_type} {address} {premises_label} {store_number} {date} (dd.mm.yyyy) {time} (HH:MM) {sequence} {timestamp} {store_name}. Hodnoty sa použijú presne tak, ako boli zadané. Ak pole necháte prázdne, použije sa automatická predvolená hodnota."

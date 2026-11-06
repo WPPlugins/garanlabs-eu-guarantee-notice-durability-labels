@@ -10,6 +10,9 @@ if (!defined('ABSPATH')) {
 class Router
 {
     const FLUSH_FLAG = 'eggl_ph_dpl_flush_rewrite';
+    // Bump whenever add_rules() changes, so existing installs pick up new rules once without a manual permalink save.
+    const RULES_VERSION = '2';
+    const RULES_VERSION_OPTION = 'eggl_ph_dpl_rules_version';
 
     public function __construct()
     {
@@ -35,12 +38,16 @@ class Router
         add_rewrite_rule('^' . $path . '/?$', 'index.php?' . Helper::QUERY_VAR . '=index', 'top');
         add_rewrite_rule('^' . $path . '/current\.csv$', 'index.php?' . Helper::QUERY_VAR . '=current', 'top');
         add_rewrite_rule('^' . $path . '/archive/([^/]+)$', 'index.php?' . Helper::QUERY_VAR . '=archive&eggl_ph_dpl_file=$matches[1]', 'top');
+        // Physical stores: generic rules (no per-store rules), so adding/removing a store needs no rewrite flush.
+        add_rewrite_rule('^' . $path . '/stores/([a-z0-9-]+)/current\.csv$', 'index.php?' . Helper::QUERY_VAR . '=store_current&eggl_ph_dpl_store=$matches[1]', 'top');
+        add_rewrite_rule('^' . $path . '/stores/([a-z0-9-]+)/archive/([^/]+)$', 'index.php?' . Helper::QUERY_VAR . '=store_archive&eggl_ph_dpl_store=$matches[1]&eggl_ph_dpl_file=$matches[2]', 'top');
     }
 
     public static function query_vars($vars)
     {
         $vars[] = Helper::QUERY_VAR;
         $vars[] = 'eggl_ph_dpl_file';
+        $vars[] = 'eggl_ph_dpl_store';
         return $vars;
     }
 
@@ -55,9 +62,10 @@ class Router
 
     public static function maybe_flush()
     {
-        if (get_option(self::FLUSH_FLAG)) {
+        if (get_option(self::FLUSH_FLAG) || get_option(self::RULES_VERSION_OPTION) !== self::RULES_VERSION) {
             flush_rewrite_rules(false);
             delete_option(self::FLUSH_FLAG);
+            update_option(self::RULES_VERSION_OPTION, self::RULES_VERSION, false);
         }
     }
 
@@ -75,7 +83,9 @@ class Router
         }
         nocache_headers();
         header('Content-Type: text/csv; charset=UTF-8');
-        header('Content-Disposition: inline; filename="' . $filename . '"');
+        // Store file names keep spaces, diacritics and ':' (required format), so send an ASCII fallback plus the exact UTF-8 name (RFC 6266/5987).
+        $fallback = preg_replace('/[^A-Za-z0-9._ -]+/', '_', remove_accents($filename));
+        header('Content-Disposition: inline; filename="' . $fallback . '"; filename*=UTF-8\'\'' . rawurlencode($filename));
         header('Content-Length: ' . filesize($path));
         header('X-Content-Type-Options: nosniff');
         // phpcs:ignore WordPress.Security.EscapeOutput, WordPress.WP.AlternativeFunctions.file_system_operations_readfile -- Streams a generated CSV file straight to output without loading it into memory; WP_Filesystem::get_contents() would buffer the whole file first.
@@ -96,12 +106,35 @@ class Router
         self::serve_file($real, $file);
     }
 
-    private static function index_entry($entry)
+    /**
+     * Store archive names may contain spaces, diacritics, '.' and ':' — validated by excluding path
+     * separators and other unsafe characters (never present in generated names) rather than by an
+     * ASCII allowlist, then confined to the store's archive directory via realpath().
+     */
+    private static function serve_store_archive($store_id, $file)
     {
+        // Pretty permalinks hand over the matched path segment still percent-encoded; with plain
+        // permalinks $_GET has already decoded it. Generated names never contain '%', so one decode
+        // is correct in both cases (and a leftover '%' is rejected below).
+        $file = wp_basename(rawurldecode((string) $file));
+        if ($file === '' || !preg_match('/^[^\/\\\\%?*|"<>\x00-\x1f]+\.csv$/uD', $file)) {
+            self::fail();
+        }
+        $archive_dir = realpath(Helper::store_archive_dir($store_id));
+        $real = $archive_dir ? realpath($archive_dir . '/' . $file) : false;
+        if (!$real || strpos($real, $archive_dir . DIRECTORY_SEPARATOR) !== 0) {
+            self::fail();
+        }
+        self::serve_file($real, $file);
+    }
+
+    private static function index_entry($entry, $store_id = '')
+    {
+        $url = $store_id !== '' ? Helper::get_store_archive_url($store_id, $entry['filename']) : Helper::get_archive_url($entry['filename']);
 ?>
 <li>
 <span class="date"><?php echo esc_html(get_date_from_gmt(gmdate('Y-m-d H:i:s', $entry['timestamp']), 'Y-m-d H:i')); ?></span>
-<a href="<?php echo esc_url(Helper::get_archive_url($entry['filename'])); ?>"><?php echo esc_html($entry['filename']); ?></a>
+<a href="<?php echo esc_url($url); ?>"><?php echo esc_html($entry['filename']); ?></a>
 </li>
 <?php
     }
@@ -114,6 +147,13 @@ class Router
 
         $store = Helper::get_store_info();
         $lists = Generator::list_price_lists();
+        $physical = [];
+        foreach (Helper::stores() as $store_id => $physical_store) {
+            $store_lists = Generator::list_price_lists(Helper::store_archive_dir($store_id));
+            if ($store_lists['current']) {
+                $physical[$store_id] = ['store' => $physical_store, 'lists' => $store_lists];
+            }
+        }
 ?>
 <!DOCTYPE html>
 <html <?php language_attributes(); ?>>
@@ -130,6 +170,8 @@ li{padding:.4rem 0;border-bottom:1px solid #dcdcde}
 a{color:#2271b1;text-decoration:none}
 a:hover{text-decoration:underline}
 .date{color:#646970;margin-right:.5rem}
+h3{font-size:1rem;margin:1.5rem 0 .25rem}
+.meta{color:#646970;margin:0 0 .5rem}
 </style>
 </head>
 <body>
@@ -151,6 +193,18 @@ a:hover{text-decoration:underline}
 </ul>
 <?php endif; ?>
 <?php endif; ?>
+
+<?php if ($physical): ?>
+<h2><?php esc_html_e('Physical Stores', 'garanlabs-eu-guarantee-notice-durability-labels'); ?></h2>
+<?php foreach ($physical as $store_id => $entry): ?>
+<h3><?php echo esc_html($entry['store']['address']); ?></h3>
+<p class="meta"><?php echo esc_html(implode(' · ', array_filter([$entry['store']['outlet_type'], $entry['store']['premises_label'], $entry['store']['store_number']]))); ?></p>
+<ul>
+<?php self::index_entry($entry['lists']['current'], $store_id); ?>
+<?php foreach ($entry['lists']['previous'] as $previous) self::index_entry($previous, $store_id); ?>
+</ul>
+<?php endforeach; ?>
+<?php endif; ?>
 </body>
 </html>
 <?php
@@ -159,7 +213,7 @@ a:hover{text-decoration:underline}
     public static function serve()
     {
         $mode = get_query_var(Helper::QUERY_VAR);
-        if (!in_array($mode, ['index', 'current', 'archive'], true)) {
+        if (!in_array($mode, ['index', 'current', 'archive', 'store_current', 'store_archive'], true)) {
             return;
         }
         if (empty(Helper::settings()['enable'])) {
@@ -171,8 +225,20 @@ a:hover{text-decoration:underline}
             // Stable alias URL, but the download keeps the generated list's own name.
             $filename = Helper::status()['filename'];
             self::serve_file(Helper::upload_dir() . '/current.csv', $filename !== '' ? $filename : 'current.csv');
-        } else {
+        } elseif ($mode === 'archive') {
             self::serve_archive(get_query_var('eggl_ph_dpl_file'));
+        } else {
+            // Only stores that are still configured are served; a removed store's URLs 404.
+            $store_id = (string) get_query_var('eggl_ph_dpl_store');
+            if (!Helper::get_store($store_id)) {
+                self::fail();
+            }
+            if ($mode === 'store_current') {
+                $filename = Helper::status()['stores'][$store_id]['filename'] ?? '';
+                self::serve_file(Helper::store_dir($store_id) . '/current.csv', $filename !== '' ? $filename : 'current.csv');
+            } else {
+                self::serve_store_archive($store_id, get_query_var('eggl_ph_dpl_file'));
+            }
         }
         exit;
     }

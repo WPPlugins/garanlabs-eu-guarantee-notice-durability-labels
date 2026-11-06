@@ -34,9 +34,121 @@ class Helper
             // No reliable WooCommerce source for an outlet type; 'webshop' is the sensible default for a WooCommerce store's own price list.
             'outlet_type'      => 'webshop',
             'outlet_id'        => '1',
+            // Physical stores: each gets its own copy of the price list (Croatian rules require one per business premises).
+            'stores'                 => [],
+            'store_filename_pattern' => '{outlet_type}_{address}_{premises_label}_{store_number}_{date}_{time}',
         ];
 
         return $options[$option_name] ?? '';
+    }
+
+    const STORE_SCOPES = ['all', 'include', 'exclude'];
+    const DEFAULT_STORE_TYPE = 'prodavaonica';
+
+    /**
+     * Normalizes the physical store list. Deterministic (safe on every settings() read): a store
+     * without an id gets one derived from its premises label/address, deduplicated, and kept stable
+     * afterwards via the form's hidden id field so its public URLs don't change when details are edited.
+     */
+    public static function normalize_stores($stores)
+    {
+        if (!is_array($stores)) {
+            return [];
+        }
+
+        $entries = [];
+        foreach ($stores as $store) {
+            if (!is_array($store)) {
+                continue;
+            }
+            $scope = $store['scope'] ?? 'all';
+            $entry = [
+                'id'             => self::store_id_slug($store['id'] ?? ''),
+                'outlet_type'    => sanitize_text_field($store['outlet_type'] ?? self::DEFAULT_STORE_TYPE),
+                'address'        => sanitize_text_field($store['address'] ?? ''),
+                'premises_label' => sanitize_text_field($store['premises_label'] ?? ''),
+                'store_number'   => sanitize_text_field($store['store_number'] ?? ''),
+                'scope'          => in_array($scope, self::STORE_SCOPES, true) ? $scope : 'all',
+                'categories'     => self::id_list($store['categories'] ?? []),
+                'tags'           => self::id_list($store['tags'] ?? []),
+                'products'       => self::id_list($store['products'] ?? []),
+            ];
+            // A blank row (added in the form and left empty) is dropped; anything partially filled is kept so no input is lost.
+            if ($entry['address'] === '' && $entry['premises_label'] === '' && $entry['store_number'] === '') {
+                continue;
+            }
+            if ($entry['outlet_type'] === '') {
+                $entry['outlet_type'] = self::DEFAULT_STORE_TYPE;
+            }
+            $entries[] = $entry;
+        }
+
+        // Pass 1: stores that already have an id claim it (first occurrence wins), so a newly added
+        // store can never take over, and change the public URL of, an existing one.
+        $ids = [];
+        foreach ($entries as $k => $entry) {
+            if ($entry['id'] !== '' && !in_array($entry['id'], $ids, true)) {
+                $ids[$k] = $entry['id'];
+            }
+        }
+        // Pass 2: new stores (and duplicated ids) get an id derived from their label/address, suffixed if taken.
+        foreach ($entries as $k => $entry) {
+            if (isset($ids[$k])) {
+                continue;
+            }
+            $base = $entry['id'] !== '' ? $entry['id'] : self::store_id_slug($entry['premises_label'] !== '' ? $entry['premises_label'] : $entry['address']);
+            $base = $base !== '' ? $base : 'store';
+            $id = $base;
+            for ($i = 2; in_array($id, $ids, true); $i++) {
+                $id = $base . '-' . $i;
+            }
+            $ids[$k] = $id;
+        }
+
+        $normalized = [];
+        foreach ($entries as $k => $entry) {
+            $entry['id'] = $ids[$k];
+            $normalized[$ids[$k]] = $entry;
+        }
+
+        return $normalized;
+    }
+
+    /** Unique positive integer ids (term or product ids) from a posted list. */
+    private static function id_list($ids)
+    {
+        return array_values(array_unique(array_filter(array_map('absint', (array) $ids))));
+    }
+
+    /** True when a store's include/exclude scope has at least one category, tag or product to match. */
+    public static function store_has_filters($store)
+    {
+        return $store['categories'] || $store['tags'] || $store['products'];
+    }
+
+    /** URL/directory-safe store id: lowercase ASCII letters, digits and dashes only. */
+    private static function store_id_slug($value)
+    {
+        $value = strtolower(sanitize_title(remove_accents((string) $value)));
+        return trim(preg_replace('/[^a-z0-9-]+/', '', $value), '-');
+    }
+
+    /** A store is only generated once it has every value its file name needs. */
+    public static function store_is_complete($store)
+    {
+        return $store['address'] !== '' && $store['premises_label'] !== '' && $store['store_number'] !== '';
+    }
+
+    /** Configured physical stores keyed by id. */
+    public static function stores()
+    {
+        return self::settings()['stores'];
+    }
+
+    public static function get_store($id)
+    {
+        $stores = self::stores();
+        return $stores[(string) $id] ?? null;
     }
 
     /** A missing/invalid settings array (e.g. before this module's settings are ever saved) resolves to defaults, matching the other modules' settings behavior, rather than surfacing an error. */
@@ -66,6 +178,8 @@ class Helper
             'store_address'    => sanitize_text_field($settings['store_address'] ?? self::defaults('store_address')),
             'outlet_type'      => sanitize_text_field($settings['outlet_type'] ?? self::defaults('outlet_type')),
             'outlet_id'        => sanitize_text_field($settings['outlet_id'] ?? self::defaults('outlet_id')),
+            'stores'           => self::normalize_stores($settings['stores'] ?? self::defaults('stores')),
+            'store_filename_pattern' => sanitize_text_field($settings['store_filename_pattern'] ?? self::defaults('store_filename_pattern')),
         ];
     }
 
@@ -82,6 +196,8 @@ class Helper
             'rows'         => 0,
             'filename'     => '',
             'error'        => '',
+            // Per physical store: id => ['rows' => int, 'filename' => string].
+            'stores'       => [],
         ]);
     }
 
@@ -181,6 +297,86 @@ class Helper
         }
 
         return $name . '.csv';
+    }
+
+    /**
+     * Keeps a value exactly as typed (spaces, diacritics, punctuation such as the "P-01" label), only
+     * removing what can't appear in a file name or would break path handling/URL decoding.
+     */
+    private static function filename_part($value)
+    {
+        $value = wp_check_invalid_utf8((string) $value, true);
+        $value = preg_replace('/[\x00-\x1f\x7f\/\\\\?%*|"<>]+/u', ' ', $value);
+        return trim(preg_replace('/\s+/u', ' ', $value));
+    }
+
+    public static function get_store_filename_pattern()
+    {
+        $pattern = self::settings()['store_filename_pattern'];
+        return $pattern !== '' ? $pattern : self::defaults('store_filename_pattern');
+    }
+
+    /**
+     * Croatian physical-store file name, e.g. "prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv".
+     * Unlike build_filename() (webshop), values are not slugged: the required format uses the address
+     * as written plus a dd.mm.yyyy date and HH:MM time.
+     */
+    public static function build_store_filename($store, $sequence = 1, ?\DateTimeInterface $time = null)
+    {
+        $time = $time ?: current_datetime();
+        $timestamp = $time->format('Ymd-His');
+        $replacements = [
+            '{store_name}'     => self::filename_part(self::get_store_info()['name']),
+            '{outlet_type}'    => self::filename_part($store['outlet_type']),
+            '{address}'        => self::filename_part($store['address']),
+            '{premises_label}' => self::filename_part($store['premises_label']),
+            '{store_number}'   => self::filename_part($store['store_number']),
+            '{date}'           => $time->format('d.m.Y'),
+            '{time}'           => $time->format('H:i'),
+            '{sequence}'       => str_pad((string) max(1, (int) $sequence), 3, '0', STR_PAD_LEFT),
+            '{timestamp}'      => $timestamp,
+        ];
+
+        $pattern = self::get_store_filename_pattern();
+        $name = self::filename_part(strtr($pattern, $replacements));
+        $name = trim(preg_replace('/_{2,}/', '_', $name), " _-.");
+        if ($name === '' || (strpos($pattern, '{time}') === false && strpos($pattern, '{timestamp}') === false)) {
+            // Without a time component every run would overwrite the previous archive entry.
+            $name = ($name !== '' ? $name . '_' : '') . $timestamp;
+        }
+        if (PHP_OS_FAMILY === 'Windows') {
+            $name = str_replace(':', '-', $name); // ':' is not allowed in Windows file names.
+        }
+        // Stay well inside the common 255-byte file name limit without splitting a multibyte character.
+        if (strlen($name) > 200) {
+            $name = rtrim(function_exists('mb_strcut') ? mb_strcut($name, 0, 200, 'UTF-8') : wp_check_invalid_utf8(substr($name, 0, 200), true));
+        }
+
+        return $name . '.csv';
+    }
+
+    public static function store_dir($store_id)
+    {
+        return self::upload_dir() . '/stores/' . $store_id;
+    }
+
+    public static function store_archive_dir($store_id)
+    {
+        return self::store_dir($store_id) . '/archive';
+    }
+
+    public static function get_store_current_url($store_id)
+    {
+        return self::permalinks_enabled()
+            ? home_url('/' . self::get_public_path() . '/stores/' . rawurlencode($store_id) . '/current.csv')
+            : add_query_arg([self::QUERY_VAR => 'store_current', 'eggl_ph_dpl_store' => rawurlencode($store_id)], home_url('/'));
+    }
+
+    public static function get_store_archive_url($store_id, $filename)
+    {
+        return self::permalinks_enabled()
+            ? home_url('/' . self::get_public_path() . '/stores/' . rawurlencode($store_id) . '/archive/' . rawurlencode($filename))
+            : add_query_arg([self::QUERY_VAR => 'store_archive', 'eggl_ph_dpl_store' => rawurlencode($store_id), 'eggl_ph_dpl_file' => rawurlencode($filename)], home_url('/'));
     }
 
     public static function upload_dir()

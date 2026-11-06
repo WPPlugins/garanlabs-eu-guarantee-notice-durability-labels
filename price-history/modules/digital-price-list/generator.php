@@ -154,9 +154,9 @@ class Generator
         return self::state() !== null || (bool) get_option(self::LOCK_OPTION, false);
     }
 
-    private static function ensure_dirs()
+    private static function ensure_dirs(array $dirs)
     {
-        foreach ([Helper::upload_dir(), Helper::archive_dir()] as $dir) {
+        foreach ($dirs as $dir) {
             if (!wp_mkdir_p($dir)) {
                 self::fail(__('Could not create the price list storage directory.', 'garanlabs-eu-guarantee-notice-durability-labels'));
             }
@@ -226,13 +226,25 @@ class Generator
      */
     // phpcs:disable WordPress.WP.AlternativeFunctions.file_system_operations_fopen, WordPress.WP.AlternativeFunctions.file_system_operations_fwrite, WordPress.WP.AlternativeFunctions.file_system_operations_fclose, WordPress.WP.AlternativeFunctions.rename_rename
 
-    /** Deletes archive entries older than the retention window; never touches current.csv (outside this directory). */
+    /**
+     * Deletes archive entries older than the retention window (webshop and every configured store);
+     * never touches a current.csv (outside the archive directories). The newest entry of each archive
+     * is always kept, matching list_price_lists(), so a stalled schedule never leaves an outlet empty.
+     */
     private static function cleanup_archive()
     {
         $cutoff = time() - self::RETENTION_DAYS * DAY_IN_SECONDS;
-        foreach (glob(Helper::archive_dir() . '/*.csv') ?: [] as $file) {
-            if (filemtime($file) < $cutoff) {
-                wp_delete_file($file);
+        $dirs = [Helper::archive_dir()];
+        foreach (array_keys(Helper::stores()) as $store_id) {
+            $dirs[] = Helper::store_archive_dir($store_id);
+        }
+        foreach ($dirs as $dir) {
+            $lists = self::list_price_lists($dir);
+            $keep = $lists['current']['filename'] ?? '';
+            foreach (glob($dir . '/*.csv') ?: [] as $file) {
+                if (basename($file) !== $keep && filemtime($file) < $cutoff) {
+                    wp_delete_file($file);
+                }
             }
         }
     }
@@ -240,12 +252,13 @@ class Generator
     /**
      * Generated CSVs, each under its own name: the newest is the current list (kept even past the
      * retention window, so a stalled schedule never leaves the page empty); older ones are listed only
-     * within cleanup_archive()'s cutoff, newest first.
+     * within cleanup_archive()'s cutoff, newest first. Defaults to the webshop archive; pass a store's
+     * archive directory for that store's lists.
      */
-    public static function list_price_lists()
+    public static function list_price_lists($archive_dir = null)
     {
         $entries = [];
-        foreach (glob(Helper::archive_dir() . '/*.csv') ?: [] as $file) {
+        foreach (glob(($archive_dir ?: Helper::archive_dir()) . '/*.csv') ?: [] as $file) {
             $mtime = filemtime($file);
             if ($mtime !== false) {
                 $entries[] = ['filename' => basename($file), 'timestamp' => $mtime];
@@ -261,35 +274,123 @@ class Generator
         ];
     }
 
-    /** Opens the tmp file and writes the header row once; returns the fresh progress state for process_batches(). */
-    private static function start($token)
+    /** Creates a tmp CSV holding the UTF-8 BOM and header row. */
+    private static function create_csv($tmp_path)
     {
-        global $wpdb;
-        self::ensure_dirs();
-        $filename = Helper::build_filename(self::next_sequence());
-        $archive_path = Helper::archive_dir() . '/' . $filename;
-        $tmp_path = $archive_path . '.tmp';
-
         $handle = fopen($tmp_path, 'wb');
         if (!$handle) {
             self::fail(__('Could not create a temporary price list file.', 'garanlabs-eu-guarantee-notice-durability-labels'));
         }
-        if (fwrite($handle, "\xEF\xBB\xBF") !== 3) {
+        try {
+            if (fwrite($handle, "\xEF\xBB\xBF") !== 3) {
+                self::fail(__('Could not write CSV.', 'garanlabs-eu-guarantee-notice-durability-labels'));
+            }
+            self::write_row($handle, apply_filters('eggl_ph_dpl_csv_columns', Product_Mapper::COLUMNS));
+        } finally {
             fclose($handle);
-            self::fail(__('Could not write CSV.', 'garanlabs-eu-guarantee-notice-durability-labels'));
         }
-        self::write_row($handle, apply_filters('eggl_ph_dpl_csv_columns', Product_Mapper::COLUMNS));
-        fclose($handle);
+    }
 
-        return [
-            'tmp_path'     => $tmp_path,
+    /** Selected product categories plus all their subcategories, so choosing a parent category covers its children. */
+    private static function expand_categories(array $term_ids)
+    {
+        $all = $term_ids;
+        foreach ($term_ids as $term_id) {
+            $children = get_term_children($term_id, 'product_cat');
+            if (!is_wp_error($children)) {
+                $all = array_merge($all, $children);
+            }
+        }
+        return array_values(array_unique(array_map('intval', $all)));
+    }
+
+    /** Removes every tmp file a (failed or orphaned) run may have left: the webshop list and each store's copy. */
+    private static function discard_tmp($state)
+    {
+        $paths = [$state['tmp_path'] ?? ''];
+        foreach ((array) ($state['stores'] ?? []) as $store_state) {
+            $paths[] = $store_state['tmp_path'] ?? '';
+        }
+        foreach (array_filter($paths) as $path) {
+            if (file_exists($path)) {
+                wp_delete_file($path);
+            }
+        }
+    }
+
+    /**
+     * Opens the tmp files (webshop + one per complete physical store) and writes their header rows;
+     * returns the fresh progress state for process_batches(). Store settings and their expanded
+     * category sets are snapshotted into the state so a settings change mid-run can't mix rules.
+     */
+    private static function start($token)
+    {
+        global $wpdb;
+        self::ensure_dirs([Helper::upload_dir(), Helper::archive_dir()]);
+        $sequence = self::next_sequence();
+        $now = current_datetime();
+        $filename = Helper::build_filename($sequence, $now->format('Ymd-His'));
+        $archive_path = Helper::archive_dir() . '/' . $filename;
+
+        $state = [
+            'tmp_path'     => $archive_path . '.tmp',
             'archive_path' => $archive_path,
             'filename'     => $filename,
             'cursor'       => 0,
             'max_id'       => (int) $wpdb->get_var("SELECT MAX(ID) FROM {$wpdb->posts}"),
             'count'        => 0,
             'token'        => $token,
+            'stores'       => [],
         ];
+
+        try {
+            self::create_csv($state['tmp_path']);
+            foreach (Helper::stores() as $store_id => $store) {
+                if (!Helper::store_is_complete($store)) {
+                    continue; // Shown as incomplete in the admin status; no file name can be built without its details.
+                }
+                self::ensure_dirs([Helper::store_dir($store_id), Helper::store_archive_dir($store_id)]);
+                $store_filename = Helper::build_store_filename($store, $sequence, $now);
+                $store_archive = Helper::store_archive_dir($store_id) . '/' . $store_filename;
+                $state['stores'][$store_id] = [
+                    'store'        => $store,
+                    'categories'   => $store['scope'] === 'all' ? [] : self::expand_categories($store['categories']),
+                    'tags'         => $store['scope'] === 'all' ? [] : $store['tags'],
+                    'products'     => $store['scope'] === 'all' ? [] : $store['products'],
+                    'tmp_path'     => $store_archive . '.tmp',
+                    'archive_path' => $store_archive,
+                    'filename'     => $store_filename,
+                    'count'        => 0,
+                ];
+                self::create_csv($state['stores'][$store_id]['tmp_path']);
+            }
+        } catch (\Throwable $error) {
+            self::discard_tmp($state);
+            throw $error;
+        }
+
+        return $state;
+    }
+
+    /**
+     * Whether a store's product scope and the per-store filter include this product. "include" keeps
+     * products matching ANY selected category (incl. subcategories), tag or product; "exclude" drops
+     * them. A selected variable product covers all its variations. $sets holds the store's flipped
+     * id sets; $terms the product's own flipped category/tag ids (a variation's are its parent's).
+     */
+    private static function store_includes($store_state, array $sets, array $terms, \WC_Product $product)
+    {
+        $scope = $store_state['store']['scope'];
+        if ($scope === 'all') {
+            $include = true;
+        } else {
+            $matches = isset($sets['products'][$product->get_id()])
+                || ($product->get_parent_id() && isset($sets['products'][$product->get_parent_id()]))
+                || array_intersect_key($terms['product_cat'], $sets['categories'])
+                || array_intersect_key($terms['product_tag'], $sets['tags']);
+            $include = $scope === 'include' ? $matches : !$matches;
+        }
+        return (bool) apply_filters('eggl_ph_dpl_store_include_product', $include, $product, $store_state['store']);
     }
 
     /** Processes batches until the catalog is exhausted (returns true) or the tick's time budget runs out (returns false). */
@@ -298,11 +399,33 @@ class Generator
         wc_set_time_limit(0);
         $deadline = microtime(true) + apply_filters('eggl_ph_dpl_time_budget', self::TIME_BUDGET);
 
+        $stores = (array) ($state['stores'] ?? []);
+        $sets = [];
+        $needs_terms = ['product_cat' => false, 'product_tag' => false];
+        foreach ($stores as $store_id => $store_state) {
+            $sets[$store_id] = [
+                'categories' => array_flip($store_state['categories'] ?? []),
+                'tags'       => array_flip($store_state['tags'] ?? []),
+                'products'   => array_flip($store_state['products'] ?? []),
+            ];
+            $needs_terms['product_cat'] = $needs_terms['product_cat'] || $sets[$store_id]['categories'];
+            $needs_terms['product_tag'] = $needs_terms['product_tag'] || $sets[$store_id]['tags'];
+        }
+
         $handle = fopen($state['tmp_path'], 'ab');
         if (!$handle) {
             self::fail(__('Could not continue writing the price list file.', 'garanlabs-eu-guarantee-notice-durability-labels'));
         }
+        $store_handles = [];
         try {
+            foreach ($stores as $store_id => $store_state) {
+                $store_handles[$store_id] = fopen($store_state['tmp_path'], 'ab');
+                if (!$store_handles[$store_id]) {
+                    unset($store_handles[$store_id]);
+                    self::fail(__('Could not continue writing a physical store price list file.', 'garanlabs-eu-guarantee-notice-durability-labels'));
+                }
+            }
+
             while (true) {
                 $ids = self::product_ids($state['cursor'], $state['max_id']);
                 if (!$ids) {
@@ -315,8 +438,29 @@ class Generator
                     if (!$product || !Product_Mapper::is_exportable($product)) {
                         continue;
                     }
-                    self::write_row($handle, array_values(Product_Mapper::map($product)));
+                    $row = Product_Mapper::map($product);
+                    self::write_row($handle, array_values($row));
                     $state['count']++;
+
+                    if (!$store_handles) {
+                        continue;
+                    }
+                    // Variations carry no categories/tags of their own; they belong to their parent's.
+                    $terms = [];
+                    foreach ($needs_terms as $taxonomy => $needed) {
+                        $terms[$taxonomy] = $needed
+                            ? array_flip(array_map('intval', wc_get_product_term_ids($product->get_parent_id() ?: $product->get_id(), $taxonomy)))
+                            : [];
+                    }
+                    foreach ($stores as $store_id => $store_state) {
+                        if (!self::store_includes($store_state, $sets[$store_id], $terms, $product)) {
+                            continue;
+                        }
+                        // Lets a store publish its own values (e.g. a different shelf price) for the same product.
+                        $store_row = apply_filters('eggl_ph_dpl_store_row', $row, $product, $store_state['store']);
+                        self::write_row($store_handles[$store_id], array_values($store_row));
+                        $state['stores'][$store_id]['count']++;
+                    }
                 }
                 if (wp_cache_supports('flush_runtime')) {
                     wp_cache_flush_runtime();
@@ -327,25 +471,54 @@ class Generator
             }
         } finally {
             fclose($handle);
+            foreach ($store_handles as $store_handle) {
+                fclose($store_handle);
+            }
         }
     }
 
-    /** Archives the finished tmp file, then atomically republishes current.csv as a copy of it. */
-    private static function finish($state)
+    /** Archives a finished tmp file, then atomically republishes $current_path as a copy of it. Returns an error message or ''. */
+    private static function publish($tmp_path, $archive_path, $current_path)
     {
-        if (!rename($state['tmp_path'], $state['archive_path'])) {
-            wp_delete_file($state['tmp_path']);
-            self::fail(__('Could not archive the generated price list.', 'garanlabs-eu-guarantee-notice-durability-labels'));
+        if (!rename($tmp_path, $archive_path)) {
+            wp_delete_file($tmp_path);
+            return __('Could not archive the generated price list.', 'garanlabs-eu-guarantee-notice-durability-labels');
         }
 
-        $current_tmp = Helper::upload_dir() . '/current.csv.tmp';
-        if (!copy($state['archive_path'], $current_tmp) || !rename($current_tmp, Helper::upload_dir() . '/current.csv')) {
+        $current_tmp = $current_path . '.tmp';
+        if (!copy($archive_path, $current_tmp) || !rename($current_tmp, $current_path)) {
             wp_delete_file($current_tmp);
             // The just-archived file is still valid and retrievable; only the "current" pointer failed to update.
-            self::fail(__('Price list archived, but could not publish current.csv.', 'garanlabs-eu-guarantee-notice-durability-labels'));
+            return __('Price list archived, but could not publish current.csv.', 'garanlabs-eu-guarantee-notice-durability-labels');
         }
 
-        return ['rows' => $state['count'], 'filename' => $state['filename']];
+        return '';
+    }
+
+    /**
+     * Publishes the webshop list (a failure there fails the run), then each physical store's copy.
+     * A store failing is reported but doesn't undo the webshop or the other stores' lists.
+     */
+    private static function finish($state)
+    {
+        $error = self::publish($state['tmp_path'], $state['archive_path'], Helper::upload_dir() . '/current.csv');
+        if ($error !== '') {
+            self::fail($error);
+        }
+
+        $stores = [];
+        $errors = [];
+        foreach ((array) ($state['stores'] ?? []) as $store_id => $store_state) {
+            $error = self::publish($store_state['tmp_path'], $store_state['archive_path'], Helper::store_dir($store_id) . '/current.csv');
+            if ($error !== '') {
+                /* translators: 1: physical store premises label, e.g. P-01; 2: the error message. */
+                $errors[] = sprintf(__('Store %1$s: %2$s', 'garanlabs-eu-guarantee-notice-durability-labels'), $store_state['store']['premises_label'], $error);
+                continue;
+            }
+            $stores[$store_id] = ['rows' => $store_state['count'], 'filename' => $store_state['filename']];
+        }
+
+        return ['rows' => $state['count'], 'filename' => $state['filename'], 'stores' => $stores, 'errors' => $errors];
     }
     // phpcs:enable WordPress.WP.AlternativeFunctions.file_system_operations_fopen, WordPress.WP.AlternativeFunctions.file_system_operations_fwrite, WordPress.WP.AlternativeFunctions.file_system_operations_fclose, WordPress.WP.AlternativeFunctions.rename_rename
 
@@ -368,7 +541,7 @@ class Generator
         // up again later by a separate trigger such as the daily schedule) is orphaned: discard it
         // rather than risk two runs writing the same tmp file concurrently.
         if ($state !== null && !self::own_lock($state['token'] ?? null)) {
-            wp_delete_file($state['tmp_path'] ?? '');
+            self::discard_tmp($state);
             self::clear_state();
             $state = null;
         }
@@ -394,7 +567,7 @@ class Generator
         try {
             $done = self::process_batches($state);
         } catch (\Throwable $error) {
-            wp_delete_file($state['tmp_path']);
+            self::discard_tmp($state);
             self::clear_state();
             self::unlock();
             Helper::set_status(['error' => $error->getMessage()]);
@@ -418,6 +591,7 @@ class Generator
         try {
             $result = self::finish($state);
         } catch (\Throwable $error) {
+            self::discard_tmp($state);
             self::clear_state();
             self::unlock();
             Helper::set_status(['error' => $error->getMessage()]);
@@ -426,7 +600,23 @@ class Generator
 
         self::clear_state();
         self::unlock();
-        Helper::set_status(['generated_at' => current_time('mysql'), 'rows' => $result['rows'], 'filename' => $result['filename'], 'error' => '']);
+        // A store whose publish failed keeps its previous status (its current.csv is unchanged); removed stores drop out.
+        $previous_stores = Helper::status()['stores'];
+        $store_status = [];
+        foreach (array_keys(Helper::stores()) as $store_id) {
+            if (isset($result['stores'][$store_id])) {
+                $store_status[$store_id] = $result['stores'][$store_id];
+            } elseif (isset($previous_stores[$store_id])) {
+                $store_status[$store_id] = $previous_stores[$store_id];
+            }
+        }
+        Helper::set_status([
+            'generated_at' => current_time('mysql'),
+            'rows'         => $result['rows'],
+            'filename'     => $result['filename'],
+            'error'        => implode(' ', $result['errors']),
+            'stores'       => $store_status,
+        ]);
         self::cleanup_archive();
         do_action('eggl_ph_dpl_generated', $result);
         return $result;

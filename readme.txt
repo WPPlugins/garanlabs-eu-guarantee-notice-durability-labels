@@ -1,10 +1,11 @@
 === EU Consumer Rights for WooCommerce – Guarantee Notice, GARAN Label, Withdrawal Button, Right to Repair, Omnibus Price & GPSR ===
 Contributors: garanlabs
-Tags: legal guarantee, warranty, garan, durability label, guarantee notice
+Tags: legal guarantee, garan, omnibus, gpsr, withdrawal button
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.1.0
+Stable tag: 2.2.0
+Donate link: https://buymeacoffee.com/eugaranlabs
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -28,103 +29,81 @@ EU Legal-Guarantee Notice & GARAN Durability Label for WooCommerce is an indepen
 
 **EU Legal-Guarantee Notice (Annex I)**
 
-* The official harmonised legal-guarantee notice, in all **24 EU languages**, rendered from the Commission's own artwork — not a re-creation.
-* Automatic placement on every WooCommerce product page, at 7 selectable positions (before the summary, under the product image, after the title, after the price, after the short description, after Add to cart, or near the tabs).
-* Three display modes: **Popup** (compact row that opens the full notice in a dialog), **Full** (the complete graphic shown inline) or **Nested** (a compact trigger that expands the full graphic in place).
-* Three trigger row styles — Minimal, Classic (teal "View" button), or Custom (plain clickable text with a shield icon) — each with your own trigger text (default "Your legal guarantee rights", translated) and adjustable text size.
-* Adjustable maximum notice width, so the graphic sits comfortably in any theme.
-* Optional **header notice**: a "Your legal guarantee rights" link automatically added to your site's navigation menu (desktop, tablet and mobile), with a hover preview and click-to-open modal — falls back to a standalone banner if no menu can be found.
-* Shows automatically on the **Checkout page**, under the "Checkout" heading — works with both the classic shortcode checkout and the WooCommerce block-based checkout.
-* Optional inclusion in **WooCommerce order confirmation emails** (processing, on-hold, completed, and customer invoice), in both HTML and plain-text format, customer-facing only (never the admin's own copy) — choose between a full embedded graphic, a compact text line with a link, or the graphic sent as a real **file attachment**.
-* Click-to-open notice with a direct link to the matching **Your Europe** legal-guarantee information page for your selected language.
-* Manual placement anywhere via the `[eu_guarantee_notice]` shortcode or the "EU Guarantee Notice" Gutenberg block.
-* **Works without WooCommerce**: on any WordPress site selling goods, place the notice and the label with the shortcodes or blocks.
-* On **Polylang** and **WPML** sites, "Automatic" language follows the language each visitor is reading, with nothing to set up.
-* Optional "Powered by GARAN Labs" credit line.
+* The official harmonised notice in all **24 EU languages**, rendered from the Commission's own artwork — not a re-creation.
+* Automatic placement on every product page, at 7 selectable positions (from before the summary to near the tabs).
+* Three display modes: **Popup** (compact row that opens the notice in a dialog), **Full** (inline graphic) or **Nested** (expands in place), with Minimal, Classic or Custom trigger styles, your own trigger text and an adjustable width.
+* Optional **header notice**: a "Your legal guarantee rights" link in your navigation menu (desktop and mobile) with hover preview and modal, or a standalone banner if no menu is found.
+* Shown on the **Checkout page** (classic and block checkout).
+* Optional inclusion in customer **order confirmation emails** (HTML and plain text): a full embedded graphic, a compact text line with a link, or a **file attachment**.
+* Links to the matching **Your Europe** legal-guarantee page for your language.
+* Manual placement with the `[eu_guarantee_notice]` shortcode or the "EU Guarantee Notice" block — also on WordPress sites **without WooCommerce**.
+* On **Polylang** and **WPML** sites, "Automatic" language follows the language each visitor is reading.
 
 **GARAN Durability Label (Annex II)**
 
-* Appears automatically for any product with a manufacturer guarantee of **3 years or more**, configured in a dedicated **"EU Guarantee" product data tab** (duration in whole years, Brand/Trademark, Model identifier) — with inline help text on the eligibility threshold and a live label preview as you type.
-* **Text-fit check**: brand, model and duration are measured against the official label's fixed layout, using the label's own font. Anything too wide is flagged live in the editor and on save — and compressed on the label so it never runs into the QR code or the next field.
-* **Variable product support**: each variation can override the GARAN label from its own panel on the Variations tab (show/hide, duration, Brand/Trademark, Model identifier), with its own live preview — any field left blank uses the parent product's value. On the product page the label switches as the shopper picks a variation, and cart, checkout, and order emails show each ordered variation's own label.
-* **Artwork-fit safeguards** so long Brand/Trademark or Model text never breaks the label design: a 40-character cap enforced both in the editor (with a live counter) and on save, plus automatic font-shrinking with ellipsis truncation when the compact label graphic is rendered for order emails.
-* Rendered from **vector SVG** artwork, so it stays sharp at any size, with a site-wide adjustable badge width.
-* Same three display modes (Popup / Full / Nested) and the same 7 position choices as the notice, set independently per widget.
-* Shown at **checkout** (classic and block checkout) and on the classic **Cart page**, under each qualifying item's thumbnail, with its own separate, smaller badge-width setting. Items carrying an identical label share one, instead of repeating it.
-* Optional inclusion in **order confirmation emails** (HTML and plain-text, customer-facing only), per qualifying product — a compact text line with a link, the full label graphic embedded directly (rendered server-side with the bundled font and template, no ImageMagick/librsvg required), or sent as a real **file attachment**.
-* Manual placement via the `[eu_garan]` shortcode (optionally overriding years/brand/model explicitly, e.g. `[eu_garan years="5" brand="Acme" model="AC-1200"]`, which skips the eligibility check) or the "GARAN Label" Gutenberg block, with its own live preview in the editor.
-* Links through to the official **Your Europe** commercial-durability-guarantee information page.
-* Site-wide enable/disable toggle independent of per-product settings.
-* **Vendor GARAN label image upload**: if a manufacturer or vendor already supplies you with a ready-made GARAN durability label image for a product, upload it on the dedicated **"Vendor GARAN Labels"** admin page (under EU Guarantee & GARAN) — it then replaces the generated label everywhere it would normally show for that product: product page, checkout, cart, shortcode/block, and order-confirmation emails (link, embedded, and attachment formats alike). Qualifies the product on its own, with no need to also fill in its Duration/Brand/Model fields — a required "Duration (years)" field on the same page fills in the compact preview badge's number.
-
-* The product's **EU Guarantee** tab keeps the two guarantees apart: **Legal guarantee (seller — by law)** with an optional per-product legal guarantee period, and **GARAN label — commercial durability guarantee (manufacturer)** with the manufacturer's duration, brand and model. The manufacturer's duration never changes the legal guarantee period.
+* Appears automatically for products with a manufacturer guarantee of **3 years or more**, set in the product's **"EU Guarantee" tab** (duration, Brand/Trademark, Model) with a live label preview.
+* **Text-fit check**: brand, model and duration are measured against the official layout using the label's own font. Text that's too wide is flagged in the editor and compressed on the label, so it never runs into the QR code. Fields are capped at 40 characters.
+* **Variable products**: each variation can override the label (show/hide, duration, brand, model), and the product page, cart, checkout and emails show each variation's own label.
+* Rendered from **vector SVG** artwork, sharp at any size, with the same display modes and 7 positions as the notice.
+* Shown at **checkout** and on the classic **Cart page** under each qualifying item; identical labels are shown once.
+* Optional inclusion in **order confirmation emails**: a text line with a link, the embedded label (drawn on your server, no ImageMagick needed), or a **file attachment**.
+* Manual placement with the `[eu_garan]` shortcode (e.g. `[eu_garan years="5" brand="Acme" model="AC-1200"]`) or the "GARAN Label" block.
+* **Vendor GARAN labels**: upload a ready-made label image from a manufacturer on the "Vendor GARAN Labels" page, and it replaces the generated label everywhere for that product.
+* The product's **EU Guarantee** tab keeps the seller's **legal guarantee** (with an optional per-product period) separate from the manufacturer's **commercial durability guarantee**.
 
 **EU Order Withdrawal Button (Directive (EU) 2023/2673)** — requires WooCommerce
 
-* A withdrawal form page ("Withdraw from contract") is created as a draft with the `[eggl_wd_order_withdrawal_request_form]` shortcode — publish it to switch the withdrawal feature on.
-* Optional **withdrawal button in the footer** (shop pages only, or every page), and an optional **"Withdraw from contract" link in the header menu** (desktop and mobile, classic and block themes). Place the button anywhere else with `[eggl_wd_order_withdrawal_button]`. The button wording can be changed under Withdrawals → Settings → Button text.
-* **My account integration**: a "Withdraw" button next to each order that can still be withdrawn, in My account → Orders and on the order's own page.
-* **Partial withdrawals**: customers choose which items (and how many) to withdraw. Guests get a "Choose items" link in their confirmation email once their email matches the order.
-* **Guest validation** levels (none, order number or email, order must exist, order and email must match), plus built-in spam protection (honeypot field, submit-time check, IP limits).
-* Configurable withdrawal period (days from completion), non-refundable product types (virtual by default), mandatory form fields, and an optional "additional information" field.
-* Five emails: request received (customer), new request (admin), request confirmed, request rejected with reason (customer), and request deleted (admin) — all editable under WooCommerce → Settings → Emails.
-* **Manage requests** under EU Guarantee & GARAN → Withdrawals → Requests: confirm, reject or delete individually or in bulk, search, filter by status, preview. Requests also show on the WooCommerce order screen, with "Pending withdrawal" and "Withdrawn" order statuses.
-* Refunds on a confirmed withdrawal are linked to it automatically; withdrawn quantities are shown to the customer on their order.
-* Privacy tools: withdrawal data is included in WordPress personal-data export and erasure.
-* Independent of the standalone "EU Order Withdrawal Button for WooCommerce" plugin: it keeps its own requests, statuses, emails and settings, so both can be active at once. Theme template overrides go in `woocommerce/eggl-withdrawal/`.
+* A "Withdraw from contract" form page, created as a draft with the `[eggl_wd_order_withdrawal_request_form]` shortcode — publish it to switch the feature on.
+* Optional **withdrawal button in the footer** and a **header menu link**, or place the button anywhere with `[eggl_wd_order_withdrawal_button]`. The button text is editable.
+* A "Withdraw" button next to each eligible order in **My account**.
+* **Partial withdrawals**: customers choose which items and quantities to withdraw.
+* Guest validation levels, spam protection, a configurable withdrawal period, non-refundable product types and mandatory fields.
+* Five editable emails for customers and the shop (received, confirmed, rejected with reason, deleted).
+* **Manage requests** under EU Guarantee & GARAN → Withdrawals: confirm, reject or delete individually or in bulk. Orders get "Pending withdrawal" and "Withdrawn" statuses, and refunds are linked automatically.
+* Withdrawal data is included in WordPress personal-data export and erasure.
+* Independent of the standalone "EU Order Withdrawal Button for WooCommerce" plugin, so both can be active at once. Template overrides go in `woocommerce/eggl-withdrawal/`.
 
 **Price History & EU Omnibus Lowest Price (Directive (EU) 2019/2161)** — requires WooCommerce
 
-* **Price recording**: every price change on simple products and variations is saved automatically, including changes made through the REST API and product importers. Recording starts as soon as the plugin is active.
-* **Lowest price**: show the lowest price from the last 30 days next to products on sale, with your own wording (`{lowest_price}` placeholder), as the Omnibus Directive requires for announced price reductions.
-* **Price history chart**: an optional bar chart on the product page, with its own colours, width, title, date range and minimum number of prices before it appears. It can be hidden per product.
-* **Anchor price** (Croatian price rules): store a reference price and its date per product or variation and show it next to the current price; if you don't enter one, it can be filled in from the recorded history.
-* **Digital price list** (Croatian price rules): publish current prices as a CSV at a public URL (default `/price-list/`) and via the REST API (`/wp-json/eggl-price-history/v1/price-list`), regenerated daily, with older versions kept for 30 days.
-* **Price Compliance Manager**: edit anchor prices for many products on one screen, or export and import them as CSV, with filters and SKU matching.
-* **Product Price History tab**: each product (and variation) lists its recorded prices, newest first, with the price, currency and the date and time it was recorded. Tick **Hide** to leave an entry out of the chart and the lowest-price calculation (for example a pricing mistake fixed within minutes); hidden entries are shown struck through. Recorded prices can't be edited or deleted here, as they are the record behind the lowest price. The chart can also be hidden per product.
-* Settings under EU Guarantee & GARAN → Price History; bulk editing under EU Guarantee & GARAN → Price Compliance Manager.
-* Independent of the standalone "Product Price History for WooCommerce" plugin: it keeps its own price history table, settings and product data, so both can be active at once. History recorded by the standalone plugin is not imported.
-* Based on "Product Price History for WooCommerce" by Devnet (GPLv2 or later).
+* **Price recording**: every price change on products and variations is saved automatically, including REST API and importer changes.
+* **Lowest price**: show the lowest price from the last 30 days next to products on sale, with your own wording (`{lowest_price}` placeholder).
+* **Price history chart** on the product page, with its own colours, size, date range and minimum number of prices; can be hidden per product.
+* **Anchor price** (Croatian price rules): store a reference price and date per product or variation and show it next to the current price, or fill it in from the recorded history.
+* **Digital price list** (Croatian price rules): a public CSV (default `/price-list/`) and REST API endpoint, regenerated daily, with older versions kept for 30 days. **Physical stores** get their own copy on every generation, named in the required format (e.g. `prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv`), with their own product selection by category, tag or product.
+* **Price Compliance Manager**: edit anchor prices for many products on one screen, or export and import them as CSV.
+* **Price History tab** on each product lists its recorded prices. Tick **Hide** to leave a mistaken price out of the chart and the lowest-price calculation; recorded prices can't be edited or deleted.
+* Independent of the standalone "Product Price History for WooCommerce" plugin, so both can be active at once. Based on that plugin by Devnet (GPLv2 or later).
 
 **GPSR Product Safety Information (Regulation (EU) 2023/988), CE & UKCA** — requires WooCommerce
 
-* A **Product Safety (GPSR)** tab in the WooCommerce Product data panel, with its own switch per section.
-* **Manufacturer** and **responsible person (EU/UK)** contact details: name, postal address, phone, email and website.
-* **Warnings & safety information** text.
-* **Product documents** from the Media Library (PDF, JPG or PNG): certificates of analysis and conformity, declaration of conformity, instructions for use, user manual, safety data sheet, installation instructions, troubleshooting guide and other documents.
-* Shown to shoppers in a **"Product safety"** tab on the product page, only for products where it is switched on and filled in.
-* Settings under EU Guarantee & GARAN → Product Safety (GPSR): switch the whole feature on or off (product data is kept), and choose whether its product data is deleted when the plugin is deleted.
-* Independent of the standalone "Euverify- GPSR, CE & UKCA for WooCommerce" plugin: it keeps its own product data, so both can be active at once. Data entered in the standalone plugin is not imported. Based on that plugin by euverify.com (GPLv3 or later).
+* A **Product Safety (GPSR)** tab in the product data panel for the **manufacturer** and the **responsible person (EU/UK)**, **warnings and safety information**, and **product documents** (declaration of conformity, user manual, safety data sheet and more).
+* Shown to shoppers in a **"Product safety"** tab on the product page, only where switched on and filled in.
+* Can be switched off site-wide (product data is kept), with an option to delete its data when the plugin is deleted.
+* Independent of the standalone "Euverify- GPSR, CE & UKCA for WooCommerce" plugin, so both can be active at once. Based on that plugin by euverify.com (GPLv3 or later).
 
 **Right to Repair — Defect Claims (Directive (EU) 2024/1799)** — requires WooCommerce
 
-* **Defect claim form**: a "Report a defect" page (created as a draft with the `[eggl_repair_claim_form]` shortcode — publish it to switch the form on). Customers pick the defective item(s) and quantity, describe the defect, optionally add photos, and choose **repair or replacement** — with the notice that choosing repair extends the legal guarantee by 12 months.
-* **Guests and customers**: logged-in customers choose the order from an **Order** dropdown and its claim form opens right below; guests find their order with order number + email. Contact details (email, first name, last name, phone) are pre-filled from the order. A "Report a defect" button appears in My account → Orders next to every order with items still under the legal guarantee, and the order page lists its claims and any guarantee extensions.
-* **Only what is still covered**: physical items within the legal guarantee period can be claimed; virtual and downloadable items are left out, and an item with an open claim can't be claimed twice.
-* **Orders that can be claimed**: choose the order statuses (any status in your store, including custom ones such as "Delivered") under Right to Repair → Settings. **Completed** is the default, as the legal guarantee covers goods the customer has received.
-* **Legal guarantee period**: a store default (2 years from delivery, adjustable for countries that give more), and an optional period per product or variation in its **EU Guarantee** tab — for example 12 months for used goods where the law allows it. The period is saved on each order line at purchase, so later product changes don't affect what customers bought.
-* **12-month extension, automatically**: mark a claim "Repaired" and each repaired item's legal guarantee is extended by 12 months (adjustable upwards), saved on the order item, noted on the order and shown to the customer. Repeated repairs add up, and an extended item can be claimed for again until its new end date.
-* **Claims management** under EU Guarantee & GARAN → Right to Repair: open/all/per-status views, search, claim details with photos, statuses Received, In progress, Repaired, Replaced, Refunded or price reduced and Rejected (a reason is required and sent to the customer), a history of every change, bulk actions, and a "Defect claims" box on the order screen.
-* **Three emails**, editable under WooCommerce → Settings → Emails: claim received (customer), new claim (shop, reply goes to the customer), and claim updated (customer, with status-specific wording and the new guarantee end date after a repair).
-* **"Your right to repair" notice** in all 24 EU languages: always on the claim form, optionally on product pages (any of the 7 positions), in order confirmation emails (with a direct link to the claim form) and anywhere via `[eu_repair_notice]`. On product pages it is a compact row under the legal-guarantee notice that shows the product's own legal guarantee period (e.g. "24 months", with the correct word form in every language) and expands to the full text; on variable products it follows the chosen variation.
-* **Header menu**: an optional "Report a defect" link in the header menu (classic menus, automatic page menus and block-theme navigation), switchable under Right to Repair → Settings.
-* **Fits your theme**: the claim form uses WooCommerce's own field markup and your theme's buttons, so it looks like your checkout and the withdrawal form.
-* Spam protection (hidden field, minimum fill-in time, per-IP limits), image-only photo uploads (JPG, PNG, WebP, 5 MB each), and personal-data export and erasure (claims are anonymised but kept as records of the legal guarantee).
+* **Defect claim form**: a "Report a defect" page (created as a draft with `[eggl_repair_claim_form]`). Customers pick the defective items, describe the defect, add photos and choose **repair or replacement**.
+* Logged-in customers choose from their orders; guests find their order with order number and email. A "Report a defect" button appears in My account → Orders.
+* Only physical items still within the legal guarantee can be claimed, from the order statuses you choose (Completed by default).
+* **Legal guarantee period**: a store default (2 years) and an optional period per product or variation, saved on each order line at purchase.
+* **12-month extension, automatically**: marking a claim "Repaired" extends the item's legal guarantee and tells the customer the new end date. Repeated repairs add up.
+* **Claims management** under EU Guarantee & GARAN → Right to Repair, with statuses, a change history, bulk actions and a "Defect claims" box on the order screen.
+* Three editable emails: claim received, new claim and claim updated.
+* **"Your right to repair" notice** in all 24 EU languages: on the claim form, optionally on product pages (showing the product's own guarantee period), in order emails and via `[eu_repair_notice]`.
+* Optional "Report a defect" link in the header menu. The form uses WooCommerce's own field markup and your theme's buttons.
+* Spam protection, image-only photo uploads, and personal-data export and erasure.
 
 **Under the hood**
 
-* **Site Health checks**: Tools → Site Health (and a status panel at the top of the settings page) tells you in plain words when the notice or the label is not actually being shown, and what to change.
-* Order-email label images are drawn on your server; on hosts without PHP's GD extension, your browser draws them in the background instead, whenever you open a product in the editor.
+* **Site Health checks** tell you in plain words when the notice or label isn't showing, and what to change.
+* Everything renders **locally** on your own server — no outbound API calls, and no shop or shopper data sent anywhere. No account, license key or third-party service needed.
+* Automatic fallback to English if a translated graphic is ever missing.
+* **Lightweight**: CSS and JS only load on the pages that need them.
+* Fully translatable admin interface.
+* Clean removal: settings are kept by default, or fully wiped with an opt-in uninstall toggle.
 
-* Everything renders **locally** as static graphics from your own server — the plugin makes no outbound API calls and sends no shop or shopper data anywhere, ever.
-* No account, license key, or third-party service required — install and it works.
-* Choose your store's display language from all 24 official EU languages, with an automatic fallback to English if a translated graphic is ever missing.
-* Built for WooCommerce's product, cart, checkout, and email templates (both HTML and plain-text order emails), and for the WordPress Block Editor.
-* **Lightweight**: CSS/JS only load on the pages that actually need them (product, checkout, cart, or wherever the header notice appears) — no dashboard-wide bloat.
-* Fully translatable admin interface, with a dedicated text domain.
-* Clean removal: settings are kept on delete/reinstall by default, or fully wiped via an opt-in "delete all settings on uninstall" toggle.
-
-**Keywords:** EU legal guarantee notice, EU withdrawal button, Widerrufsbutton, right of withdrawal, Directive (EU) 2023/2673, GPSR, General Product Safety Regulation, Regulation (EU) 2023/988, product safety information, responsible person, CE, UKCA, Omnibus Directive, lowest price 30 days, price history, right to repair, Directive (EU) 2024/1799, Recht auf Reparatur, defect claim, repair or replacement, Gewährleistung, Gewährleistungshinweis, garantie légale de conformité, garantía legal de conformidad, garanzia legale di conformità, wettelijke garantie, guarantee of conformity, GARAN durability label, durability label, Regulation (EU) 2025/1960, Consumer Rights Directive, WooCommerce warranty, WooCommerce guarantee plugin, consumer rights notice, product guarantee label, EU consumer protection, warranty notice WooCommerce.
+**Keywords:** EU legal guarantee notice, EU withdrawal button, Widerrufsbutton, right of withdrawal, Directive (EU) 2023/2673, GPSR, General Product Safety Regulation, Regulation (EU) 2023/988, product safety information, responsible person, CE, UKCA, Omnibus Directive, lowest price 30 days, price history, digital price list, right to repair, Directive (EU) 2024/1799, Recht auf Reparatur, defect claim, repair or replacement, Gewährleistung, Gewährleistungshinweis, garantie légale de conformité, garantía legal de conformidad, garanzia legale di conformità, wettelijke garantie, guarantee of conformity, GARAN durability label, durability label, Regulation (EU) 2025/1960, Consumer Rights Directive, WooCommerce warranty, WooCommerce guarantee plugin, consumer rights notice, product guarantee label, EU consumer protection, warranty notice WooCommerce.
 
 == Installation ==
 
@@ -213,6 +192,17 @@ Orders with a status you choose under Right to Repair → Settings → Orders th
 13. Withdrawal requests handling area
 
 == Changelog ==
+
+= 2.2.0 =
+* New: digital price lists for physical stores (Croatian price rules). Under Price History → Price Compliance → Digital Price List → Physical Stores, add each store with its type, address, business premises label and store number. Every generation creates a separate CSV for each store, named in the required format, e.g. `prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv`.
+* New: each physical store has its own public URL (`/price-list/stores/{id}/current.csv`) and keeps previous versions for 30 days. All stores are listed on the public price list page.
+* New: choose the products for each physical store: all price list products, only selected categories, tags and products, or all products except those. Subcategories are included automatically, and a variable product covers all its variations.
+* New: "Physical Store File Name Pattern" setting with the placeholders {outlet_type}, {address}, {premises_label}, {store_number}, {date} and {time}.
+* New: the Digital Price List status shows each store's current file and row count, and a notice when the module is disabled.
+* New: developer filters `eggl_ph_dpl_store_include_product` and `eggl_ph_dpl_store_row` to change which products a store lists and what each row contains.
+* Improved: the newest price list file is kept even when it is older than 30 days, so the public price list page is never left empty if generation stops.
+* Fixed: "Next Scheduled Generation" in the Digital Price List status always showed "not scheduled".
+* Translations for the physical store settings in all 23 bundled languages.
 
 = 2.1.0 =
 * New: price history for WooCommerce products — every price change is recorded, with a per-product history in the Product Price History tab (review entries, newest first, and hide individual ones).
@@ -321,6 +311,9 @@ Orders with a status you choose under Right to Repair → Settings → Orders th
 * Initial release: EU legal-guarantee notice (Annex I) in 24 languages and the GARAN durability label (Annex II), with a tabbed-modal product-page widget and a dedicated product data tab for guarantee fields.
 
 == Upgrade Notice ==
+
+= 2.2.0 =
+Adds digital price lists for physical stores, each with its own CSV named in the Croatian format and its own product selection. Nothing changes until you add a store under Digital Price List → Physical Stores.
 
 = 2.1.0 =
 Adds price history with the EU Omnibus 30-day lowest price, GPSR product safety information per product, and right-to-repair defect claims. Price recording starts as soon as you update; the defect claim form stays off until you publish the new "Report a defect" draft page.

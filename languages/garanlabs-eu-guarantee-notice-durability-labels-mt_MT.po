@@ -5501,3 +5501,133 @@ msgstr "Iftaħ it-talba"
 msgctxt "repair page title"
 msgid "Report a defect"
 msgstr "Irrapporta difett"
+
+#: price-history/modules/digital-price-list/generator.php:425
+msgid "Could not continue writing a physical store price list file."
+msgstr "Ma setgħetx titkompla l-kitba tal-fajl tal-lista tal-prezzijiet tal-ħanut fiżiku."
+
+#. translators: 1: physical store premises label, e.g. P-01; 2: the error message.
+#: price-history/modules/digital-price-list/generator.php:515
+#, php-format
+msgid "Store %1$s: %2$s"
+msgstr "Ħanut %1$s: %2$s"
+
+#: price-history/modules/digital-price-list/router.php:198
+#: price-history/modules/digital-price-list/admin.php:445
+msgid "Physical Stores"
+msgstr "Ħwienet fiżiċi"
+
+#. translators: %s: the physical store's address or premises label.
+#: price-history/modules/digital-price-list/admin.php:83
+#, php-format
+msgid "Physical store \"%s\" is missing its address, premises label or store number, so no price list will be generated for it until these are filled in."
+msgstr "Il-ħanut fiżiku “%s” m’għandux l-indirizz, it-tikketta tal-post tan-negozju jew in-numru tal-ħanut, għalhekk ma tiġi ġġenerata l-ebda lista tal-prezzijiet għalih sakemm dawn jimtlew."
+
+#: price-history/modules/digital-price-list/admin.php:116
+msgid "Digital Price List is disabled. Tick \"Enable\" at the top and save changes before generating — nothing is generated or published while it is off."
+msgstr "Il-Lista Diġitali tal-Prezzijiet hija diżattivata. Immarka “Attiva” fuq nett u salva l-bidliet qabel tiġġenera — xejn ma jiġi ġġenerat jew ippubblikat sakemm tkun mitfija."
+
+#. translators: 1: store premises label, e.g. P-01; 2: store address.
+#: price-history/modules/digital-price-list/admin.php:137
+#, php-format
+msgid "Store %1$s (%2$s):"
+msgstr "Ħanut %1$s (%2$s):"
+
+#: price-history/modules/digital-price-list/admin.php:142
+msgid "incomplete — fill in address, premises label and store number"
+msgstr "mhux komplut — imla l-indirizz, it-tikketta tal-post tan-negozju u n-numru tal-ħanut"
+
+#. translators: %s: number of rows.
+#: price-history/modules/digital-price-list/admin.php:145
+#, php-format
+msgid "(%s rows)"
+msgstr "(%s ringieli)"
+
+#: price-history/modules/digital-price-list/admin.php:147
+msgid "not generated yet"
+msgstr "għadu ma ġiex iġġenerat"
+
+#: price-history/modules/digital-price-list/admin.php:212
+msgid "Store Type"
+msgstr "Tip ta’ ħanut"
+
+#: price-history/modules/digital-price-list/admin.php:213
+msgid "Store Address"
+msgstr "Indirizz tal-ħanut"
+
+#: price-history/modules/digital-price-list/admin.php:214
+msgid "Business Premises Label"
+msgstr "Tikketta tal-post tan-negozju"
+
+#: price-history/modules/digital-price-list/admin.php:215
+msgid "Store Number"
+msgstr "Numru tal-ħanut"
+
+#: price-history/modules/digital-price-list/admin.php:218
+msgid "All price list products"
+msgstr "Il-prodotti kollha tal-lista tal-prezzijiet"
+
+#: price-history/modules/digital-price-list/admin.php:219
+msgid "Only the selected categories, tags and products"
+msgstr "Il-kategoriji, it-tags u l-prodotti magħżula biss"
+
+#: price-history/modules/digital-price-list/admin.php:220
+msgid "All products except the selected categories, tags and products"
+msgstr "Il-prodotti kollha ħlief il-kategoriji, it-tags u l-prodotti magħżula"
+
+#: price-history/modules/digital-price-list/admin.php:232
+#: price-history/modules/digital-price-list/admin.php:233
+msgid "Product Selection"
+msgstr "Għażla tal-prodotti"
+
+#: price-history/modules/digital-price-list/admin.php:247
+msgid "Categories"
+msgstr "Kategoriji"
+
+#: price-history/modules/digital-price-list/admin.php:248
+msgid "Search categories…"
+msgstr "Fittex kategoriji…"
+
+#: price-history/modules/digital-price-list/admin.php:253
+msgid "Subcategories are included automatically."
+msgstr "Is-sottokategoriji jiġu inklużi awtomatikament."
+
+#: price-history/modules/digital-price-list/admin.php:256
+msgid "Tags"
+msgstr "Tags"
+
+#: price-history/modules/digital-price-list/admin.php:257
+msgid "Search tags…"
+msgstr "Fittex tags…"
+
+#: price-history/modules/digital-price-list/admin.php:272
+msgid "A variable product covers all of its variations; pick single variations to narrow it down."
+msgstr "Prodott varjabbli jkopri l-varjazzjonijiet kollha tiegħu; agħżel varjazzjonijiet individwali biex tillimitah."
+
+#: price-history/modules/digital-price-list/admin.php:279
+msgid "Remove store"
+msgstr "Neħħi l-ħanut"
+
+#: price-history/modules/digital-price-list/admin.php:339
+msgid "No physical stores yet. Only the webshop price list is generated."
+msgstr "Għad m’hemm l-ebda ħanut fiżiku. Tiġi ġġenerata biss il-lista tal-prezzijiet tal-ħanut online."
+
+#: price-history/modules/digital-price-list/admin.php:342
+msgid "Add Physical Store"
+msgstr "Żid ħanut fiżiku"
+
+#: price-history/modules/digital-price-list/admin.php:343
+msgid "Save changes, then use Generate Now (or wait for the next scheduled run) to create the store price lists."
+msgstr "Salva l-bidliet, imbagħad uża “Iġġenera issa” (jew stenna t-tħaddim skedat li jmiss) biex toħloq il-listi tal-prezzijiet tal-ħwienet."
+
+#: price-history/modules/digital-price-list/admin.php:446
+msgid "Each physical store gets its own copy of the price list on every generation, named in the required format, e.g. prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv."
+msgstr "Kull ħanut fiżiku jirċievi kopja tiegħu tal-lista tal-prezzijiet f’kull ġenerazzjoni, imsemmija fil-format meħtieġ, eż. prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv."
+
+#: price-history/modules/digital-price-list/admin.php:479
+msgid "Physical Store File Name Pattern"
+msgstr "Mudell tal-isem tal-fajl tal-ħanut fiżiku"
+
+#: price-history/modules/digital-price-list/admin.php:481
+msgid "Placeholders: {outlet_type} {address} {premises_label} {store_number} {date} (dd.mm.yyyy) {time} (HH:MM) {sequence} {timestamp} {store_name}. Values are used exactly as entered. Leave empty for the automatic default."
+msgstr "Placeholders: {outlet_type} {address} {premises_label} {store_number} {date} (dd.mm.yyyy) {time} (HH:MM) {sequence} {timestamp} {store_name}. Il-valuri jintużaw eżattament kif iddaħħlu. Ħallih vojt għall-awtomatiku predefinit."

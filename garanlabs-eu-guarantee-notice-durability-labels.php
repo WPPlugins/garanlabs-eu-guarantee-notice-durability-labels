@@ -2,7 +2,7 @@
 /**
  * Plugin Name: EU Consumer Rights for WooCommerce – Guarantee Notice, GARAN Label, Withdrawal Button, Right to Repair, Omnibus Price & GPSR
  * Description: Add the official EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label to WooCommerce — product pages, checkout, and order emails, in 24 EU languages — plus an EU order withdrawal button (Directive (EU) 2023/2673) and price history with the EU Omnibus 30-day lowest price, GPSR product safety information (Regulation (EU) 2023/988), and right-to-repair defect claims (Directive (EU) 2024/1799). Also works without WooCommerce via shortcodes and blocks.
- * Version: 2.1.0
+ * Version: 2.2.0
  * Author: GARAN Labs
  * License: GPLv3 or later
  * License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -14,7 +14,7 @@
 
 if (!defined('ABSPATH')) exit;
 
-define('EGGL_VERSION', '2.1.0');
+define('EGGL_VERSION', '2.2.0');
 define('EGGL_FILE', __FILE__);
 define('EGGL_PATH', plugin_dir_path(__FILE__));
 define('EGGL_URL', plugin_dir_url(__FILE__));

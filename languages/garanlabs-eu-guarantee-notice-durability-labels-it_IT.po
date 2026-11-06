@@ -5503,3 +5503,133 @@ msgstr "Apri il reclamo"
 msgctxt "repair page title"
 msgid "Report a defect"
 msgstr "Segnala un difetto"
+
+#: price-history/modules/digital-price-list/generator.php:425
+msgid "Could not continue writing a physical store price list file."
+msgstr "Impossibile continuare a scrivere un file del listino prezzi di un negozio fisico."
+
+#. translators: 1: physical store premises label, e.g. P-01; 2: the error message.
+#: price-history/modules/digital-price-list/generator.php:515
+#, php-format
+msgid "Store %1$s: %2$s"
+msgstr "Negozio %1$s: %2$s"
+
+#: price-history/modules/digital-price-list/router.php:198
+#: price-history/modules/digital-price-list/admin.php:445
+msgid "Physical Stores"
+msgstr "Negozi fisici"
+
+#. translators: %s: the physical store's address or premises label.
+#: price-history/modules/digital-price-list/admin.php:83
+#, php-format
+msgid "Physical store \"%s\" is missing its address, premises label or store number, so no price list will be generated for it until these are filled in."
+msgstr "Al negozio fisico «%s» mancano l'indirizzo, l'identificativo dei locali commerciali o il numero del negozio, quindi non verrà generato alcun listino prezzi finché questi dati non saranno compilati."
+
+#: price-history/modules/digital-price-list/admin.php:116
+msgid "Digital Price List is disabled. Tick \"Enable\" at the top and save changes before generating — nothing is generated or published while it is off."
+msgstr "Il Listino prezzi digitale è disattivato. Spunta «Attiva» in alto e salva le modifiche prima di generare — finché è disattivato non viene generato né pubblicato nulla."
+
+#. translators: 1: store premises label, e.g. P-01; 2: store address.
+#: price-history/modules/digital-price-list/admin.php:137
+#, php-format
+msgid "Store %1$s (%2$s):"
+msgstr "Negozio %1$s (%2$s):"
+
+#: price-history/modules/digital-price-list/admin.php:142
+msgid "incomplete — fill in address, premises label and store number"
+msgstr "incompleto — compila indirizzo, identificativo dei locali commerciali e numero del negozio"
+
+#. translators: %s: number of rows.
+#: price-history/modules/digital-price-list/admin.php:145
+#, php-format
+msgid "(%s rows)"
+msgstr "(%s righe)"
+
+#: price-history/modules/digital-price-list/admin.php:147
+msgid "not generated yet"
+msgstr "non ancora generato"
+
+#: price-history/modules/digital-price-list/admin.php:212
+msgid "Store Type"
+msgstr "Tipo di negozio"
+
+#: price-history/modules/digital-price-list/admin.php:213
+msgid "Store Address"
+msgstr "Indirizzo del negozio"
+
+#: price-history/modules/digital-price-list/admin.php:214
+msgid "Business Premises Label"
+msgstr "Identificativo dei locali commerciali"
+
+#: price-history/modules/digital-price-list/admin.php:215
+msgid "Store Number"
+msgstr "Numero del negozio"
+
+#: price-history/modules/digital-price-list/admin.php:218
+msgid "All price list products"
+msgstr "Tutti i prodotti del listino prezzi"
+
+#: price-history/modules/digital-price-list/admin.php:219
+msgid "Only the selected categories, tags and products"
+msgstr "Solo le categorie, i tag e i prodotti selezionati"
+
+#: price-history/modules/digital-price-list/admin.php:220
+msgid "All products except the selected categories, tags and products"
+msgstr "Tutti i prodotti tranne le categorie, i tag e i prodotti selezionati"
+
+#: price-history/modules/digital-price-list/admin.php:232
+#: price-history/modules/digital-price-list/admin.php:233
+msgid "Product Selection"
+msgstr "Selezione prodotti"
+
+#: price-history/modules/digital-price-list/admin.php:247
+msgid "Categories"
+msgstr "Categorie"
+
+#: price-history/modules/digital-price-list/admin.php:248
+msgid "Search categories…"
+msgstr "Cerca categorie…"
+
+#: price-history/modules/digital-price-list/admin.php:253
+msgid "Subcategories are included automatically."
+msgstr "Le sottocategorie sono incluse automaticamente."
+
+#: price-history/modules/digital-price-list/admin.php:256
+msgid "Tags"
+msgstr "Tag"
+
+#: price-history/modules/digital-price-list/admin.php:257
+msgid "Search tags…"
+msgstr "Cerca tag…"
+
+#: price-history/modules/digital-price-list/admin.php:272
+msgid "A variable product covers all of its variations; pick single variations to narrow it down."
+msgstr "Un prodotto variabile comprende tutte le sue varianti; scegli singole varianti per restringere la selezione."
+
+#: price-history/modules/digital-price-list/admin.php:279
+msgid "Remove store"
+msgstr "Rimuovi negozio"
+
+#: price-history/modules/digital-price-list/admin.php:339
+msgid "No physical stores yet. Only the webshop price list is generated."
+msgstr "Ancora nessun negozio fisico. Viene generato solo il listino prezzi del negozio online."
+
+#: price-history/modules/digital-price-list/admin.php:342
+msgid "Add Physical Store"
+msgstr "Aggiungi negozio fisico"
+
+#: price-history/modules/digital-price-list/admin.php:343
+msgid "Save changes, then use Generate Now (or wait for the next scheduled run) to create the store price lists."
+msgstr "Salva le modifiche, poi usa «Genera ora» (o attendi la prossima esecuzione pianificata) per creare i listini prezzi dei negozi."
+
+#: price-history/modules/digital-price-list/admin.php:446
+msgid "Each physical store gets its own copy of the price list on every generation, named in the required format, e.g. prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv."
+msgstr "Ogni negozio fisico riceve una propria copia del listino prezzi a ogni generazione, denominata nel formato richiesto, ad es. prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv."
+
+#: price-history/modules/digital-price-list/admin.php:479
+msgid "Physical Store File Name Pattern"
+msgstr "Schema del nome file dei negozi fisici"
+
+#: price-history/modules/digital-price-list/admin.php:481
+msgid "Placeholders: {outlet_type} {address} {premises_label} {store_number} {date} (dd.mm.yyyy) {time} (HH:MM) {sequence} {timestamp} {store_name}. Values are used exactly as entered. Leave empty for the automatic default."
+msgstr "Segnaposto: {outlet_type} {address} {premises_label} {store_number} {date} (dd.mm.yyyy) {time} (HH:MM) {sequence} {timestamp} {store_name}. I valori vengono usati esattamente come inseriti. Lascia vuoto per il valore predefinito automatico."

@@ -5457,3 +5457,133 @@ msgstr "Atvērt pretenziju"
 msgctxt "repair page title"
 msgid "Report a defect"
 msgstr "Ziņot par defektu"
+
+#: price-history/modules/digital-price-list/generator.php:425
+msgid "Could not continue writing a physical store price list file."
+msgstr "Neizdevās turpināt fiziskā veikala cenrāža faila rakstīšanu."
+
+#. translators: 1: physical store premises label, e.g. P-01; 2: the error message.
+#: price-history/modules/digital-price-list/generator.php:515
+#, php-format
+msgid "Store %1$s: %2$s"
+msgstr "Veikals %1$s: %2$s"
+
+#: price-history/modules/digital-price-list/router.php:198
+#: price-history/modules/digital-price-list/admin.php:445
+msgid "Physical Stores"
+msgstr "Fiziskie veikali"
+
+#. translators: %s: the physical store's address or premises label.
+#: price-history/modules/digital-price-list/admin.php:83
+#, php-format
+msgid "Physical store \"%s\" is missing its address, premises label or store number, so no price list will be generated for it until these are filled in."
+msgstr "Fiziskajam veikalam \"%s\" trūkst adreses, telpu apzīmējuma vai veikala numura, tāpēc tam netiks ģenerēts cenrādis, kamēr šie lauki nebūs aizpildīti."
+
+#: price-history/modules/digital-price-list/admin.php:116
+msgid "Digital Price List is disabled. Tick \"Enable\" at the top and save changes before generating — nothing is generated or published while it is off."
+msgstr "Digitālais cenrādis ir atspējots. Augšpusē atzīmējiet \"Iespējot\" un saglabājiet izmaiņas pirms ģenerēšanas — kamēr tas ir izslēgts, nekas netiek ģenerēts vai publicēts."
+
+#. translators: 1: store premises label, e.g. P-01; 2: store address.
+#: price-history/modules/digital-price-list/admin.php:137
+#, php-format
+msgid "Store %1$s (%2$s):"
+msgstr "Veikals %1$s (%2$s):"
+
+#: price-history/modules/digital-price-list/admin.php:142
+msgid "incomplete — fill in address, premises label and store number"
+msgstr "nepilnīgs — aizpildiet adresi, telpu apzīmējumu un veikala numuru"
+
+#. translators: %s: number of rows.
+#: price-history/modules/digital-price-list/admin.php:145
+#, php-format
+msgid "(%s rows)"
+msgstr "(%s rindas)"
+
+#: price-history/modules/digital-price-list/admin.php:147
+msgid "not generated yet"
+msgstr "vēl nav ģenerēts"
+
+#: price-history/modules/digital-price-list/admin.php:212
+msgid "Store Type"
+msgstr "Veikala veids"
+
+#: price-history/modules/digital-price-list/admin.php:213
+msgid "Store Address"
+msgstr "Veikala adrese"
+
+#: price-history/modules/digital-price-list/admin.php:214
+msgid "Business Premises Label"
+msgstr "Komercdarbības telpu apzīmējums"
+
+#: price-history/modules/digital-price-list/admin.php:215
+msgid "Store Number"
+msgstr "Veikala numurs"
+
+#: price-history/modules/digital-price-list/admin.php:218
+msgid "All price list products"
+msgstr "Visi cenrāža produkti"
+
+#: price-history/modules/digital-price-list/admin.php:219
+msgid "Only the selected categories, tags and products"
+msgstr "Tikai atlasītās kategorijas, birkas un produkti"
+
+#: price-history/modules/digital-price-list/admin.php:220
+msgid "All products except the selected categories, tags and products"
+msgstr "Visi produkti, izņemot atlasītās kategorijas, birkas un produktus"
+
+#: price-history/modules/digital-price-list/admin.php:232
+#: price-history/modules/digital-price-list/admin.php:233
+msgid "Product Selection"
+msgstr "Produktu atlase"
+
+#: price-history/modules/digital-price-list/admin.php:247
+msgid "Categories"
+msgstr "Kategorijas"
+
+#: price-history/modules/digital-price-list/admin.php:248
+msgid "Search categories…"
+msgstr "Meklēt kategorijas…"
+
+#: price-history/modules/digital-price-list/admin.php:253
+msgid "Subcategories are included automatically."
+msgstr "Apakškategorijas tiek iekļautas automātiski."
+
+#: price-history/modules/digital-price-list/admin.php:256
+msgid "Tags"
+msgstr "Birkas"
+
+#: price-history/modules/digital-price-list/admin.php:257
+msgid "Search tags…"
+msgstr "Meklēt birkas…"
+
+#: price-history/modules/digital-price-list/admin.php:272
+msgid "A variable product covers all of its variations; pick single variations to narrow it down."
+msgstr "Mainīgs produkts ietver visus savus variantus; lai sašaurinātu atlasi, izvēlieties atsevišķus variantus."
+
+#: price-history/modules/digital-price-list/admin.php:279
+msgid "Remove store"
+msgstr "Noņemt veikalu"
+
+#: price-history/modules/digital-price-list/admin.php:339
+msgid "No physical stores yet. Only the webshop price list is generated."
+msgstr "Vēl nav fizisko veikalu. Tiek ģenerēts tikai interneta veikala cenrādis."
+
+#: price-history/modules/digital-price-list/admin.php:342
+msgid "Add Physical Store"
+msgstr "Pievienot fizisko veikalu"
+
+#: price-history/modules/digital-price-list/admin.php:343
+msgid "Save changes, then use Generate Now (or wait for the next scheduled run) to create the store price lists."
+msgstr "Saglabājiet izmaiņas un pēc tam izmantojiet Ģenerēt tagad (vai gaidiet nākamo ieplānoto palaišanu), lai izveidotu veikalu cenrāžus."
+
+#: price-history/modules/digital-price-list/admin.php:446
+msgid "Each physical store gets its own copy of the price list on every generation, named in the required format, e.g. prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv."
+msgstr "Katrs fiziskais veikals katrā ģenerēšanas reizē saņem savu cenrāža kopiju, kas nosaukta prasītajā formātā, piem., prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv."
+
+#: price-history/modules/digital-price-list/admin.php:479
+msgid "Physical Store File Name Pattern"
+msgstr "Fiziskā veikala faila nosaukuma veidne"
+
+#: price-history/modules/digital-price-list/admin.php:481
+msgid "Placeholders: {outlet_type} {address} {premises_label} {store_number} {date} (dd.mm.yyyy) {time} (HH:MM) {sequence} {timestamp} {store_name}. Values are used exactly as entered. Leave empty for the automatic default."
+msgstr "Aizstājēji: {outlet_type} {address} {premises_label} {store_number} {date} (dd.mm.yyyy) {time} (HH:MM) {sequence} {timestamp} {store_name}. Vērtības tiek izmantotas tieši tā, kā ievadītas. Atstājiet tukšu, lai izmantotu automātisko noklusējumu."
