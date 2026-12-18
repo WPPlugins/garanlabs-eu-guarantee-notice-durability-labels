@@ -95,7 +95,7 @@ class Settings {
         echo '<div class="wrap eggl-settings eggl-ph-settings eggl-ph-plugin-settings-page" data-id="eggl_ph">';
         echo '<div class="eggl-page-header">';
         echo '<h1>' . esc_html__( 'Price History', 'garanlabs-eu-guarantee-notice-durability-labels' ) . '</h1>';
-        echo '<p class="eggl-lede">' . esc_html__( 'Record every WooCommerce price change and show the EU Omnibus lowest price from the last 30 days, a price history chart, and the anchor price and digital price list required in Croatia. This module is a display helper and does not provide legal advice or guarantee compliance.', 'garanlabs-eu-guarantee-notice-durability-labels' ) . '</p>';
+        echo '<p class="eggl-lede">' . esc_html__( 'Record every WooCommerce price change and show the EU Omnibus lowest price from the last 30 days, a price history chart, and the base price and digital price list required in Croatia. This module is a display helper and does not provide legal advice or guarantee compliance.', 'garanlabs-eu-guarantee-notice-durability-labels' ) . '</p>';
         echo '</div>';
         // options.php records a "Settings saved." notice on every save.
         settings_errors();

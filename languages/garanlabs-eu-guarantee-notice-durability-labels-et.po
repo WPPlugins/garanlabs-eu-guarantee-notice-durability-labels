@@ -1662,11 +1662,7 @@ msgstr ""
 "vahekaardil „Toote hinnaajalugu”."
 
 #: price-history/admin/settings.php:98
-msgid ""
-"Record every WooCommerce price change and show the EU Omnibus lowest price "
-"from the last 30 days, a price history chart, and the anchor price and "
-"digital price list required in Croatia. This module is a display helper and "
-"does not provide legal advice or guarantee compliance."
+msgid "Record every WooCommerce price change and show the EU Omnibus lowest price from the last 30 days, a price history chart, and the base price and digital price list required in Croatia. This module is a display helper and does not provide legal advice or guarantee compliance."
 msgstr ""
 "Salvesta iga WooCommerce'i hinnamuutus ja kuva ELi Omnibus-direktiivi kohane "
 "viimase 30 päeva madalaim hind, hinnaajaloo graafik ning Horvaatias nõutav "
@@ -1696,14 +1692,7 @@ msgstr ""
 "paketti."
 
 #: price-history/modules/anchor-price/admin.php:32
-msgid ""
-"Under the regulations currently in force in Croatia, traders must display an "
-"additional reference price alongside the current price. For most products, "
-"this is the regular price applicable on September 10, 2026, while certain "
-"previously regulated product categories retain the May 2, 2025 reference "
-"date. The Anchor Price module helps you store and display this reference "
-"price and its applicable date.<br><br><em>This information is provided for "
-"general guidance only and does not constitute legal advice.</em>"
+msgid "Under the regulations currently in force in Croatia, traders must display a base price alongside the current price. For most products, this is the regular price applicable on September 10, 2026, while certain previously regulated product categories retain the May 2, 2025 reference date. The Base Price module helps you store and display this base price and its applicable date.<br><br><em>This information is provided for general guidance only and does not constitute legal advice.</em>"
 msgstr ""
 "Horvaatias praegu kehtivate eeskirjade kohaselt peavad kauplejad kuvama "
 "praeguse hinna kõrval täiendava võrdlushinna. Enamiku toodete puhul on see "
@@ -1717,22 +1706,20 @@ msgstr ""
 #: price-history/modules/anchor-price/compliance.php:22
 #: price-history/modules/anchor-price/compliance.php:25
 #: price-history/modules/anchor-price/edit-product.php:86
-msgid "Anchor Price"
+msgid "Base Price"
 msgstr "Ankurhind"
 
 #: price-history/modules/anchor-price/admin.php:72
 #: price-history/modules/anchor-price/compliance.php:24
-msgid "Anchor Date"
+msgid "Reference Date"
 msgstr "Ankurkuupäev"
 
 #: price-history/modules/anchor-price/admin.php:78
-msgid "Anchor Price Message"
+msgid "Base Price Message"
 msgstr "Ankurhinna teade"
 
 #: price-history/modules/anchor-price/admin.php:81
-msgid ""
-"Use {date} and {price} for the individual product’s saved anchor date and "
-"price."
+msgid "Use {date} and {price} for the individual product’s saved reference date and base price."
 msgstr ""
 "Kasuta {date} ja {price} üksiku toote salvestatud ankurkuupäeva ja -hinna "
 "jaoks."
@@ -1754,7 +1741,7 @@ msgid "Click to edit"
 msgstr "Klõpsa muutmiseks"
 
 #: price-history/modules/anchor-price/edit-product.php:56
-msgid "Anchor Price Date"
+msgid "Base Price Date"
 msgstr "Ankurhinna kuupäev"
 
 #: price-history/modules/anchor-price/edit-product.php:68
@@ -1762,9 +1749,7 @@ msgid "Custom Date"
 msgstr "Kohandatud kuupäev"
 
 #: price-history/modules/anchor-price/edit-product.php:89
-msgid ""
-"Enter a date and price, including zero. Clear both fields to remove the "
-"anchor price."
+msgid "Enter a date and price, including zero. Clear both fields to remove the base price."
 msgstr ""
 "Sisesta kuupäev ja hind (ka null sobib). Ankurhinna eemaldamiseks tühjenda "
 "mõlemad väljad."
@@ -1774,11 +1759,11 @@ msgid "Custom date…"
 msgstr "Kohandatud kuupäev…"
 
 #: price-history/modules/anchor-price/edit-product.php:149
-msgid "Enter an anchor date and price."
+msgid "Enter a reference date and base price."
 msgstr "Sisesta ankurkuupäev ja -hind."
 
 #: price-history/modules/anchor-price/helper.php:30
-msgid "Enter a valid anchor date."
+msgid "Enter a valid reference date."
 msgstr "Sisesta kehtiv ankurkuupäev."
 
 #: price-history/modules/anchor-price/helper.php:44
@@ -1790,11 +1775,11 @@ msgid "Price on {date}: {price}"
 msgstr "Hind {date}: {price}"
 
 #: price-history/modules/anchor-price/helper.php:76
-msgid "Enter an Anchor Price message."
+msgid "Enter a Base Price message."
 msgstr "Sisesta ankurhinna teade."
 
 #: price-history/modules/anchor-price/helper.php:148
-msgid "Anchor prices belong to simple products or individual variations."
+msgid "Base prices belong to simple products or individual variations."
 msgstr ""
 "Ankurhinnad kuuluvad lihtsatele toodetele või üksikutele variatsioonidele."
 
@@ -2652,15 +2637,13 @@ msgid "Nothing to edit yet"
 msgstr "Veel pole midagi muuta"
 
 #: price-history/modules/price-compliance-manager/editor.php:363
-msgid ""
-"This screen edits anchor prices in bulk. Enable Anchor Price first, then "
-"come back here."
+msgid "This screen edits base prices in bulk. Enable Base Price first, then come back here."
 msgstr ""
 "Selles vaates muudetakse ankurhindu hulgi. Lülita esmalt sisse Ankurhind ja "
 "tule siis siia tagasi."
 
 #: price-history/modules/price-compliance-manager/editor.php:364
-msgid "Go to Anchor Price settings"
+msgid "Go to Base Price settings"
 msgstr "Ava ankurhinna seaded"
 
 #: price-history/modules/price-compliance-manager/editor.php:377

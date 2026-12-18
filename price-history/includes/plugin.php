@@ -19,6 +19,8 @@ use EGGL\PriceHistory\Modules\DigitalPriceList\DPL_Admin;
 use EGGL\PriceHistory\Modules\DigitalPriceList\Generator;
 use EGGL\PriceHistory\Modules\DigitalPriceList\Router;
 use EGGL\PriceHistory\Modules\DigitalPriceList\REST_Controller;
+use EGGL\PriceHistory\Modules\DigitalPriceList\Unit_Price;
+use EGGL\PriceHistory\Modules\DigitalPriceList\External_Source;
 use EGGL\PriceHistory\Modules\PriceComplianceManager\PCM_Admin;
 if ( !defined( 'ABSPATH' ) ) {
     exit;
@@ -74,6 +76,8 @@ class PPH_Plugin {
         // Digital Price List
         require_once plugin_dir_path( dirname( __FILE__ ) ) . 'modules/digital-price-list/helper.php';
         require_once plugin_dir_path( dirname( __FILE__ ) ) . 'modules/digital-price-list/mapper.php';
+        require_once plugin_dir_path( dirname( __FILE__ ) ) . 'modules/digital-price-list/unit-price.php';
+        require_once plugin_dir_path( dirname( __FILE__ ) ) . 'modules/digital-price-list/external.php';
         require_once plugin_dir_path( dirname( __FILE__ ) ) . 'modules/digital-price-list/generator.php';
         require_once plugin_dir_path( dirname( __FILE__ ) ) . 'modules/digital-price-list/router.php';
         require_once plugin_dir_path( dirname( __FILE__ ) ) . 'modules/digital-price-list/rest.php';
@@ -122,6 +126,8 @@ class PPH_Plugin {
         new Generator();
         new Router();
         new REST_Controller();
+        new Unit_Price();
+        new External_Source();
     }
 
     private function price_compliance_manager_module() {

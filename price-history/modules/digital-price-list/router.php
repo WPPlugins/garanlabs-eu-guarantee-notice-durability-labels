@@ -234,7 +234,9 @@ h3{font-size:1rem;margin:1.5rem 0 .25rem}
                 self::fail();
             }
             if ($mode === 'store_current') {
-                $filename = Helper::status()['stores'][$store_id]['filename'] ?? '';
+                $filename = Helper::get_store($store_id)['source'] === 'external'
+                    ? External_Source::status($store_id)['filename']
+                    : (Helper::status()['stores'][$store_id]['filename'] ?? '');
                 self::serve_file(Helper::store_dir($store_id) . '/current.csv', $filename !== '' ? $filename : 'current.csv');
             } else {
                 self::serve_store_archive($store_id, get_query_var('eggl_ph_dpl_file'));

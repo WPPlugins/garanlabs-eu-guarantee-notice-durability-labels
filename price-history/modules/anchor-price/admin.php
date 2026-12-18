@@ -29,7 +29,7 @@ class AP_Admin
 
             echo '<p>';
 
-            echo wp_kses_post(__("Under the regulations currently in force in Croatia, traders must display an additional reference price alongside the current price. For most products, this is the regular price applicable on September 10, 2026, while certain previously regulated product categories retain the May 2, 2025 reference date. The Anchor Price module helps you store and display this reference price and its applicable date.<br><br><em>This information is provided for general guidance only and does not constitute legal advice.</em>", 'garanlabs-eu-guarantee-notice-durability-labels'));
+            echo wp_kses_post(__("Under the regulations currently in force in Croatia, traders must display a base price alongside the current price. For most products, this is the regular price applicable on September 10, 2026, while certain previously regulated product categories retain the May 2, 2025 reference date. The Base Price module helps you store and display this base price and its applicable date.<br><br><em>This information is provided for general guidance only and does not constitute legal advice.</em>", 'garanlabs-eu-guarantee-notice-durability-labels'));
 
             echo '</p>';
 
@@ -41,7 +41,7 @@ class AP_Admin
     {
         $sections[] = [
             'id'     => Helper::SETTINGS,
-            'title'  => __('Anchor Price', 'garanlabs-eu-guarantee-notice-durability-labels'),
+            'title'  => __('Base Price', 'garanlabs-eu-guarantee-notice-durability-labels'),
             'parent' => 'eggl_ph_price_compliance'
         ];
         return $sections;
@@ -69,16 +69,16 @@ class AP_Admin
             [
                 'name'    => 'date',
                 'type'    => 'date',
-                'label'   => __('Anchor Date', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                'label'   => __('Reference Date', 'garanlabs-eu-guarantee-notice-durability-labels'),
                 'default' => Helper::defaults('date')
             ],
             [
                 'name'              => 'message',
                 'type'              => 'text',
-                'label'             => __('Anchor Price Message', 'garanlabs-eu-guarantee-notice-durability-labels'),
+                'label'             => __('Base Price Message', 'garanlabs-eu-guarantee-notice-durability-labels'),
                 'default'           => Helper::defaults('message'),
                 'sanitize_callback' => 'sanitize_text_field',
-                'desc'              => __('Use {date} and {price} for the individual product’s saved anchor date and price.', 'garanlabs-eu-guarantee-notice-durability-labels')
+                'desc'              => __('Use {date} and {price} for the individual product’s saved reference date and base price.', 'garanlabs-eu-guarantee-notice-durability-labels')
             ],
             [
                 'name'    => 'show_single',

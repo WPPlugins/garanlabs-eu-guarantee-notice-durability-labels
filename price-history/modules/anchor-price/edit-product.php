@@ -53,7 +53,7 @@ class Edit_Product
         woocommerce_wp_select([
             'id' => 'eggl_ph_anchor_date_choice_' . $id,
             'name' => 'eggl_ph_anchor_data[' . $id . '][date_choice]',
-            'label' => __('Anchor Price Date', 'garanlabs-eu-guarantee-notice-durability-labels'),
+            'label' => __('Base Price Date', 'garanlabs-eu-guarantee-notice-durability-labels'),
             'options' => $options,
             'value' => $selected,
             'wrapper_class' => 'eggl-ph-anchor-date-choice',
@@ -83,10 +83,10 @@ class Edit_Product
         woocommerce_wp_text_input([
             'id' => 'eggl_ph_anchor_price_' . $id,
             'name' => 'eggl_ph_anchor_data[' . $id . '][price]',
-            'label' => __('Anchor Price', 'garanlabs-eu-guarantee-notice-durability-labels'),
+            'label' => __('Base Price', 'garanlabs-eu-guarantee-notice-durability-labels'),
             'data_type' => 'price',
             'value' => Helper::get_price($product) ?? '',
-            'description' => __('Enter a date and price, including zero. Clear both fields to remove the anchor price.', 'garanlabs-eu-guarantee-notice-durability-labels'),
+            'description' => __('Enter a date and price, including zero. Clear both fields to remove the base price.', 'garanlabs-eu-guarantee-notice-durability-labels'),
             'desc_tip' => true,
             'custom_attributes' => $locked ? ['tabindex' => '-1', 'readonly' => 'readonly'] : [],
         ]);
@@ -146,7 +146,7 @@ class Edit_Product
         Resolver::skip_for_request($product);
         $input = $submitted[$id];
         if (!is_array($input) || !is_string($input['date_choice'] ?? null) || !is_string($input['date_custom'] ?? null) || !is_string($input['price'] ?? null)) {
-            \WC_Admin_Meta_Boxes::add_error(esc_html__('Enter an anchor date and price.', 'garanlabs-eu-guarantee-notice-durability-labels'));
+            \WC_Admin_Meta_Boxes::add_error(esc_html__('Enter a reference date and base price.', 'garanlabs-eu-guarantee-notice-durability-labels'));
             return;
         }
         $choice = trim(wp_unslash($input['date_choice']));

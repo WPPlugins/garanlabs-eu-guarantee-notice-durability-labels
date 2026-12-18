@@ -2,9 +2,9 @@
 Contributors: garanlabs
 Tags: legal guarantee, garan, omnibus, gpsr, withdrawal button
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.2.0
+Stable tag: 2.3.0
 Donate link: https://buymeacoffee.com/eugaranlabs
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -192,6 +192,11 @@ Orders with a status you choose under Right to Repair → Settings → Orders th
 13. Withdrawal requests handling area
 
 == Changelog ==
+
+= 2.3.0 =
+* Tested for compatibility with WooCommerce 11.4.1
+* Tested for compatibility with WordPress 7.2
+* Minor Bug Fixes.
 
 = 2.2.0 =
 * New: digital price lists for physical stores (Croatian price rules). Under Price History → Price Compliance → Digital Price List → Physical Stores, add each store with its type, address, business premises label and store number. Every generation creates a separate CSV for each store, named in the required format, e.g. `prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv`.

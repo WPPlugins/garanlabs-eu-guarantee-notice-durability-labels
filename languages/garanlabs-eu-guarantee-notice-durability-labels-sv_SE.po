@@ -1675,11 +1675,7 @@ msgstr ""
 "produktens flik Produktens prishistorik."
 
 #: price-history/admin/settings.php:98
-msgid ""
-"Record every WooCommerce price change and show the EU Omnibus lowest price "
-"from the last 30 days, a price history chart, and the anchor price and "
-"digital price list required in Croatia. This module is a display helper and "
-"does not provide legal advice or guarantee compliance."
+msgid "Record every WooCommerce price change and show the EU Omnibus lowest price from the last 30 days, a price history chart, and the base price and digital price list required in Croatia. This module is a display helper and does not provide legal advice or guarantee compliance."
 msgstr ""
 "Registrera varje prisändring i WooCommerce och visa det lägsta priset under "
 "de senaste 30 dagarna enligt EU:s omnibusdirektiv, ett prishistorikdiagram "
@@ -1710,14 +1706,7 @@ msgstr ""
 "till den."
 
 #: price-history/modules/anchor-price/admin.php:32
-msgid ""
-"Under the regulations currently in force in Croatia, traders must display an "
-"additional reference price alongside the current price. For most products, "
-"this is the regular price applicable on September 10, 2026, while certain "
-"previously regulated product categories retain the May 2, 2025 reference "
-"date. The Anchor Price module helps you store and display this reference "
-"price and its applicable date.<br><br><em>This information is provided for "
-"general guidance only and does not constitute legal advice.</em>"
+msgid "Under the regulations currently in force in Croatia, traders must display a base price alongside the current price. For most products, this is the regular price applicable on September 10, 2026, while certain previously regulated product categories retain the May 2, 2025 reference date. The Base Price module helps you store and display this base price and its applicable date.<br><br><em>This information is provided for general guidance only and does not constitute legal advice.</em>"
 msgstr ""
 "Enligt de regler som för närvarande gäller i Kroatien måste näringsidkare "
 "visa ett ytterligare referenspris bredvid det aktuella priset. För de flesta "
@@ -1731,22 +1720,20 @@ msgstr ""
 #: price-history/modules/anchor-price/compliance.php:22
 #: price-history/modules/anchor-price/compliance.php:25
 #: price-history/modules/anchor-price/edit-product.php:86
-msgid "Anchor Price"
+msgid "Base Price"
 msgstr "Ankarpris"
 
 #: price-history/modules/anchor-price/admin.php:72
 #: price-history/modules/anchor-price/compliance.php:24
-msgid "Anchor Date"
+msgid "Reference Date"
 msgstr "Ankardatum"
 
 #: price-history/modules/anchor-price/admin.php:78
-msgid "Anchor Price Message"
+msgid "Base Price Message"
 msgstr "Meddelande för ankarpris"
 
 #: price-history/modules/anchor-price/admin.php:81
-msgid ""
-"Use {date} and {price} for the individual product’s saved anchor date and "
-"price."
+msgid "Use {date} and {price} for the individual product’s saved reference date and base price."
 msgstr ""
 "Använd {date} och {price} för den enskilda produktens sparade ankardatum och "
 "ankarpris."
@@ -1768,7 +1755,7 @@ msgid "Click to edit"
 msgstr "Klicka för att redigera"
 
 #: price-history/modules/anchor-price/edit-product.php:56
-msgid "Anchor Price Date"
+msgid "Base Price Date"
 msgstr "Ankarprisdatum"
 
 #: price-history/modules/anchor-price/edit-product.php:68
@@ -1776,9 +1763,7 @@ msgid "Custom Date"
 msgstr "Anpassat datum"
 
 #: price-history/modules/anchor-price/edit-product.php:89
-msgid ""
-"Enter a date and price, including zero. Clear both fields to remove the "
-"anchor price."
+msgid "Enter a date and price, including zero. Clear both fields to remove the base price."
 msgstr ""
 "Ange ett datum och ett pris, även noll. Töm båda fälten för att ta bort "
 "ankarpriset."
@@ -1788,11 +1773,11 @@ msgid "Custom date…"
 msgstr "Anpassat datum…"
 
 #: price-history/modules/anchor-price/edit-product.php:149
-msgid "Enter an anchor date and price."
+msgid "Enter a reference date and base price."
 msgstr "Ange ett ankardatum och ett ankarpris."
 
 #: price-history/modules/anchor-price/helper.php:30
-msgid "Enter a valid anchor date."
+msgid "Enter a valid reference date."
 msgstr "Ange ett giltigt ankardatum."
 
 #: price-history/modules/anchor-price/helper.php:44
@@ -1804,11 +1789,11 @@ msgid "Price on {date}: {price}"
 msgstr "Pris den {date}: {price}"
 
 #: price-history/modules/anchor-price/helper.php:76
-msgid "Enter an Anchor Price message."
+msgid "Enter a Base Price message."
 msgstr "Ange ett meddelande för ankarpris."
 
 #: price-history/modules/anchor-price/helper.php:148
-msgid "Anchor prices belong to simple products or individual variations."
+msgid "Base prices belong to simple products or individual variations."
 msgstr "Ankarpriser hör till enkla produkter eller enskilda variationer."
 
 #: price-history/modules/chart/admin.php:32
@@ -2679,15 +2664,13 @@ msgid "Nothing to edit yet"
 msgstr "Inget att redigera ännu"
 
 #: price-history/modules/price-compliance-manager/editor.php:363
-msgid ""
-"This screen edits anchor prices in bulk. Enable Anchor Price first, then "
-"come back here."
+msgid "This screen edits base prices in bulk. Enable Base Price first, then come back here."
 msgstr ""
 "Den här skärmen redigerar ankarpriser i bulk. Aktivera Ankarpris först och "
 "kom sedan tillbaka hit."
 
 #: price-history/modules/price-compliance-manager/editor.php:364
-msgid "Go to Anchor Price settings"
+msgid "Go to Base Price settings"
 msgstr "Gå till inställningarna för Ankarpris"
 
 #: price-history/modules/price-compliance-manager/editor.php:377

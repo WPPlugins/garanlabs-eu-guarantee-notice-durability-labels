@@ -26,8 +26,10 @@ class Helper
             'enable'           => 0,
             'enable_schedule'  => 1,
             'schedule_time'    => self::DEFAULT_SCHEDULE_TIME,
+            // Extra daily generation times, e.g. "10:30" so a price change synced outside WooCommerce is still published by 11:00.
+            'extra_times'      => '',
             'path'             => self::DEFAULT_PATH,
-            'filename_pattern' => '{outlet_type}_{address}_{outlet_id}_{sequence}_{timestamp}',
+            'filename_pattern' => self::FILENAME_PATTERN,
             // No dedicated WooCommerce "store name" option exists; the site title is the closest reliable source.
             'store_name'       => get_bloginfo('name'),
             'store_address'    => (string) get_option('woocommerce_store_address', ''),
@@ -36,13 +38,110 @@ class Helper
             'outlet_id'        => '1',
             // Physical stores: each gets its own copy of the price list (Croatian rules require one per business premises).
             'stores'                 => [],
-            'store_filename_pattern' => '{outlet_type}_{address}_{premises_label}_{store_number}_{date}_{time}',
+            'store_filename_pattern' => self::STORE_FILENAME_PATTERN,
+            // CSV format (Croatian Pravilnik o načinu objave cjenika proizvoda, in force from 17.11.2026).
+            'filename_underscores' => 0,
+            // One price list for all stores (čl. 6(4)): the webshop list carries ZA_SVA_PRODAJNA_MJESTA instead of store data.
+            'all_stores_list'      => 0,
+            'csv_delimiter'        => ';',
+            // Decimal point by default (89.99); a comma (89,99) matches ERP exports that use one, so all of a trader's files look alike.
+            'csv_decimal'          => '.',
+            'csv_bom'              => 1,
+            'csv_columns'          => '',
+            'oib'                  => '',
+            'price_list_type'      => 'roba',
+            'ean_meta_key'         => '',
+            'regenerate_on_change' => 1,
+            // Unit price (price per unit of measure): see Unit_Price for the resolution order.
+            'unit_source'          => 'auto',
+            'unit_meta_unit'       => '',
+            'unit_meta_quantity'   => '',
+            'unit_meta_price'      => '',
+            'unit_ratio'           => '1',
+            // Off by default: product weight is usually the shipping weight, not the unit-price quantity.
+            'unit_weight_fallback' => 0,
+            // Unit column only, when no unit-price source has a unit: a product meta key (e.g. a theme's
+            // unit of measurement field), then a fixed default such as "kom". The unit price is unaffected.
+            'unit_fallback_meta'    => '',
+            'unit_fallback_default' => '',
+            // External (ERP) store price lists: see External_Source.
+            'external_required_columns' => '',
+            'external_deadline'         => '08:00',
+            'external_alert_email'      => '',
         ];
 
         return $options[$option_name] ?? '';
     }
 
     const STORE_SCOPES = ['all', 'include', 'exclude'];
+    const PRICE_LIST_TYPES = ['roba', 'usluge'];
+    const DELIMITERS = [';', ','];
+    const DECIMALS = ['.', ','];
+    // Default file names follow Pravilnik o načinu objave cjenika proizvoda (NN 132/2026) čl. 6(3): OIB, store
+    // type, address, premises label, goods/services, storage number, YYYYMMDD_HHMM. A saved earlier default
+    // (listed below) is migrated to the current one; a custom pattern is kept as typed.
+    // "Broj pohrane" is the storage (version) number, so stores use the same incrementing {sequence} as the
+    // webshop; the store itself is already identified by its address and premises label.
+    const STORE_FILENAME_PATTERN = '{oib}_{outlet_type}_{address}_{premises_label}_{price_list_type}_{sequence}_{timestamp_hr}';
+    const FILENAME_PATTERN = '{oib}_{outlet_type}_{address}_{outlet_id}_{price_list_type}_{sequence}_{timestamp_hr}';
+    // Čl. 6(4): a single price list for all stores uses this text in place of the store data.
+    const ALL_STORES_LABEL = 'ZA_SVA_PRODAJNA_MJESTA';
+    const ALL_STORES_FILENAME_PATTERN = '{oib}_{za_sva}_{price_list_type}_{sequence}_{timestamp_hr}';
+    const OLD_FILENAME_PATTERNS = [
+        '{outlet_type}_{address}_{outlet_id}_{sequence}_{timestamp}',
+        '{outlet_type}_{address}_{outlet_id}_{sequence}_{timestamp_hr}',
+    ];
+    const OLD_STORE_FILENAME_PATTERNS = [
+        // Its {time} ':' is blocked in URLs by many firewalls.
+        '{outlet_type}_{address}_{premises_label}_{store_number}_{date}_{time}',
+        '{outlet_type}_{address}_{premises_label}_{store_number}_{timestamp_hr}',
+        // 2.2.5 default: used the fixed store number as the storage number.
+        '{oib}_{outlet_type}_{address}_{premises_label}_{price_list_type}_{store_number}_{timestamp_hr}',
+    ];
+
+    /** Default CSV layout: field => column header, in the order of the goods price list items (Pravilnik čl. 3). */
+    public static function default_csv_columns()
+    {
+        return [
+            'product_name'      => 'Naziv robe',
+            'product_code'      => 'Šifra robe',
+            'brand'             => 'Robna marka',
+            'net_quantity'      => 'Neto količina',
+            'unit'              => 'Jedinica mjere',
+            'retail_price'      => 'MPC',
+            'special_sale_name' => 'Naziv posebnog oblika prodaje',
+            'unit_price'        => 'CJM',
+            'barcode'           => 'Barkod',
+            'ean'               => 'EAN',
+            'base_price'        => 'Bazna cijena',
+        ];
+    }
+
+    /** "field = Header" lines → [field => header]; unknown fields are dropped; nothing valid → the default layout. */
+    public static function parse_csv_columns($value)
+    {
+        $columns = [];
+        foreach (preg_split('/\r\n|\r|\n/', (string) $value) as $line) {
+            if (!preg_match('/^\s*([a-z_]+)\s*(?:=|\|)\s*(.*?)\s*$/u', $line, $m) || !in_array($m[1], Product_Mapper::FIELDS, true)) {
+                continue;
+            }
+            $columns[$m[1]] = $m[2] !== '' ? sanitize_text_field($m[2]) : $m[1];
+        }
+        return $columns;
+    }
+
+    public static function csv_columns_text(array $columns)
+    {
+        return implode("\n", array_map(static fn($field, $header) => $field . ' = ' . $header, array_keys($columns), $columns));
+    }
+
+    /** The CSV layout in use: [field => header]. */
+    public static function csv_columns()
+    {
+        $columns = self::parse_csv_columns(self::settings()['csv_columns']);
+        return apply_filters('eggl_ph_dpl_csv_layout', $columns ?: self::default_csv_columns());
+    }
+    const STORE_SOURCES = ['generated', 'external'];
     const DEFAULT_STORE_TYPE = 'prodavaonica';
 
     /**
@@ -62,6 +161,10 @@ class Helper
                 continue;
             }
             $scope = $store['scope'] ?? 'all';
+            $source = $store['source'] ?? 'generated';
+            $remote_url = trim((string) ($store['remote_url'] ?? ''));
+            $remote_url = $remote_url !== '' && preg_match('#^https?://#i', $remote_url) ? esc_url_raw($remote_url, ['http', 'https']) : '';
+            $type = $store['price_list_type'] ?? 'roba';
             $entry = [
                 'id'             => self::store_id_slug($store['id'] ?? ''),
                 'outlet_type'    => sanitize_text_field($store['outlet_type'] ?? self::DEFAULT_STORE_TYPE),
@@ -72,6 +175,11 @@ class Helper
                 'categories'     => self::id_list($store['categories'] ?? []),
                 'tags'           => self::id_list($store['tags'] ?? []),
                 'products'       => self::id_list($store['products'] ?? []),
+                'source'         => in_array($source, self::STORE_SOURCES, true) ? $source : 'generated',
+                'remote_url'     => $remote_url,
+                'price_list_type' => in_array($type, self::PRICE_LIST_TYPES, true) ? $type : 'roba',
+                // Overrides the global External File Required Columns for this store (e.g. a café's services list).
+                'required_columns' => sanitize_text_field($store['required_columns'] ?? ''),
             ];
             // A blank row (added in the form and left empty) is dropped; anything partially filled is kept so no input is lost.
             if ($entry['address'] === '' && $entry['premises_label'] === '' && $entry['store_number'] === '') {
@@ -114,6 +222,52 @@ class Helper
         return $normalized;
     }
 
+    /** "10:30, 9:00 14:00" → ['09:00', '10:30', '14:00']; invalid entries and the main schedule time are dropped. */
+    public static function parse_times($value, $exclude = '')
+    {
+        $times = [];
+        foreach (preg_split('/[\s,;]+/', (string) $value) as $time) {
+            if (preg_match('/^([01]?\d|2[0-3]):([0-5]\d)$/D', $time, $m)) {
+                $times[] = sprintf('%02d:%02d', $m[1], $m[2]);
+            }
+        }
+        $times = array_values(array_diff(array_unique($times), [$exclude]));
+        sort($times);
+        return array_slice($times, 0, 12);
+    }
+
+    /** Replaces a stored earlier default file name pattern with the current default; custom patterns are untouched. */
+    public static function migrate_patterns($value)
+    {
+        if (is_array($value)) {
+            if (isset($value['filename_pattern']) && in_array($value['filename_pattern'], self::OLD_FILENAME_PATTERNS, true)) {
+                $value['filename_pattern'] = self::FILENAME_PATTERN;
+            }
+            if (isset($value['store_filename_pattern']) && in_array($value['store_filename_pattern'], self::OLD_STORE_FILENAME_PATTERNS, true)) {
+                $value['store_filename_pattern'] = self::STORE_FILENAME_PATTERN;
+            }
+        }
+        return $value;
+    }
+
+    private static function webshop_pattern($pattern)
+    {
+        $pattern = sanitize_text_field((string) $pattern);
+        return in_array($pattern, self::OLD_FILENAME_PATTERNS, true) ? self::FILENAME_PATTERN : $pattern;
+    }
+
+    private static function store_pattern($pattern)
+    {
+        $pattern = sanitize_text_field((string) $pattern);
+        return in_array($pattern, self::OLD_STORE_FILENAME_PATTERNS, true) ? self::STORE_FILENAME_PATTERN : $pattern;
+    }
+
+    /** A product meta key as typed by the admin (e.g. _my_unit); whitespace and markup removed. */
+    private static function meta_key($key)
+    {
+        return preg_replace('/\s+/', '', sanitize_text_field((string) $key));
+    }
+
     /** Unique positive integer ids (term or product ids) from a posted list. */
     private static function id_list($ids)
     {
@@ -137,6 +291,12 @@ class Helper
     public static function store_is_complete($store)
     {
         return $store['address'] !== '' && $store['premises_label'] !== '' && $store['store_number'] !== '';
+    }
+
+    /** With one price list for all stores, a store that would get a generated copy is covered by the webshop list instead. */
+    public static function covered_by_all_stores_list($store)
+    {
+        return self::settings()['all_stores_list'] && $store['source'] !== 'external';
     }
 
     /** Configured physical stores keyed by id. */
@@ -172,14 +332,36 @@ class Helper
             'enable'           => !empty($settings['enable']),
             'enable_schedule'  => array_key_exists('enable_schedule', $settings) ? !empty($settings['enable_schedule']) : (bool) self::defaults('enable_schedule'),
             'schedule_time'    => $schedule_time,
+            'extra_times'      => implode(', ', self::parse_times($settings['extra_times'] ?? '', $schedule_time)),
             'path'             => $path,
-            'filename_pattern' => sanitize_text_field($settings['filename_pattern'] ?? self::defaults('filename_pattern')),
+            'filename_pattern' => self::webshop_pattern($settings['filename_pattern'] ?? self::defaults('filename_pattern')),
             'store_name'       => sanitize_text_field($settings['store_name'] ?? self::defaults('store_name')),
             'store_address'    => sanitize_text_field($settings['store_address'] ?? self::defaults('store_address')),
             'outlet_type'      => sanitize_text_field($settings['outlet_type'] ?? self::defaults('outlet_type')),
             'outlet_id'        => sanitize_text_field($settings['outlet_id'] ?? self::defaults('outlet_id')),
             'stores'           => self::normalize_stores($settings['stores'] ?? self::defaults('stores')),
-            'store_filename_pattern' => sanitize_text_field($settings['store_filename_pattern'] ?? self::defaults('store_filename_pattern')),
+            'store_filename_pattern' => self::store_pattern($settings['store_filename_pattern'] ?? self::defaults('store_filename_pattern')),
+            'filename_underscores' => !empty($settings['filename_underscores']),
+            'all_stores_list'      => !empty($settings['all_stores_list']),
+            'csv_delimiter'        => in_array($settings['csv_delimiter'] ?? '', self::DELIMITERS, true) ? $settings['csv_delimiter'] : self::defaults('csv_delimiter'),
+            'csv_decimal'          => in_array($settings['csv_decimal'] ?? '', self::DECIMALS, true) ? $settings['csv_decimal'] : self::defaults('csv_decimal'),
+            'csv_bom'              => array_key_exists('csv_bom', $settings) ? !empty($settings['csv_bom']) : (bool) self::defaults('csv_bom'),
+            'csv_columns'          => self::csv_columns_text(self::parse_csv_columns($settings['csv_columns'] ?? '') ?: self::default_csv_columns()),
+            'oib'                  => preg_replace('/[^0-9A-Za-z]/', '', (string) ($settings['oib'] ?? '')),
+            'price_list_type'      => in_array($settings['price_list_type'] ?? '', self::PRICE_LIST_TYPES, true) ? $settings['price_list_type'] : self::defaults('price_list_type'),
+            'ean_meta_key'         => self::meta_key($settings['ean_meta_key'] ?? ''),
+            'regenerate_on_change' => array_key_exists('regenerate_on_change', $settings) ? !empty($settings['regenerate_on_change']) : (bool) self::defaults('regenerate_on_change'),
+            'unit_source'          => in_array($settings['unit_source'] ?? '', Unit_Price::SOURCES, true) ? $settings['unit_source'] : self::defaults('unit_source'),
+            'unit_meta_unit'       => self::meta_key($settings['unit_meta_unit'] ?? ''),
+            'unit_meta_quantity'   => self::meta_key($settings['unit_meta_quantity'] ?? ''),
+            'unit_meta_price'      => self::meta_key($settings['unit_meta_price'] ?? ''),
+            'unit_ratio'           => Unit_Price::number($settings['unit_ratio'] ?? '') ?? (float) self::defaults('unit_ratio'),
+            'unit_weight_fallback' => !empty($settings['unit_weight_fallback']),
+            'unit_fallback_meta'    => self::meta_key($settings['unit_fallback_meta'] ?? ''),
+            'unit_fallback_default' => sanitize_text_field($settings['unit_fallback_default'] ?? ''),
+            'external_required_columns' => implode(', ', External_Source::parse_columns($settings['external_required_columns'] ?? '')),
+            'external_deadline'         => is_string($settings['external_deadline'] ?? null) && preg_match('/^([01]\d|2[0-3]):[0-5]\d$/D', $settings['external_deadline']) ? $settings['external_deadline'] : self::defaults('external_deadline'),
+            'external_alert_email'      => implode(', ', array_filter(array_map('sanitize_email', array_map('trim', explode(',', (string) ($settings['external_alert_email'] ?? '')))), 'is_email')),
         ];
     }
 
@@ -260,7 +442,12 @@ class Helper
 
     public static function get_filename_pattern()
     {
-        $pattern = self::settings()['filename_pattern'];
+        $settings = self::settings();
+        $pattern = $settings['filename_pattern'];
+        // The default (or empty) pattern switches to the all-stores name; a custom pattern is kept as typed.
+        if ($settings['all_stores_list'] && ($pattern === '' || $pattern === self::FILENAME_PATTERN)) {
+            return self::ALL_STORES_FILENAME_PATTERN;
+        }
         return $pattern !== '' ? $pattern : self::defaults('filename_pattern');
     }
 
@@ -285,18 +472,29 @@ class Helper
             '{outlet_id}' => self::slug($store['outlet_id']),
             '{sequence}' => str_pad((string) max(1, (int) $sequence), 3, '0', STR_PAD_LEFT),
             '{timestamp}' => $timestamp,
+            // YYYYMMDD_HHMM, the format required by the 2026 Croatian ordinance.
+            '{timestamp_hr}' => self::timestamp_hr($timestamp),
+            '{oib}' => self::slug(self::settings()['oib']),
+            '{price_list_type}' => self::settings()['price_list_type'],
+            '{za_sva}' => self::ALL_STORES_LABEL,
         ];
 
         $name = strtr(self::get_filename_pattern(), $replacements);
         // Collapse the empty placeholders' leftover separators (e.g. missing outlet_type between two underscores).
         $name = trim(preg_replace('/[_\-]{2,}/', '_', $name), '_-');
         $name = sanitize_file_name($name);
-        if ($name === '' || strpos($name, $timestamp) === false) {
+        if ($name === '' || (strpos($name, $timestamp) === false && strpos($name, self::timestamp_hr($timestamp)) === false)) {
             // A custom pattern that dropped {timestamp} would risk archive collisions; guarantee uniqueness anyway.
             $name = ($name !== '' ? $name . '-' : '') . $timestamp;
         }
 
         return $name . '.csv';
+    }
+
+    /** "20261116-210326" (Ymd-His) → "20261116_2103". */
+    private static function timestamp_hr($timestamp)
+    {
+        return preg_match('/^(\d{8})-(\d{4})/', (string) $timestamp, $m) ? $m[1] . '_' . $m[2] : (string) $timestamp;
     }
 
     /**
@@ -317,7 +515,7 @@ class Helper
     }
 
     /**
-     * Croatian physical-store file name, e.g. "prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv".
+     * Croatian physical-store file name, e.g. "prodavaonica_Ilica 150 Zagreb_P-01_104_20261001_0745.csv".
      * Unlike build_filename() (webshop), values are not slugged: the required format uses the address
      * as written plus a dd.mm.yyyy date and HH:MM time.
      */
@@ -335,17 +533,24 @@ class Helper
             '{time}'           => $time->format('H:i'),
             '{sequence}'       => str_pad((string) max(1, (int) $sequence), 3, '0', STR_PAD_LEFT),
             '{timestamp}'      => $timestamp,
+            '{timestamp_hr}'   => $time->format('Ymd_Hi'),
+            '{oib}'            => self::filename_part(self::settings()['oib']),
+            '{price_list_type}' => $store['price_list_type'] ?? 'roba',
+            '{za_sva}'         => self::ALL_STORES_LABEL,
         ];
 
         $pattern = self::get_store_filename_pattern();
         $name = self::filename_part(strtr($pattern, $replacements));
         $name = trim(preg_replace('/_{2,}/', '_', $name), " _-.");
-        if ($name === '' || (strpos($pattern, '{time}') === false && strpos($pattern, '{timestamp}') === false)) {
+        if ($name === '' || (strpos($pattern, '{time}') === false && strpos($pattern, '{timestamp}') === false && strpos($pattern, '{timestamp_hr}') === false)) {
             // Without a time component every run would overwrite the previous archive entry.
             $name = ($name !== '' ? $name . '_' : '') . $timestamp;
         }
-        if (PHP_OS_FAMILY === 'Windows') {
-            $name = str_replace(':', '-', $name); // ':' is not allowed in Windows file names.
+        // ':' (from {time}) is blocked in URL paths by many firewalls (403) and not allowed in Windows file names.
+        $name = str_replace(':', '-', $name);
+        // Optional: "Kolodvorska 116" → "Kolodvorska_116", so public links carry no %20.
+        if (self::settings()['filename_underscores']) {
+            $name = preg_replace('/_{2,}/', '_', preg_replace('/\s+/u', '_', $name));
         }
         // Stay well inside the common 255-byte file name limit without splitting a multibyte character.
         if (strlen($name) > 200) {
@@ -374,7 +579,8 @@ class Helper
 
     public static function get_store_archive_url($store_id, $filename)
     {
-        return self::permalinks_enabled()
+        // Older archive names contain ':', which firewalls often block as %3A in a URL path; a query string gets through.
+        return self::permalinks_enabled() && strpos($filename, ':') === false
             ? home_url('/' . self::get_public_path() . '/stores/' . rawurlencode($store_id) . '/archive/' . rawurlencode($filename))
             : add_query_arg([self::QUERY_VAR => 'store_archive', 'eggl_ph_dpl_store' => rawurlencode($store_id), 'eggl_ph_dpl_file' => rawurlencode($filename)], home_url('/'));
     }

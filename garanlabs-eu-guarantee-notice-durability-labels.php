@@ -2,7 +2,7 @@
 /**
  * Plugin Name: EU Consumer Rights for WooCommerce – Guarantee Notice, GARAN Label, Withdrawal Button, Right to Repair, Omnibus Price & GPSR
  * Description: Add the official EU legal-guarantee notice (Regulation (EU) 2025/1960) and the GARAN durability label to WooCommerce — product pages, checkout, and order emails, in 24 EU languages — plus an EU order withdrawal button (Directive (EU) 2023/2673) and price history with the EU Omnibus 30-day lowest price, GPSR product safety information (Regulation (EU) 2023/988), and right-to-repair defect claims (Directive (EU) 2024/1799). Also works without WooCommerce via shortcodes and blocks.
- * Version: 2.2.0
+ * Version: 2.3.0
  * Author: GARAN Labs
  * License: GPLv3 or later
  * License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -14,7 +14,16 @@
 
 if (!defined('ABSPATH')) exit;
 
-define('EGGL_VERSION', '2.2.0');
+// A second copy of this plugin under another folder name (e.g. a GitHub ZIP unpacked as "...-main")
+// would redeclare everything and cause a fatal error; stay inactive and say so instead.
+if (defined('EGGL_VERSION')) {
+    add_action('admin_notices', function () {
+        echo '<div class="notice notice-error"><p>' . esc_html__('Two copies of "EU Consumer Rights for WooCommerce" are installed in different plugin folders. Only the first one is running. Deactivate the extra copy and remove its folder (e.g. over FTP/SSH) rather than deleting it in Plugins, so the shared settings are not touched.', 'garanlabs-eu-guarantee-notice-durability-labels') . '</p></div>';
+    });
+    return;
+}
+
+define('EGGL_VERSION', '2.3.0');
 define('EGGL_FILE', __FILE__);
 define('EGGL_PATH', plugin_dir_path(__FILE__));
 define('EGGL_URL', plugin_dir_url(__FILE__));

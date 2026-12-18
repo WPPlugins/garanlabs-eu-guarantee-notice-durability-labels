@@ -360,8 +360,8 @@ class Editor
             // Anchor Price is the only data set that registers here, and only while it's enabled.
             $url = add_query_arg(['page' => \EGGL\PriceHistory\Admin\PPH_Admin::PAGE_SLUG, 'tab' => 'anchor_price'], admin_url('admin.php'));
             echo '<div class="eggl-card"><div class="eggl-card__head"><h2>' . esc_html__('Nothing to edit yet', 'garanlabs-eu-guarantee-notice-durability-labels') . '</h2>';
-            echo '<p>' . esc_html__('This screen edits anchor prices in bulk. Enable Anchor Price first, then come back here.', 'garanlabs-eu-guarantee-notice-durability-labels') . '</p></div>';
-            echo '<div class="eggl-card__body"><a class="button button-primary" href="' . esc_url($url) . '">' . esc_html__('Go to Anchor Price settings', 'garanlabs-eu-guarantee-notice-durability-labels') . '</a></div></div>';
+            echo '<p>' . esc_html__('This screen edits base prices in bulk. Enable Base Price first, then come back here.', 'garanlabs-eu-guarantee-notice-durability-labels') . '</p></div>';
+            echo '<div class="eggl-card__body"><a class="button button-primary" href="' . esc_url($url) . '">' . esc_html__('Go to Base Price settings', 'garanlabs-eu-guarantee-notice-durability-labels') . '</a></div></div>';
             return;
         }
 

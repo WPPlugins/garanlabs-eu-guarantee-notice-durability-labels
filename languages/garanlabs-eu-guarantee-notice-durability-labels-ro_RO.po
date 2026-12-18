@@ -1725,11 +1725,7 @@ msgstr ""
 "pentru un anumit produs din fila Istoricul prețurilor produsului a acestuia."
 
 #: price-history/admin/settings.php:98
-msgid ""
-"Record every WooCommerce price change and show the EU Omnibus lowest price "
-"from the last 30 days, a price history chart, and the anchor price and "
-"digital price list required in Croatia. This module is a display helper and "
-"does not provide legal advice or guarantee compliance."
+msgid "Record every WooCommerce price change and show the EU Omnibus lowest price from the last 30 days, a price history chart, and the base price and digital price list required in Croatia. This module is a display helper and does not provide legal advice or guarantee compliance."
 msgstr ""
 "Înregistrați fiecare modificare de preț din WooCommerce și afișați cel mai "
 "mic preț din ultimele 30 de zile conform Directivei Omnibus a UE, un grafic "
@@ -1760,14 +1756,7 @@ msgstr ""
 "superior pentru a o accesa."
 
 #: price-history/modules/anchor-price/admin.php:32
-msgid ""
-"Under the regulations currently in force in Croatia, traders must display an "
-"additional reference price alongside the current price. For most products, "
-"this is the regular price applicable on September 10, 2026, while certain "
-"previously regulated product categories retain the May 2, 2025 reference "
-"date. The Anchor Price module helps you store and display this reference "
-"price and its applicable date.<br><br><em>This information is provided for "
-"general guidance only and does not constitute legal advice.</em>"
+msgid "Under the regulations currently in force in Croatia, traders must display a base price alongside the current price. For most products, this is the regular price applicable on September 10, 2026, while certain previously regulated product categories retain the May 2, 2025 reference date. The Base Price module helps you store and display this base price and its applicable date.<br><br><em>This information is provided for general guidance only and does not constitute legal advice.</em>"
 msgstr ""
 "Conform reglementărilor în vigoare în prezent în Croația, comercianții "
 "trebuie să afișeze, pe lângă prețul curent, un preț de referință "
@@ -1782,22 +1771,20 @@ msgstr ""
 #: price-history/modules/anchor-price/compliance.php:22
 #: price-history/modules/anchor-price/compliance.php:25
 #: price-history/modules/anchor-price/edit-product.php:86
-msgid "Anchor Price"
+msgid "Base Price"
 msgstr "Preț ancoră"
 
 #: price-history/modules/anchor-price/admin.php:72
 #: price-history/modules/anchor-price/compliance.php:24
-msgid "Anchor Date"
+msgid "Reference Date"
 msgstr "Data prețului ancoră"
 
 #: price-history/modules/anchor-price/admin.php:78
-msgid "Anchor Price Message"
+msgid "Base Price Message"
 msgstr "Mesaj preț ancoră"
 
 #: price-history/modules/anchor-price/admin.php:81
-msgid ""
-"Use {date} and {price} for the individual product’s saved anchor date and "
-"price."
+msgid "Use {date} and {price} for the individual product’s saved reference date and base price."
 msgstr ""
 "Folosiți {date} și {price} pentru data și prețul ancoră salvate pentru "
 "fiecare produs."
@@ -1819,7 +1806,7 @@ msgid "Click to edit"
 msgstr "Faceți clic pentru a edita"
 
 #: price-history/modules/anchor-price/edit-product.php:56
-msgid "Anchor Price Date"
+msgid "Base Price Date"
 msgstr "Data prețului ancoră"
 
 #: price-history/modules/anchor-price/edit-product.php:68
@@ -1827,9 +1814,7 @@ msgid "Custom Date"
 msgstr "Dată personalizată"
 
 #: price-history/modules/anchor-price/edit-product.php:89
-msgid ""
-"Enter a date and price, including zero. Clear both fields to remove the "
-"anchor price."
+msgid "Enter a date and price, including zero. Clear both fields to remove the base price."
 msgstr ""
 "Introduceți o dată și un preț (inclusiv zero). Goliți ambele câmpuri pentru "
 "a elimina prețul ancoră."
@@ -1839,11 +1824,11 @@ msgid "Custom date…"
 msgstr "Dată personalizată…"
 
 #: price-history/modules/anchor-price/edit-product.php:149
-msgid "Enter an anchor date and price."
+msgid "Enter a reference date and base price."
 msgstr "Introduceți data și prețul ancoră."
 
 #: price-history/modules/anchor-price/helper.php:30
-msgid "Enter a valid anchor date."
+msgid "Enter a valid reference date."
 msgstr "Introduceți o dată ancoră validă."
 
 #: price-history/modules/anchor-price/helper.php:44
@@ -1855,11 +1840,11 @@ msgid "Price on {date}: {price}"
 msgstr "Preț la {date}: {price}"
 
 #: price-history/modules/anchor-price/helper.php:76
-msgid "Enter an Anchor Price message."
+msgid "Enter a Base Price message."
 msgstr "Introduceți un mesaj pentru prețul ancoră."
 
 #: price-history/modules/anchor-price/helper.php:148
-msgid "Anchor prices belong to simple products or individual variations."
+msgid "Base prices belong to simple products or individual variations."
 msgstr ""
 "Prețurile ancoră se aplică produselor simple sau variantelor individuale."
 
@@ -2742,15 +2727,13 @@ msgid "Nothing to edit yet"
 msgstr "Nimic de editat deocamdată"
 
 #: price-history/modules/price-compliance-manager/editor.php:363
-msgid ""
-"This screen edits anchor prices in bulk. Enable Anchor Price first, then "
-"come back here."
+msgid "This screen edits base prices in bulk. Enable Base Price first, then come back here."
 msgstr ""
 "Acest ecran editează prețurile ancoră în bloc. Activați mai întâi Preț "
 "ancoră, apoi reveniți aici."
 
 #: price-history/modules/price-compliance-manager/editor.php:364
-msgid "Go to Anchor Price settings"
+msgid "Go to Base Price settings"
 msgstr "Mergi la setările Preț ancoră"
 
 #: price-history/modules/price-compliance-manager/editor.php:377

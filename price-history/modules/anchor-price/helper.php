@@ -27,7 +27,7 @@ class Helper
         ) {
             return $date;
         }
-        return new \WP_Error('eggl_ph_anchor_date', __('Enter a valid anchor date.', 'garanlabs-eu-guarantee-notice-durability-labels'));
+        return new \WP_Error('eggl_ph_anchor_date', __('Enter a valid reference date.', 'garanlabs-eu-guarantee-notice-durability-labels'));
     }
 
     public static function normalize_price($price)
@@ -35,7 +35,8 @@ class Helper
         if (is_string($price) || is_int($price) || is_float($price)) {
             $price = trim((string) $price);
             if (preg_match('/^(?:\d+(?:\.\d*)?|\.\d+)$/D', $price) && is_finite((float) $price)) {
-                $price = ltrim(wc_format_decimal($price, false, true), '0');
+                // Always 2 decimals (e.g. an ERP-synced 70.7455 → 70.75), wherever the base price is saved, read or exported.
+                $price = ltrim(wc_format_decimal($price, 2, true), '0');
 
                 return $price === '' ? '0' : ($price[0] === '.' ? '0' . $price : $price);
             }
@@ -73,7 +74,7 @@ class Helper
         }
         $message = $settings['message'] ?? self::defaults('message');
         if (!is_string($message)) {
-            return new \WP_Error('eggl_ph_anchor_message', __('Enter an Anchor Price message.', 'garanlabs-eu-guarantee-notice-durability-labels'));
+            return new \WP_Error('eggl_ph_anchor_message', __('Enter a Base Price message.', 'garanlabs-eu-guarantee-notice-durability-labels'));
         }
         // Active by default; the main switch itself defaults off (opt-in).
         $show_single = array_key_exists('show_single', $settings) ? !empty($settings['show_single']) : (bool) self::defaults('show_single');
@@ -145,7 +146,7 @@ class Helper
 
     private static function product_error()
     {
-        return new \WP_Error('eggl_ph_anchor_product', __('Anchor prices belong to simple products or individual variations.', 'garanlabs-eu-guarantee-notice-durability-labels'));
+        return new \WP_Error('eggl_ph_anchor_product', __('Base prices belong to simple products or individual variations.', 'garanlabs-eu-guarantee-notice-durability-labels'));
     }
 
     /** Setters stage metadata; the caller owns persistence. */

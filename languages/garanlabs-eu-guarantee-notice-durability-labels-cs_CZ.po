@@ -1682,11 +1682,7 @@ msgstr ""
 "skrýt na kartě Historie cen produktu daného produktu."
 
 #: price-history/admin/settings.php:98
-msgid ""
-"Record every WooCommerce price change and show the EU Omnibus lowest price "
-"from the last 30 days, a price history chart, and the anchor price and "
-"digital price list required in Croatia. This module is a display helper and "
-"does not provide legal advice or guarantee compliance."
+msgid "Record every WooCommerce price change and show the EU Omnibus lowest price from the last 30 days, a price history chart, and the base price and digital price list required in Croatia. This module is a display helper and does not provide legal advice or guarantee compliance."
 msgstr ""
 "Zaznamenávejte každou změnu ceny ve WooCommerce a zobrazujte nejnižší cenu "
 "za posledních 30 dní podle směrnice EU Omnibus, graf historie cen a "
@@ -1717,14 +1713,7 @@ msgstr ""
 "vyšší tarif."
 
 #: price-history/modules/anchor-price/admin.php:32
-msgid ""
-"Under the regulations currently in force in Croatia, traders must display an "
-"additional reference price alongside the current price. For most products, "
-"this is the regular price applicable on September 10, 2026, while certain "
-"previously regulated product categories retain the May 2, 2025 reference "
-"date. The Anchor Price module helps you store and display this reference "
-"price and its applicable date.<br><br><em>This information is provided for "
-"general guidance only and does not constitute legal advice.</em>"
+msgid "Under the regulations currently in force in Croatia, traders must display a base price alongside the current price. For most products, this is the regular price applicable on September 10, 2026, while certain previously regulated product categories retain the May 2, 2025 reference date. The Base Price module helps you store and display this base price and its applicable date.<br><br><em>This information is provided for general guidance only and does not constitute legal advice.</em>"
 msgstr ""
 "Podle předpisů aktuálně platných v Chorvatsku musí obchodníci vedle aktuální "
 "ceny zobrazovat také doplňkovou referenční cenu. U většiny produktů jde o "
@@ -1738,22 +1727,20 @@ msgstr ""
 #: price-history/modules/anchor-price/compliance.php:22
 #: price-history/modules/anchor-price/compliance.php:25
 #: price-history/modules/anchor-price/edit-product.php:86
-msgid "Anchor Price"
+msgid "Base Price"
 msgstr "Referenční cena"
 
 #: price-history/modules/anchor-price/admin.php:72
 #: price-history/modules/anchor-price/compliance.php:24
-msgid "Anchor Date"
+msgid "Reference Date"
 msgstr "Referenční datum"
 
 #: price-history/modules/anchor-price/admin.php:78
-msgid "Anchor Price Message"
+msgid "Base Price Message"
 msgstr "Zpráva o referenční ceně"
 
 #: price-history/modules/anchor-price/admin.php:81
-msgid ""
-"Use {date} and {price} for the individual product’s saved anchor date and "
-"price."
+msgid "Use {date} and {price} for the individual product’s saved reference date and base price."
 msgstr ""
 "Použijte {date} a {price} pro uložené referenční datum a cenu jednotlivého "
 "produktu."
@@ -1775,7 +1762,7 @@ msgid "Click to edit"
 msgstr "Klikněte pro úpravu"
 
 #: price-history/modules/anchor-price/edit-product.php:56
-msgid "Anchor Price Date"
+msgid "Base Price Date"
 msgstr "Datum referenční ceny"
 
 #: price-history/modules/anchor-price/edit-product.php:68
@@ -1783,9 +1770,7 @@ msgid "Custom Date"
 msgstr "Vlastní datum"
 
 #: price-history/modules/anchor-price/edit-product.php:89
-msgid ""
-"Enter a date and price, including zero. Clear both fields to remove the "
-"anchor price."
+msgid "Enter a date and price, including zero. Clear both fields to remove the base price."
 msgstr ""
 "Zadejte datum a cenu (povolena je i nula). Vymazáním obou polí referenční "
 "cenu odstraníte."
@@ -1795,11 +1780,11 @@ msgid "Custom date…"
 msgstr "Vlastní datum…"
 
 #: price-history/modules/anchor-price/edit-product.php:149
-msgid "Enter an anchor date and price."
+msgid "Enter a reference date and base price."
 msgstr "Zadejte referenční datum a cenu."
 
 #: price-history/modules/anchor-price/helper.php:30
-msgid "Enter a valid anchor date."
+msgid "Enter a valid reference date."
 msgstr "Zadejte platné referenční datum."
 
 #: price-history/modules/anchor-price/helper.php:44
@@ -1811,11 +1796,11 @@ msgid "Price on {date}: {price}"
 msgstr "Cena k {date}: {price}"
 
 #: price-history/modules/anchor-price/helper.php:76
-msgid "Enter an Anchor Price message."
+msgid "Enter a Base Price message."
 msgstr "Zadejte zprávu o referenční ceně."
 
 #: price-history/modules/anchor-price/helper.php:148
-msgid "Anchor prices belong to simple products or individual variations."
+msgid "Base prices belong to simple products or individual variations."
 msgstr ""
 "Referenční ceny se přiřazují jednoduchým produktům nebo jednotlivým "
 "variantám."
@@ -2676,15 +2661,13 @@ msgid "Nothing to edit yet"
 msgstr "Zatím není co upravovat"
 
 #: price-history/modules/price-compliance-manager/editor.php:363
-msgid ""
-"This screen edits anchor prices in bulk. Enable Anchor Price first, then "
-"come back here."
+msgid "This screen edits base prices in bulk. Enable Base Price first, then come back here."
 msgstr ""
 "Na této obrazovce se hromadně upravují referenční ceny. Nejprve povolte "
 "modul Referenční cena a poté se sem vraťte."
 
 #: price-history/modules/price-compliance-manager/editor.php:364
-msgid "Go to Anchor Price settings"
+msgid "Go to Base Price settings"
 msgstr "Přejít na nastavení referenční ceny"
 
 #: price-history/modules/price-compliance-manager/editor.php:377

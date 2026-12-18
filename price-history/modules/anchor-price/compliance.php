@@ -19,10 +19,10 @@ class Compliance
     public static function register()
     {
         Registry::register('anchor_price', [
-            'label'         => __('Anchor Price', 'garanlabs-eu-guarantee-notice-durability-labels'),
+            'label'         => __('Base Price', 'garanlabs-eu-guarantee-notice-durability-labels'),
             'fields'        => [
-                'date'  => ['label' => __('Anchor Date', 'garanlabs-eu-guarantee-notice-durability-labels'), 'csv_column' => 'anchor_price_date', 'type' => 'date'],
-                'price' => ['label' => __('Anchor Price', 'garanlabs-eu-guarantee-notice-durability-labels'), 'csv_column' => 'anchor_price', 'type' => 'price'],
+                'date'  => ['label' => __('Reference Date', 'garanlabs-eu-guarantee-notice-durability-labels'), 'csv_column' => 'anchor_price_date', 'type' => 'date'],
+                'price' => ['label' => __('Base Price', 'garanlabs-eu-guarantee-notice-durability-labels'), 'csv_column' => 'anchor_price', 'type' => 'price'],
             ],
             'supports'      => [Helper::class, 'supports'],
             'version'       => [Helper::class, 'version'],

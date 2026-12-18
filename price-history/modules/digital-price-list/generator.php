@@ -15,9 +15,19 @@ class Generator
 {
     const CRON_HOOK = 'eggl_ph_dpl_generate';
     const CONTINUE_HOOK = 'eggl_ph_dpl_generate_continue';
+    const PRICE_CHANGE_HOOK = 'eggl_ph_dpl_generate_after_price_change';
+    const EXTRA_HOOK = 'eggl_ph_dpl_generate_extra';
+    const EXTRA_SIGNATURE_OPTION = 'eggl_ph_dpl_extra_schedule';
+    // Edits (incl. bulk edits and imports) are collected for this long, then the list is rebuilt once.
+    const PRICE_CHANGE_DELAY = 5 * MINUTE_IN_SECONDS;
+    const PRICE_PROPS = ['price', 'regular_price', 'sale_price', 'date_on_sale_from', 'date_on_sale_to', 'status', 'sku', 'global_unique_id'];
     const BATCH_SIZE = 200;
     const LOCK_OPTION = 'eggl_ph_dpl_generation_lock';
-    const LOCK_TTL = 10 * MINUTE_IN_SECONDS;
+    // A run with no heartbeat (one per batch of BATCH_SIZE products) for this long is treated as dead:
+    // its lock is released and its tmp files removed, so a hung process can't block generation for good.
+    const LOCK_TTL = 15 * MINUTE_IN_SECONDS;
+    // Price columns (and net quantity) that follow the Decimal Separator setting in the CSV.
+    const DECIMAL_FIELDS = ['retail_price', 'unit_price', 'base_price', 'anchor_price', 'net_quantity'];
     const RETENTION_DAYS = 30;
     const STATE_OPTION = 'eggl_ph_dpl_generation_state';
     const SEQUENCE_OPTION = 'eggl_ph_dpl_generation_sequence';
@@ -31,6 +41,68 @@ class Generator
         add_action('admin_init', [self::class, 'maybe_schedule']);
         add_action(self::CRON_HOOK, [self::class, 'generate']);
         add_action(self::CONTINUE_HOOK, [self::class, 'generate']);
+        add_action('woocommerce_product_object_updated_props', [self::class, 'on_product_change'], 10, 2);
+        add_action(self::PRICE_CHANGE_HOOK, [self::class, 'generate_after_change']);
+        add_action(self::EXTRA_HOOK, [self::class, 'generate_after_change']);
+        // Extra runs also pick up waiting ERP files first, like the daily run.
+        add_action(self::EXTRA_HOOK, [External_Source::class, 'check_all'], 5);
+    }
+
+    /** One daily recurring action per extra time; rebuilt only when the list of times changes. */
+    private static function reschedule_extra($settings)
+    {
+        $times = !empty($settings['enable']) && !empty($settings['enable_schedule']) ? Helper::parse_times($settings['extra_times']) : [];
+        $signature = implode(',', $times) . '|' . wp_timezone_string();
+        $pending = function_exists('as_has_scheduled_action') && as_has_scheduled_action(self::EXTRA_HOOK);
+        if (get_option(self::EXTRA_SIGNATURE_OPTION) === $signature && ($pending || !$times)) {
+            return;
+        }
+        as_unschedule_all_actions(self::EXTRA_HOOK);
+        foreach ($times as $time) {
+            [$hour, $minute] = array_map('intval', explode(':', $time));
+            $next = (new \DateTimeImmutable('today', wp_timezone()))->setTime($hour, $minute);
+            if ($next->getTimestamp() <= time()) {
+                $next = $next->modify('+1 day');
+            }
+            // Not "unique": Action Scheduler's uniqueness ignores args, so it would keep only the first time.
+            as_schedule_recurring_action($next->getTimestamp(), DAY_IN_SECONDS, self::EXTRA_HOOK, [$time], '', false);
+        }
+        update_option(self::EXTRA_SIGNATURE_OPTION, $signature, false);
+    }
+
+    /**
+     * Croatian rules require a changed price list to be published by 11:00; rebuilding shortly after
+     * each price change keeps the published list current without waiting for the daily run.
+     */
+    public static function on_product_change($product, $updated_props)
+    {
+        if (!array_intersect((array) $updated_props, self::PRICE_PROPS)) {
+            return;
+        }
+        self::queue_regeneration();
+    }
+
+    public static function queue_regeneration($delay = self::PRICE_CHANGE_DELAY)
+    {
+        $settings = Helper::settings();
+        if (empty($settings['enable']) || empty($settings['regenerate_on_change']) || !function_exists('as_has_scheduled_action')) {
+            return;
+        }
+        if (!as_has_scheduled_action(self::PRICE_CHANGE_HOOK)) {
+            as_schedule_single_action(time() + $delay, self::PRICE_CHANGE_HOOK, [], '', true);
+        }
+    }
+
+    /** A run already in progress may have read the old price; try again shortly instead of reporting a lock error. */
+    public static function generate_after_change()
+    {
+        if (self::is_running()) {
+            if (function_exists('as_schedule_single_action')) {
+                as_schedule_single_action(time() + self::PRICE_CHANGE_DELAY, self::PRICE_CHANGE_HOOK, [], '', true);
+            }
+            return;
+        }
+        self::generate();
     }
 
     public static function maybe_schedule()
@@ -51,6 +123,7 @@ class Generator
         if (!function_exists('as_unschedule_all_actions')) {
             return; // Action Scheduler unavailable; manual "Generate Now" still works.
         }
+        self::reschedule_extra($settings);
         if (empty($settings['enable']) || empty($settings['enable_schedule'])) {
             as_unschedule_all_actions(self::CRON_HOOK);
             return;
@@ -80,16 +153,12 @@ class Generator
     private static function lock()
     {
         $token = wp_generate_password(12, false);
-        if (add_option(self::LOCK_OPTION, ['time' => time(), 'token' => $token], '', 'no')) {
+        $lock = ['time' => time(), 'token' => $token, 'started' => time(), 'processed' => 0, 'total' => 0];
+        if (add_option(self::LOCK_OPTION, $lock, '', 'no')) {
             return $token;
         }
-        $current = get_option(self::LOCK_OPTION, null);
-        $locked_at = is_array($current) ? (int) ($current['time'] ?? 0) : 0;
-        if ($locked_at && time() - $locked_at > self::LOCK_TTL) {
-            delete_option(self::LOCK_OPTION);
-            if (add_option(self::LOCK_OPTION, ['time' => time(), 'token' => $token], '', 'no')) {
-                return $token;
-            }
+        if (self::recover_stale() && add_option(self::LOCK_OPTION, $lock, '', 'no')) {
+            return $token;
         }
         return false;
     }
@@ -118,10 +187,67 @@ class Generator
         return is_array($current) && ($current['token'] ?? null) === $token;
     }
 
-    /** Pushes the lock's staleness clock forward; a legitimately slow large-catalog run must not be reclaimed as crashed mid-way. */
-    private static function renew_lock($token)
+    /**
+     * Heartbeat: pushes the lock's staleness clock forward (a legitimately slow large-catalog run must
+     * not be reclaimed as crashed mid-way) and records progress for the admin Status box.
+     */
+    private static function renew_lock(array $state)
     {
-        update_option(self::LOCK_OPTION, ['time' => time(), 'token' => $token], false);
+        update_option(self::LOCK_OPTION, [
+            'time'      => time(),
+            'token'     => $state['token'],
+            'started'   => (int) ($state['started_at'] ?? time()),
+            'processed' => (int) ($state['processed'] ?? 0),
+            'total'     => (int) ($state['total'] ?? 0),
+        ], false);
+    }
+
+    /**
+     * Progress of the run in progress for the Status box, or null when none is running:
+     * started/last_activity timestamps and processed/total product counts (total 0 = still starting).
+     */
+    public static function progress()
+    {
+        if (!self::is_running()) {
+            return null;
+        }
+        $lock = get_option(self::LOCK_OPTION, null);
+        $lock = is_array($lock) ? $lock : [];
+        return [
+            'started'       => (int) ($lock['started'] ?? $lock['time'] ?? 0),
+            'last_activity' => (int) ($lock['time'] ?? 0),
+            'processed'     => (int) ($lock['processed'] ?? 0),
+            'total'         => (int) ($lock['total'] ?? 0),
+        ];
+    }
+
+    /**
+     * Releases a lock with no heartbeat for LOCK_TTL (e.g. a process that hung or was killed), together
+     * with its saved progress and tmp files, and records why in the Status box. Returns true if it did.
+     */
+    public static function recover_stale()
+    {
+        $current = get_option(self::LOCK_OPTION, null);
+        if ($current === null || $current === false) {
+            return false;
+        }
+        $locked_at = is_array($current) ? (int) ($current['time'] ?? 0) : 0;
+        if ($locked_at && time() - $locked_at <= self::LOCK_TTL) {
+            return false;
+        }
+        $state = self::state();
+        if ($state !== null) {
+            self::discard_tmp($state);
+            self::clear_state();
+        }
+        self::unlock();
+        self::cleanup_tmp();
+        Helper::set_status(['error' => sprintf(
+            /* translators: %d: number of minutes. */
+            __('The previous generation stopped responding for more than %d minutes and was cancelled. The previously published price lists were kept.', 'garanlabs-eu-guarantee-notice-durability-labels'),
+            (int) (self::LOCK_TTL / MINUTE_IN_SECONDS)
+        )]);
+        return true;
     }
 
     private static function state()
@@ -141,20 +267,21 @@ class Generator
     }
 
     /** Storage/generation sequence number, persisted and incremented once per logical run (never resets), matching the required "broj pohrane" file-name field. */
-    private static function next_sequence()
+    public static function next_sequence()
     {
         $sequence = (int) get_option(self::SEQUENCE_OPTION, 0) + 1;
         update_option(self::SEQUENCE_OPTION, $sequence, false);
         return $sequence;
     }
 
-    /** True while a generation run (this tick or a chained continuation) is in progress. */
+    /** True while a generation run (this tick or a chained continuation) is in progress; a dead run is released first. */
     public static function is_running()
     {
+        self::recover_stale();
         return self::state() !== null || (bool) get_option(self::LOCK_OPTION, false);
     }
 
-    private static function ensure_dirs(array $dirs)
+    public static function ensure_dirs(array $dirs)
     {
         foreach ($dirs as $dir) {
             if (!wp_mkdir_p($dir)) {
@@ -169,6 +296,31 @@ class Generator
         }
     }
 
+    /** Snapshotted per run in start(), so a settings change mid-run can't mix two formats in one file. */
+    private static $delimiter = ';';
+
+    private static function use_format($state)
+    {
+        self::$delimiter = $state['format']['delimiter'] ?? ';';
+        self::$decimal = $state['format']['decimal'] ?? '.';
+    }
+
+    /** Snapshotted per run like the delimiter: '.' or ','. */
+    private static $decimal = '.';
+
+    /** The row's values in the layout's column order, prices using the run's decimal separator. */
+    private static function layout_row(array $row, array $columns)
+    {
+        if (self::$decimal !== '.') {
+            foreach (self::DECIMAL_FIELDS as $field) {
+                if (isset($row[$field]) && is_string($row[$field]) && preg_match('/^-?\d+\.\d+$/D', $row[$field])) {
+                    $row[$field] = str_replace('.', self::$decimal, $row[$field]);
+                }
+            }
+        }
+        return array_map(static fn($field) => $row[$field] ?? '', array_keys($columns));
+    }
+
     private static function write_row($handle, $row)
     {
         $row = array_map(static function ($value) {
@@ -179,7 +331,7 @@ class Generator
             }
             return $value;
         }, $row);
-        if (fputcsv($handle, $row, ',', '"', '') === false) {
+        if (fputcsv($handle, $row, self::$delimiter, '"', '') === false) {
             self::fail(__('Could not write CSV.', 'garanlabs-eu-guarantee-notice-durability-labels'));
         }
     }
@@ -231,7 +383,7 @@ class Generator
      * never touches a current.csv (outside the archive directories). The newest entry of each archive
      * is always kept, matching list_price_lists(), so a stalled schedule never leaves an outlet empty.
      */
-    private static function cleanup_archive()
+    public static function cleanup_archive()
     {
         $cutoff = time() - self::RETENTION_DAYS * DAY_IN_SECONDS;
         $dirs = [Helper::archive_dir()];
@@ -243,6 +395,29 @@ class Generator
             $keep = $lists['current']['filename'] ?? '';
             foreach (glob($dir . '/*.csv') ?: [] as $file) {
                 if (basename($file) !== $keep && filemtime($file) < $cutoff) {
+                    wp_delete_file($file);
+                }
+            }
+        }
+        self::cleanup_tmp();
+    }
+
+    /**
+     * Removes tmp files older than LOCK_TTL that a killed or hung run (or interrupted publish) left in
+     * the price list folders. Younger ones may belong to a run or an external import still in progress.
+     */
+    public static function cleanup_tmp()
+    {
+        $dirs = [Helper::upload_dir(), Helper::archive_dir()];
+        foreach (array_keys(Helper::stores()) as $store_id) {
+            $dirs[] = Helper::store_dir($store_id);
+            $dirs[] = Helper::store_archive_dir($store_id);
+        }
+        $cutoff = time() - self::LOCK_TTL;
+        foreach ($dirs as $dir) {
+            foreach (glob($dir . '/*.tmp') ?: [] as $file) {
+                $mtime = filemtime($file);
+                if (is_file($file) && $mtime !== false && $mtime < $cutoff) {
                     wp_delete_file($file);
                 }
             }
@@ -275,17 +450,18 @@ class Generator
     }
 
     /** Creates a tmp CSV holding the UTF-8 BOM and header row. */
-    private static function create_csv($tmp_path)
+    private static function create_csv($tmp_path, $format)
     {
+        self::use_format(['format' => $format]);
         $handle = fopen($tmp_path, 'wb');
         if (!$handle) {
             self::fail(__('Could not create a temporary price list file.', 'garanlabs-eu-guarantee-notice-durability-labels'));
         }
         try {
-            if (fwrite($handle, "\xEF\xBB\xBF") !== 3) {
+            if ($format['bom'] && fwrite($handle, "\xEF\xBB\xBF") !== 3) {
                 self::fail(__('Could not write CSV.', 'garanlabs-eu-guarantee-notice-durability-labels'));
             }
-            self::write_row($handle, apply_filters('eggl_ph_dpl_csv_columns', Product_Mapper::COLUMNS));
+            self::write_row($handle, apply_filters('eggl_ph_dpl_csv_columns', array_values($format['columns'])));
         } finally {
             fclose($handle);
         }
@@ -332,22 +508,42 @@ class Generator
         $filename = Helper::build_filename($sequence, $now->format('Ymd-His'));
         $archive_path = Helper::archive_dir() . '/' . $filename;
 
+        $max_id = (int) $wpdb->get_var("SELECT MAX(ID) FROM {$wpdb->posts}");
+        // Same fixed SQL fragment as product_ids(); only %d values are interpolated.
+        // phpcs:ignore PluginCheck.Security.DirectDB.UnescapedDBParameter, WordPress.DB.PreparedSQL.NotPrepared
+        $total = (int) $wpdb->get_var($wpdb->prepare("SELECT COUNT(*) FROM {$wpdb->posts} p " . self::purchasable_join_where() . ' AND p.ID <= %d', $max_id));
         $state = [
             'tmp_path'     => $archive_path . '.tmp',
             'archive_path' => $archive_path,
             'filename'     => $filename,
             'cursor'       => 0,
-            'max_id'       => (int) $wpdb->get_var("SELECT MAX(ID) FROM {$wpdb->posts}"),
+            'max_id'       => $max_id,
             'count'        => 0,
+            // Products looked at so far (incl. ones not exported) out of the catalog size, for the Status box.
+            'processed'    => 0,
+            'total'        => $total,
+            'started_at'   => time(),
             'token'        => $token,
             'stores'       => [],
+            'format'       => [
+                'delimiter' => Helper::settings()['csv_delimiter'],
+                'decimal'   => Helper::settings()['csv_decimal'],
+                'bom'       => Helper::settings()['csv_bom'],
+                'columns'   => Helper::csv_columns(),
+            ],
         ];
 
         try {
-            self::create_csv($state['tmp_path']);
+            self::create_csv($state['tmp_path'], $state['format']);
             foreach (Helper::stores() as $store_id => $store) {
                 if (!Helper::store_is_complete($store)) {
                     continue; // Shown as incomplete in the admin status; no file name can be built without its details.
+                }
+                if ($store['source'] === 'external') {
+                    continue; // Published from the ERP file by External_Source, not from webshop products.
+                }
+                if (Helper::covered_by_all_stores_list($store)) {
+                    continue; // The webshop list (ZA_SVA_PRODAJNA_MJESTA) covers this store.
                 }
                 self::ensure_dirs([Helper::store_dir($store_id), Helper::store_archive_dir($store_id)]);
                 $store_filename = Helper::build_store_filename($store, $sequence, $now);
@@ -362,7 +558,7 @@ class Generator
                     'filename'     => $store_filename,
                     'count'        => 0,
                 ];
-                self::create_csv($state['stores'][$store_id]['tmp_path']);
+                self::create_csv($state['stores'][$store_id]['tmp_path'], $state['format']);
             }
         } catch (\Throwable $error) {
             self::discard_tmp($state);
@@ -397,6 +593,8 @@ class Generator
     private static function process_batches(array &$state)
     {
         wc_set_time_limit(0);
+        self::use_format($state);
+        $columns = $state['format']['columns'] ?? Helper::csv_columns();
         $deadline = microtime(true) + apply_filters('eggl_ph_dpl_time_budget', self::TIME_BUDGET);
 
         $stores = (array) ($state['stores'] ?? []);
@@ -439,7 +637,7 @@ class Generator
                         continue;
                     }
                     $row = Product_Mapper::map($product);
-                    self::write_row($handle, array_values($row));
+                    self::write_row($handle, self::layout_row($row, $columns));
                     $state['count']++;
 
                     if (!$store_handles) {
@@ -458,10 +656,16 @@ class Generator
                         }
                         // Lets a store publish its own values (e.g. a different shelf price) for the same product.
                         $store_row = apply_filters('eggl_ph_dpl_store_row', $row, $product, $store_state['store']);
-                        self::write_row($store_handles[$store_id], array_values($store_row));
+                        self::write_row($store_handles[$store_id], self::layout_row($store_row, $columns));
                         $state['stores'][$store_id]['count']++;
                     }
                 }
+                $state['processed'] = (int) ($state['processed'] ?? 0) + count($ids);
+                if (!self::own_lock($state['token'])) {
+                    // Released as dead (or taken over) while this batch ran: stop without touching the new owner's files.
+                    self::fail(__('This generation was cancelled because it stopped responding.', 'garanlabs-eu-guarantee-notice-durability-labels'));
+                }
+                self::renew_lock($state);
                 if (wp_cache_supports('flush_runtime')) {
                     wp_cache_flush_runtime();
                 }
@@ -478,7 +682,7 @@ class Generator
     }
 
     /** Archives a finished tmp file, then atomically republishes $current_path as a copy of it. Returns an error message or ''. */
-    private static function publish($tmp_path, $archive_path, $current_path)
+    public static function publish($tmp_path, $archive_path, $current_path)
     {
         if (!rename($tmp_path, $archive_path)) {
             wp_delete_file($tmp_path);
@@ -536,6 +740,7 @@ class Generator
             return new \WP_Error('eggl_ph_dpl_disabled', __('Digital Price List is not enabled.', 'garanlabs-eu-guarantee-notice-durability-labels'));
         }
 
+        self::recover_stale();
         $state = self::state();
         // A resumed state whose lock was reclaimed (e.g. a stuck continuation past LOCK_TTL, picked
         // up again later by a separate trigger such as the daily schedule) is orphaned: discard it
@@ -561,31 +766,38 @@ class Generator
                 return new \WP_Error('eggl_ph_dpl_failed', $error->getMessage());
             }
         } else {
-            self::renew_lock($state['token']);
+            self::renew_lock($state);
         }
 
         try {
             $done = self::process_batches($state);
-        } catch (\Throwable $error) {
-            self::discard_tmp($state);
-            self::clear_state();
-            self::unlock();
-            Helper::set_status(['error' => $error->getMessage()]);
-            return new \WP_Error('eggl_ph_dpl_failed', $error->getMessage());
-        }
-
-        if (!$done) {
-            if (!function_exists('as_enqueue_async_action')) {
+            if (!$done && !function_exists('as_enqueue_async_action')) {
                 // Action Scheduler is expected (bundled with the required WooCommerce dependency);
                 // fall back to finishing synchronously rather than stalling forever with no chain.
                 while (!$done) {
                     $done = self::process_batches($state);
                 }
-            } else {
-                self::save_state($state);
-                as_enqueue_async_action(self::CONTINUE_HOOK, [], '', false);
-                return ['in_progress' => true, 'rows' => $state['count']];
             }
+        } catch (\Throwable $error) {
+            // A run that lost its lock must not delete or unlock what now belongs to another run.
+            if (self::own_lock($state['token'] ?? null)) {
+                self::discard_tmp($state);
+                self::clear_state();
+                self::unlock();
+                Helper::set_status(['error' => $error->getMessage()]);
+            }
+            return new \WP_Error('eggl_ph_dpl_failed', $error->getMessage());
+        }
+
+        if (!self::own_lock($state['token'] ?? null)) {
+            // Released as dead while the last batch ran; never publish over (or alongside) the new owner.
+            return new \WP_Error('eggl_ph_dpl_failed', __('This generation was cancelled because it stopped responding.', 'garanlabs-eu-guarantee-notice-durability-labels'));
+        }
+
+        if (!$done) {
+            self::save_state($state);
+            as_enqueue_async_action(self::CONTINUE_HOOK, [], '', false);
+            return ['in_progress' => true, 'rows' => $state['count'], 'processed' => $state['processed'] ?? 0, 'total' => $state['total'] ?? 0];
         }
 
         try {
@@ -603,10 +815,10 @@ class Generator
         // A store whose publish failed keeps its previous status (its current.csv is unchanged); removed stores drop out.
         $previous_stores = Helper::status()['stores'];
         $store_status = [];
-        foreach (array_keys(Helper::stores()) as $store_id) {
+        foreach (Helper::stores() as $store_id => $store) {
             if (isset($result['stores'][$store_id])) {
                 $store_status[$store_id] = $result['stores'][$store_id];
-            } elseif (isset($previous_stores[$store_id])) {
+            } elseif (isset($previous_stores[$store_id]) && !Helper::covered_by_all_stores_list($store)) {
                 $store_status[$store_id] = $previous_stores[$store_id];
             }
         }

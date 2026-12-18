@@ -1689,15 +1689,11 @@ msgstr ""
 "sakrijte ga u kartici Product Price History tog proizvoda."
 
 #: price-history/admin/settings.php:98
-msgid ""
-"Record every WooCommerce price change and show the EU Omnibus lowest price "
-"from the last 30 days, a price history chart, and the anchor price and "
-"digital price list required in Croatia. This module is a display helper and "
-"does not provide legal advice or guarantee compliance."
+msgid "Record every WooCommerce price change and show the EU Omnibus lowest price from the last 30 days, a price history chart, and the base price and digital price list required in Croatia. This module is a display helper and does not provide legal advice or guarantee compliance."
 msgstr ""
 "Bilježite svaku promjenu cijene u WooCommerceu i prikažite najnižu cijenu iz "
 "posljednjih 30 dana prema EU direktivi Omnibus, grafikon povijesti cijena te "
-"sidrenu cijenu i digitalni cjenik propisane u Hrvatskoj. Ovaj modul pomaže "
+"baznu cijenu i digitalni cjenik propisane u Hrvatskoj. Ovaj modul pomaže "
 "pri prikazu i ne pruža pravne savjete niti jamči usklađenost."
 
 #: price-history/admin/settings.php:181
@@ -1723,46 +1719,29 @@ msgstr ""
 "pristupili."
 
 #: price-history/modules/anchor-price/admin.php:32
-msgid ""
-"Under the regulations currently in force in Croatia, traders must display an "
-"additional reference price alongside the current price. For most products, "
-"this is the regular price applicable on September 10, 2026, while certain "
-"previously regulated product categories retain the May 2, 2025 reference "
-"date. The Anchor Price module helps you store and display this reference "
-"price and its applicable date.<br><br><em>This information is provided for "
-"general guidance only and does not constitute legal advice.</em>"
-msgstr ""
-"Prema propisima koji su trenutačno na snazi u Hrvatskoj, trgovci su uz "
-"važeću cijenu dužni istaknuti i dodatnu referentnu cijenu. Za većinu "
-"proizvoda to je redovna cijena koja je vrijedila 10. rujna 2026., dok za "
-"određene kategorije proizvoda koje su ranije bile regulirane referentni "
-"datum ostaje 2. svibnja 2025. Modul Sidrena cijena pomaže vam pohraniti i "
-"prikazati tu referentnu cijenu i datum na koji se odnosi.<br><br><em>Ove "
-"informacije služe isključivo kao opće smjernice i ne predstavljaju pravni "
-"savjet.</em>"
+msgid "Under the regulations currently in force in Croatia, traders must display a base price alongside the current price. For most products, this is the regular price applicable on September 10, 2026, while certain previously regulated product categories retain the May 2, 2025 reference date. The Base Price module helps you store and display this base price and its applicable date.<br><br><em>This information is provided for general guidance only and does not constitute legal advice.</em>"
+msgstr "Prema propisima koji su trenutačno na snazi u Hrvatskoj, trgovci su uz važeću cijenu dužni istaknuti i baznu cijenu. Za većinu proizvoda to je redovna cijena koja je vrijedila 10. rujna 2026., dok za određene kategorije proizvoda koje su ranije bile regulirane referentni datum ostaje 2. svibnja 2025. Modul Bazna cijena pomaže vam pohraniti i prikazati tu baznu cijenu i datum na koji se odnosi.<br><br><em>Ove informacije služe isključivo kao opće smjernice i ne predstavljaju pravni savjet.</em>"
 
 #: price-history/modules/anchor-price/admin.php:44
 #: price-history/modules/anchor-price/compliance.php:22
 #: price-history/modules/anchor-price/compliance.php:25
 #: price-history/modules/anchor-price/edit-product.php:86
-msgid "Anchor Price"
-msgstr "Sidrena cijena"
+msgid "Base Price"
+msgstr "Bazna cijena"
 
 #: price-history/modules/anchor-price/admin.php:72
 #: price-history/modules/anchor-price/compliance.php:24
-msgid "Anchor Date"
-msgstr "Sidreni datum"
+msgid "Reference Date"
+msgstr "Bazni datum"
 
 #: price-history/modules/anchor-price/admin.php:78
-msgid "Anchor Price Message"
-msgstr "Poruka sidrene cijene"
+msgid "Base Price Message"
+msgstr "Poruka bazne cijene"
 
 #: price-history/modules/anchor-price/admin.php:81
-msgid ""
-"Use {date} and {price} for the individual product’s saved anchor date and "
-"price."
+msgid "Use {date} and {price} for the individual product’s saved reference date and base price."
 msgstr ""
-"Koristite {date} i {price} za spremljeni sidreni datum i cijenu pojedinog "
+"Koristite {date} i {price} za spremljeni bazni datum i cijenu pojedinog "
 "proizvoda."
 
 #: price-history/modules/anchor-price/admin.php:86
@@ -1782,32 +1761,30 @@ msgid "Click to edit"
 msgstr "Kliknite za uređivanje"
 
 #: price-history/modules/anchor-price/edit-product.php:56
-msgid "Anchor Price Date"
-msgstr "Datum sidrene cijene"
+msgid "Base Price Date"
+msgstr "Datum bazne cijene"
 
 #: price-history/modules/anchor-price/edit-product.php:68
 msgid "Custom Date"
 msgstr "Prilagođeni datum"
 
 #: price-history/modules/anchor-price/edit-product.php:89
-msgid ""
-"Enter a date and price, including zero. Clear both fields to remove the "
-"anchor price."
+msgid "Enter a date and price, including zero. Clear both fields to remove the base price."
 msgstr ""
 "Unesite datum i cijenu (dopuštena je i nula). Ispraznite oba polja kako "
-"biste uklonili sidrenu cijenu."
+"biste uklonili baznu cijenu."
 
 #: price-history/modules/anchor-price/edit-product.php:110
 msgid "Custom date…"
 msgstr "Prilagođeni datum…"
 
 #: price-history/modules/anchor-price/edit-product.php:149
-msgid "Enter an anchor date and price."
-msgstr "Unesite sidreni datum i cijenu."
+msgid "Enter a reference date and base price."
+msgstr "Unesite bazni datum i cijenu."
 
 #: price-history/modules/anchor-price/helper.php:30
-msgid "Enter a valid anchor date."
-msgstr "Unesite valjani sidreni datum."
+msgid "Enter a valid reference date."
+msgstr "Unesite valjani bazni datum."
 
 #: price-history/modules/anchor-price/helper.php:44
 msgid "Enter a non-negative price using digits and a decimal separator."
@@ -1819,13 +1796,13 @@ msgid "Price on {date}: {price}"
 msgstr "Cijena na dan {date}: {price}"
 
 #: price-history/modules/anchor-price/helper.php:76
-msgid "Enter an Anchor Price message."
-msgstr "Unesite poruku sidrene cijene."
+msgid "Enter a Base Price message."
+msgstr "Unesite poruku bazne cijene."
 
 #: price-history/modules/anchor-price/helper.php:148
-msgid "Anchor prices belong to simple products or individual variations."
+msgid "Base prices belong to simple products or individual variations."
 msgstr ""
-"Sidrene cijene odnose se samo na jednostavne proizvode ili pojedinačne "
+"Bazne cijene odnose se samo na jednostavne proizvode ili pojedinačne "
 "varijacije."
 
 #: price-history/modules/chart/admin.php:32
@@ -2696,16 +2673,14 @@ msgid "Nothing to edit yet"
 msgstr "Još nema ničega za uređivanje"
 
 #: price-history/modules/price-compliance-manager/editor.php:363
-msgid ""
-"This screen edits anchor prices in bulk. Enable Anchor Price first, then "
-"come back here."
+msgid "This screen edits base prices in bulk. Enable Base Price first, then come back here."
 msgstr ""
-"Ovaj zaslon služi za skupno uređivanje sidrenih cijena. Najprije uključite "
-"Sidrenu cijenu, a zatim se vratite ovamo."
+"Ovaj zaslon služi za skupno uređivanje baznih cijena. Najprije uključite "
+"Baznu cijenu, a zatim se vratite ovamo."
 
 #: price-history/modules/price-compliance-manager/editor.php:364
-msgid "Go to Anchor Price settings"
-msgstr "Idi na postavke sidrene cijene"
+msgid "Go to Base Price settings"
+msgstr "Idi na postavke bazne cijene"
 
 #: price-history/modules/price-compliance-manager/editor.php:377
 msgid "Changes saved."
@@ -5579,8 +5554,8 @@ msgid "Save changes, then use Generate Now (or wait for the next scheduled run) 
 msgstr "Spremite promjene, zatim kliknite „Izradi sada” (ili pričekajte sljedeće zakazano pokretanje) kako biste izradili cjenike prodavaonica."
 
 #: price-history/modules/digital-price-list/admin.php:446
-msgid "Each physical store gets its own copy of the price list on every generation, named in the required format, e.g. prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv."
-msgstr "Svaka fizička prodavaonica pri svakoj izradi dobiva vlastitu kopiju cjenika, nazvanu u propisanom formatu, npr. prodavaonica_Ilica 150 Zagreb_P-01_104_01.10.2026_07:45.csv."
+msgid "Each physical store gets its own copy of the price list on every generation, named in the required format, e.g. prodavaonica_Ilica 150 Zagreb_P-01_104_20261001_0745.csv."
+msgstr "Svaka fizička prodavaonica pri svakoj izradi dobiva vlastitu kopiju cjenika, nazvanu u propisanom formatu, npr. prodavaonica_Ilica 150 Zagreb_P-01_104_20261001_0745.csv."
 
 #: price-history/modules/digital-price-list/admin.php:479
 msgid "Physical Store File Name Pattern"
@@ -5589,3 +5564,315 @@ msgstr "Uzorak naziva datoteke fizičke prodavaonice"
 #: price-history/modules/digital-price-list/admin.php:481
 msgid "Placeholders: {outlet_type} {address} {premises_label} {store_number} {date} (dd.mm.yyyy) {time} (HH:MM) {sequence} {timestamp} {store_name}. Values are used exactly as entered. Leave empty for the automatic default."
 msgstr "Zamjenski izrazi: {outlet_type} {address} {premises_label} {store_number} {date} (dd.mm.gggg) {time} (HH:MM) {sequence} {timestamp} {store_name}. Vrijednosti se koriste točno onako kako su unesene. Ostavite prazno za automatski zadani naziv."
+
+msgid "Unit Price"
+msgstr "Cijena za jedinicu mjere"
+
+msgid "Fills the unit and unit_price columns (price per unit of measure). A product's own Price List Unit and Unit Quantity fields always come first; they can also be edited in bulk and imported by CSV in the Price Compliance Manager."
+msgstr "Popunjava stupce unit i unit_price (cijena za jedinicu mjere). Vlastita polja proizvoda Jedinica mjere za cjenik i Količina jedinica uvijek imaju prednost; mogu se uređivati skupno i uvesti putem CSV-a u Upravitelju usklađenosti cijena."
+
+msgid "Unit Price Source"
+msgstr "Izvor cijene za jedinicu mjere"
+
+msgid "Automatic (Price Per Unit PRO, then custom meta fields)"
+msgstr "Automatski (Price Per Unit PRO, zatim prilagođena meta polja)"
+
+msgid "Price Per Unit PRO"
+msgstr "Price Per Unit PRO"
+
+msgid "Custom meta fields"
+msgstr "Prilagođena meta polja"
+
+msgid "Product fields only"
+msgstr "Samo polja proizvoda"
+
+msgid "Price Per Unit PRO: uses each product's custom number of units and its custom unit name or recalculation suffix (e.g. /l becomes l), so the values match the product page."
+msgstr "Price Per Unit PRO: koristi prilagođeni broj jedinica proizvoda i njegov prilagođeni naziv jedinice ili sufiks preračuna (npr. /l postaje l), tako da vrijednosti odgovaraju stranici proizvoda."
+
+msgid "Unit Meta Key"
+msgstr "Meta ključ jedinice mjere"
+
+msgid "Custom meta fields: product meta key holding the unit of measure, e.g. l or kg. A leading / is removed."
+msgstr "Prilagođena meta polja: meta ključ proizvoda koji sadrži jedinicu mjere, npr. l ili kg. Početni znak / se uklanja."
+
+msgid "Unit Quantity Meta Key"
+msgstr "Meta ključ količine jedinica"
+
+msgid "Custom meta fields: product meta key holding the quantity. Unit price = price ÷ quantity × ratio."
+msgstr "Prilagođena meta polja: meta ključ proizvoda koji sadrži količinu. Cijena za jedinicu mjere = cijena ÷ količina × omjer."
+
+msgid "Unit Ratio"
+msgstr "Omjer jedinice"
+
+msgid "Custom meta fields: multiplier for the unit price, e.g. 100 for a price per 100 g when the quantity is in grams. Defaults to 1."
+msgstr "Prilagođena meta polja: množitelj cijene za jedinicu mjere, npr. 100 za cijenu po 100 g kada je količina u gramima. Zadano je 1."
+
+msgid "Unit Price Meta Key"
+msgstr "Meta ključ cijene za jedinicu mjere"
+
+msgid "Custom meta fields, optional: product meta key holding a ready-made unit price. When set and filled, it is used instead of the calculation."
+msgstr "Prilagođena meta polja, neobavezno: meta ključ proizvoda koji sadrži gotovu cijenu za jedinicu mjere. Ako je postavljen i popunjen, koristi se umjesto izračuna."
+
+msgid "Weight Fallback"
+msgstr "Rezervni izračun prema težini"
+
+msgid "When no other source has a value, calculate the unit price from the product weight and the shop weight unit. Leave off if your product weights are shipping weights."
+msgstr "Kada nijedan drugi izvor nema vrijednost, izračunaj cijenu za jedinicu mjere iz težine proizvoda i jedinice težine trgovine. Ostavite isključeno ako su težine proizvoda težine za dostavu."
+
+msgid "Price List Unit"
+msgstr "Jedinica mjere za cjenik"
+
+msgid "Unit of measure for the digital price list unit price, e.g. l, kg, m. Leave empty to use the source chosen in the Digital Price List settings."
+msgstr "Jedinica mjere za cijenu za jedinicu mjere u digitalnom cjeniku, npr. l, kg, m. Ostavite prazno za korištenje izvora odabranog u postavkama digitalnog cjenika."
+
+msgid "Price List Unit Quantity"
+msgstr "Količina jedinica za cjenik"
+
+msgid "How many units the product contains, e.g. 10 for a 10 l can. Unit price = price ÷ quantity."
+msgstr "Koliko jedinica proizvod sadrži, npr. 10 za kantu od 10 l. Cijena za jedinicu mjere = cijena ÷ količina."
+
+msgid "Unit"
+msgstr "Jedinica mjere"
+
+msgid "Unit Quantity"
+msgstr "Količina jedinica"
+
+msgid "Enter both a price list unit and a unit quantity, or leave both empty."
+msgstr "Unesite i jedinicu mjere za cjenik i količinu jedinica ili ostavite oba polja prazna."
+
+msgid "The unit quantity must be a number greater than zero."
+msgstr "Količina jedinica mora biti broj veći od nule."
+
+msgid "External File Alert E-mail"
+msgstr "E-mail za upozorenja o vanjskoj datoteci"
+
+msgid "The file is empty."
+msgstr "Datoteka je prazna."
+
+msgid "folder upload"
+msgstr "prijenos u mapu"
+
+msgid "Checked every hour and on Generate Now. The newest .csv is published and removed from the folder; rejected files move to the rejected subfolder."
+msgstr "Provjerava se svaki sat i pri pokretanju opcije Generiraj sada. Najnovija .csv datoteka se objavljuje i uklanja iz mape; odbijene datoteke premještaju se u podmapu rejected."
+
+msgid "Authenticate with an application password (Users → Profile) of a user who can manage WooCommerce. Send the CSV as the request body with Content-Type: text/csv, or as a multipart field named \"file\"."
+msgstr "Prijavite se lozinkom aplikacije (Korisnici → Profil) korisnika koji može upravljati WooCommerceom. Pošaljite CSV kao tijelo zahtjeva s Content-Type: text/csv ili kao multipart polje naziva \"file\"."
+
+msgid "No physical store with an external price list matches this address."
+msgstr "Nijedna fizička prodavaonica s vanjskim cjenikom ne odgovara ovoj adresi."
+
+msgid "REST API"
+msgstr "REST API"
+
+msgid "For stores with an external price list: comma-separated column names every file must contain (not case-sensitive). Leave empty to check only the file structure."
+msgstr "Za prodavaonice s vanjskim cjenikom: nazivi stupaca odvojeni zarezom koje svaka datoteka mora sadržavati (velika i mala slova se ne razlikuju). Ostavite prazno za provjeru samo strukture datoteke."
+
+msgid "Manual upload"
+msgstr "Ručni prijenos"
+
+msgid "Could not store the price list file."
+msgstr "Datoteku cjenika nije moguće spremiti."
+
+msgid "manual upload"
+msgstr "ručni prijenos"
+
+msgid "Fetched every hour. The same file is published only once a day; a changed file is published straight away."
+msgstr "Preuzima se svaki sat. Ista datoteka objavljuje se samo jednom dnevno; izmijenjena datoteka objavljuje se odmah."
+
+msgid "External file (e.g. from your ERP)"
+msgstr "Vanjska datoteka (npr. iz vašeg ERP-a)"
+
+msgid "Could not download the price list from the remote URL: %s."
+msgstr "Cjenik nije moguće preuzeti s udaljenog URL-a: %s."
+
+msgid "Another price list for this store is being imported. Try again in a moment."
+msgstr "Upravo se uvozi drugi cjenik za ovu prodavaonicu. Pokušajte ponovno za trenutak."
+
+msgid "Store-timezone time (24h HH:MM). If no new file has arrived for a store by then, the Status box shows a warning."
+msgstr "Vrijeme u vremenskoj zoni trgovine (24h HH:MM). Ako do tada za prodavaonicu nije stigla nova datoteka, okvir Status prikazuje upozorenje."
+
+msgid "Warning: no new price list received today (expected by %s). The previous list is still published."
+msgstr "Upozorenje: danas nije zaprimljen novi cjenik (očekivan do %s). Prethodni cjenik je i dalje objavljen."
+
+msgid "External File Expected By"
+msgstr "Vanjska datoteka očekuje se do"
+
+msgid "The file has a header row but no products."
+msgstr "Datoteka ima redak zaglavlja, ali nema proizvoda."
+
+msgid "%1$s — %2$s"
+msgstr "%1$s — %2$s"
+
+msgid "The file is not UTF-8 encoded (first problem on line %d). Export it from your ERP as UTF-8."
+msgstr "Datoteka nije u UTF-8 kodiranju (prvi problem u retku %d). Izvezite je iz ERP-a kao UTF-8."
+
+msgid "No column separator found in the header row. Use a comma, semicolon, tab or | between columns."
+msgstr "U retku zaglavlja nije pronađen razdjelnik stupaca. Između stupaca koristite zarez, točku sa zarezom, tabulator ili |."
+
+msgid "The file is larger than the %s limit."
+msgstr "Datoteka je veća od ograničenja od %s."
+
+msgid "REST API (POST)"
+msgstr "REST API (POST)"
+
+msgid "Remote URL (optional)"
+msgstr "Udaljeni URL (neobavezno)"
+
+msgid "The file could not be read."
+msgstr "Datoteku nije moguće pročitati."
+
+msgid "Last file rejected %1$s: %2$s"
+msgstr "Posljednja datoteka odbijena %1$s: %2$s"
+
+msgid "Upload folder (SFTP)"
+msgstr "Mapa za prijenos (SFTP)"
+
+msgid "No price list received today for store %s"
+msgstr "Danas nije zaprimljen cjenik za prodavaonicu %s"
+
+msgid "Price list for store %s was rejected"
+msgstr "Cjenik za prodavaonicu %s je odbijen"
+
+msgid "Upload and publish"
+msgstr "Prenesi i objavi"
+
+msgid "Row %1$d has %2$d columns, but the header has %3$d. The file may be incomplete or use a different separator."
+msgstr "Redak %1$d ima %2$d stupaca, a zaglavlje ima %3$d. Datoteka je možda nepotpuna ili koristi drugi razdjelnik."
+
+msgid "Save changes to get this store's upload folder, API address and manual upload."
+msgstr "Spremite promjene kako biste dobili mapu za prijenos, API adresu i ručni prijenos za ovu prodavaonicu."
+
+msgid "Price List Source"
+msgstr "Izvor cjenika"
+
+msgid "E-mail address(es), comma-separated, to notify when a file is late or rejected. Leave empty for no e-mails."
+msgstr "E-mail adresa(e), odvojene zarezom, za obavijest kada datoteka kasni ili je odbijena. Ostavite prazno ako ne želite e-mailove."
+
+msgid "Could not store the uploaded file."
+msgstr "Prenesenu datoteku nije moguće spremiti."
+
+msgid "the server answered with HTTP status %d"
+msgstr "poslužitelj je odgovorio HTTP statusom %d"
+
+msgid "external file — none received yet"
+msgstr "vanjska datoteka — još nije zaprimljena"
+
+msgid "(%1$s rows, external file received %2$s via %3$s)"
+msgstr "(%1$s redaka, vanjska datoteka zaprimljena %2$s putem: %3$s)"
+
+msgid "External File Required Columns"
+msgstr "Obvezni stupci vanjske datoteke"
+
+msgid "Generated from webshop products"
+msgstr "Generirano iz proizvoda webshopa"
+
+msgid "No new price list file has arrived for store %1$s (%2$s) by %3$s today.\n\nLast received: %4$s\n\nThe price list must be current every day. Check the export from your ERP."
+msgstr "Za prodavaonicu %1$s (%2$s) danas do %3$s nije stigla nova datoteka cjenika.\n\nPosljednja zaprimljena: %4$s\n\nCjenik mora biti ažuran svaki dan. Provjerite izvoz iz ERP-a."
+
+msgid "The header row has an empty column name."
+msgstr "Redak zaglavlja sadrži stupac bez naziva."
+
+msgid "remote URL"
+msgstr "udaljeni URL"
+
+msgid "Required columns are missing: %s."
+msgstr "Nedostaju obvezni stupci: %s."
+
+msgid "This store does not use an external price list."
+msgstr "Ova prodavaonica ne koristi vanjski cjenik."
+
+msgid "The price list file for store %1$s (%2$s) was not published:\n\n%3$s\n\nThe previous price list stays published until a valid file arrives."
+msgstr "Datoteka cjenika za prodavaonicu %1$s (%2$s) nije objavljena:\n\n%3$s\n\nPrethodni cjenik ostaje objavljen dok ne stigne ispravna datoteka."
+
+msgid "Fetched every hour. The same file is published only once a day; a changed file is published straight away. The plugin asks for a fresh copy, but if the file sits behind Cloudflare or another CDN, also exclude its path from caching."
+msgstr "Preuzima se svaki sat. Ista datoteka objavljuje se samo jednom dnevno; izmijenjena datoteka objavljuje se odmah. Dodatak traži svježu kopiju, ali ako je datoteka iza Cloudflarea ili drugog CDN-a, isključite i njezinu putanju iz predmemoriranja."
+
+msgid "Required Columns (optional)"
+msgstr "Obvezni stupci (neobavezno)"
+
+msgid "Comma-separated column names this store's file must contain. Replaces External File Required Columns for this store; leave empty to use that setting."
+msgstr "Nazivi stupaca odvojeni zarezom koje datoteka ove prodavaonice mora sadržavati. Za ovu prodavaonicu zamjenjuje postavku Obvezni stupci vanjske datoteke; ostavite prazno za korištenje te postavke."
+
+msgid "Price List Type"
+msgstr "Vrsta cjenika"
+
+msgid "Goods (roba)"
+msgstr "Roba"
+
+msgid "Services (usluge)"
+msgstr "Usluge"
+
+msgid "Regenerate After Price Changes"
+msgstr "Ponovno generiranje nakon promjene cijena"
+
+msgid "Rebuild the price lists about 5 minutes after a product price, sale or code changes, so the published list is current the same day. Several changes close together trigger one rebuild."
+msgstr "Ponovno izradi cjenike oko 5 minuta nakon promjene cijene, akcije ili šifre proizvoda, kako bi objavljeni cjenik bio ažuran istog dana. Više promjena u kratkom razmaku pokreće jednu izradu."
+
+msgid "Company OIB"
+msgstr "OIB tvrtke"
+
+msgid "Your company's tax number, available as {oib} in the file name patterns."
+msgstr "OIB vaše tvrtke, dostupan kao {oib} u uzorcima naziva datoteke."
+
+msgid "For the webshop price list, available as {price_list_type} in the file name pattern. Each physical store has its own setting."
+msgstr "Za cjenik webshopa, dostupno kao {price_list_type} u uzorku naziva datoteke. Svaka fizička prodavaonica ima vlastitu postavku."
+
+msgid "CSV Format"
+msgstr "CSV format"
+
+msgid "Applies to the webshop price list and the generated physical store price lists. The defaults follow the Croatian Pravilnik o načinu objave cjenika proizvoda (in force from 17 November 2026)."
+msgstr "Primjenjuje se na cjenik webshopa i generirane cjenike fizičkih prodavaonica. Zadane vrijednosti prate Pravilnik o načinu objave cjenika proizvoda (na snazi od 17. studenoga 2026.)."
+
+msgid "Column Separator"
+msgstr "Razdjelnik stupaca"
+
+msgid "Semicolon (;)"
+msgstr "Točka sa zarezom (;)"
+
+msgid "Comma (,)"
+msgstr "Zarez (,)"
+
+msgid "UTF-8 BOM"
+msgstr "UTF-8 BOM"
+
+msgid "Start the file with a byte order mark so Excel shows Croatian characters correctly. Turn off if automated readers see an extra character before the first column name."
+msgstr "Datoteka počinje oznakom redoslijeda bajtova (BOM) kako bi Excel ispravno prikazao hrvatske znakove. Isključite ako automatizirani čitači vide dodatni znak ispred naziva prvog stupca."
+
+msgid "Columns"
+msgstr "Stupci"
+
+msgid "One column per line, in file order: field = column header. Fields: product_name, product_code, brand, net_quantity, unit, retail_price, special_sale_flag (DA/NE), special_sale_name, unit_price, barcode, ean, base_price, availability. Clear the field and save to restore the default."
+msgstr "Jedan stupac po retku, redoslijedom u datoteci: polje = naziv stupca. Polja: product_name, product_code, brand, net_quantity, unit, retail_price, special_sale_flag (DA/NE), special_sale_name, unit_price, barcode, ean, base_price, availability. Ispraznite polje i spremite za vraćanje zadanih vrijednosti."
+
+msgid "EAN Meta Key"
+msgstr "Meta ključ EAN-a"
+
+msgid "Optional product meta key holding the EAN. Leave empty to use the WooCommerce GTIN/EAN field when it is an 8, 12, 13 or 14 digit code. The Barkod column always shows the WooCommerce field."
+msgstr "Neobavezni meta ključ proizvoda koji sadrži EAN. Ostavite prazno za korištenje WooCommerce polja GTIN/EAN kada je riječ o kodu od 8, 12, 13 ili 14 znamenki. Stupac Barkod uvijek prikazuje WooCommerce polje."
+
+msgid "Placeholders: {store_name} {outlet_type} {address} {city} {postcode} {outlet_id} {oib} {price_list_type} {sequence} {timestamp} (YYYYMMDD-HHMMSS) {timestamp_hr} (YYYYMMDD_HHMM) {za_sva} (ZA_SVA_PRODAJNA_MJESTA). Leave empty for the automatic default."
+msgstr "Oznake: {store_name} {outlet_type} {address} {city} {postcode} {outlet_id} {oib} {price_list_type} {sequence} {timestamp} (GGGGMMDD-SSMMss) {timestamp_hr} (GGGGMMDD_SSMM) {za_sva} (ZA_SVA_PRODAJNA_MJESTA). Ostavite prazno za automatsku zadanu vrijednost."
+
+msgid "Placeholders: {oib} {outlet_type} {address} {premises_label} {store_number} {price_list_type} {sequence} {timestamp_hr} (YYYYMMDD_HHMM) {timestamp} {date} (dd.mm.yyyy) {time} (HH-MM) {store_name}. Values are used exactly as entered. Leave empty for the automatic default."
+msgstr "Oznake: {oib} {outlet_type} {address} {premises_label} {store_number} {price_list_type} {sequence} {timestamp_hr} (GGGGMMDD_SSMM) {timestamp} {date} (dd.mm.gggg) {time} (SS-MM) {store_name}. Vrijednosti se koriste točno kako su unesene. Ostavite prazno za automatsku zadanu vrijednost."
+
+msgid "Underscores Instead of Spaces"
+msgstr "Podvlake umjesto razmaka"
+
+msgid "Replace spaces in physical store file names with underscores (e.g. Kolodvorska_116), so public links contain no %20. Applies to new files only."
+msgstr "Zamijeni razmake u nazivima datoteka fizičkih prodavaonica podvlakama (npr. Kolodvorska_116), tako da javne poveznice ne sadrže %20. Primjenjuje se samo na nove datoteke."
+
+msgid "Additional Generation Times"
+msgstr "Dodatna vremena generiranja"
+
+msgid "Optional extra daily runs (24h HH:MM, comma-separated). Useful when prices are updated by an ERP sync that bypasses WooCommerce, e.g. 10:30 to publish changes by 11:00."
+msgstr "Neobavezna dodatna dnevna generiranja (24h HH:MM, odvojeno zarezom). Korisno kada cijene ažurira sinkronizacija s ERP-om koja zaobilazi WooCommerce, npr. 10:30 za objavu promjena do 11:00."
+
+msgid "One Price List for All Stores"
+msgstr "Jedan cjenik za sva prodajna mjesta"
+
+msgid "Use the webshop price list for all stores. Its default file name becomes {oib}_ZA_SVA_PRODAJNA_MJESTA_{price_list_type}_{sequence}_{timestamp_hr}, and physical stores no longer get their own generated copy. Stores fed by an external (ERP) file keep their own list."
+msgstr "Cjenik web-trgovine koristi se za sva prodajna mjesta. Zadani naziv datoteke postaje {oib}_ZA_SVA_PRODAJNA_MJESTA_{price_list_type}_{sequence}_{timestamp_hr}, a fizičke prodavaonice više ne dobivaju vlastitu generiranu kopiju. Prodavaonice koje koriste vanjsku (ERP) datoteku zadržavaju vlastiti cjenik."
+
+msgid "covered by the price list for all stores"
+msgstr "obuhvaćeno cjenikom za sva prodajna mjesta"
